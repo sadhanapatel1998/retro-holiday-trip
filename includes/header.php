@@ -7,15 +7,15 @@
                     <ul class="topbar-contact-list">
                         <li class="topbar-contact-item">
                             <i class="bi bi-geo-alt-fill" aria-hidden="true"></i>
-                            <span>New Delhi, India</span>
+                            <span>Jaipur, Rajasthan</span>
                         </li>
                         <li class="topbar-contact-item">
                             <i class="bi bi-telephone-fill" aria-hidden="true"></i>
-                            <a href="tel:+919876543210">+91 98765 43210</a>
+                            <a href="tel:+917665333000">+91 7665333000</a>
                         </li>
                         <li class="topbar-contact-item">
                             <i class="bi bi-envelope" aria-hidden="true"></i>
-                            <a href="mailto:hello@retroholidaytrip.com">hello@retroholidaytrip.com</a>
+                            <a href="mailto:retroholidaytrip@gmail.com">retroholidaytrip@gmail.com</a>
                         </li>
                     </ul>
                 </div>
@@ -43,12 +43,12 @@
     </div>
     <div class="container d-flex flex-nowrap align-items-center justify-content-between position-relative">
         <div class="logo-and-menu-area">
-            <a href="index.html" class="header-logo">
+            <a href="index.php" class="header-logo">
                 <img src="assets/img/logo/retro-logo.png" alt="Retro Holiday Trip">
             </a>
             <div class="main-menu">
                 <div class="mobile-logo-area d-lg-none d-flex align-items-center justify-content-between">
-                    <a href="index.html" class="mobile-logo-wrap">
+                    <a href="index.php" class="mobile-logo-wrap">
                         <img src="assets/img/header-logo.svg" alt="">
                     </a>
                     <div class="menu-close-btn">
@@ -57,7 +57,7 @@
                 </div>
                 <ul class="menu-list">
                     <li class="active">
-                        <a href="index.html" class="drop-down">
+                        <a href="index.php" class="drop-down">
                             Home
                         </a>
                     </li>
@@ -742,8 +742,8 @@
                             </div>
                         </div>
                     </li>
-                    <li><a href="holidays.html">Holidays</a></li>
-                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="about.php">About Us</a></li>
+                    <li><a href="contact.php">Contact</a></li>
                 </ul>
                 <div class="btn-grp d-lg-none d-flex">
                     <a href="https://wa.me/917665333000" target="_blank" class="ai-btn">

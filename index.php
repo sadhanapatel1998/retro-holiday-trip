@@ -2,6 +2,7 @@
 ob_start();
 include 'includes/data.php';
 ?>
+
 <div class="home1-banner-section mb-80">
     <div class="banner-video-area">
         <video class="is-active" autoplay muted loop playsinline preload="auto" src="assets/img/hero/video.mp4">
@@ -35,30 +36,30 @@ include 'includes/data.php';
             <div class="swiper home1-offer-slider">
                 <div class="swiper-wrapper">
                     <?php foreach ($destinations as $destination): ?>
-                        <div class="swiper-slide">
-                            <div class="offer-card">
-                                <img src="<?= htmlspecialchars($destination['image']); ?>"
-                                    alt="<?= htmlspecialchars($destination['name']); ?>" class="offer-img">
-                                <div class="offer-info">
-                                    <div class="offer-info-content">
-                                        <h3>
-                                            <?= htmlspecialchars($destination['name']); ?>
-                                        </h3>
-                                        <p>
-                                            <?= htmlspecialchars($destination['description']); ?>
-                                        </p>
-                                    </div>
-                                    <a href="tour-package.html" class="primary-btn1">
-                                        <span>
-                                            <?= htmlspecialchars($destination['button']); ?>
-                                        </span>
-                                        <span>
-                                            <?= htmlspecialchars($destination['button']); ?>
-                                        </span>
-                                    </a>
+                    <div class="swiper-slide">
+                        <div class="offer-card">
+                            <img src="<?= htmlspecialchars($destination['image']); ?>"
+                                alt="<?= htmlspecialchars($destination['name']); ?>" class="offer-img">
+                            <div class="offer-info">
+                                <div class="offer-info-content">
+                                    <h3>
+                                        <?= htmlspecialchars($destination['name']); ?>
+                                    </h3>
+                                    <p>
+                                        <?= htmlspecialchars($destination['description']); ?>
+                                    </p>
                                 </div>
+                                <a href="tour-package.html" class="primary-btn1">
+                                    <span>
+                                        <?= htmlspecialchars($destination['button']); ?>
+                                    </span>
+                                    <span>
+                                        <?= htmlspecialchars($destination['button']); ?>
+                                    </span>
+                                </a>
                             </div>
                         </div>
+                    </div>
                     <?php endforeach; ?>
                 </div>
             </div>
@@ -220,65 +221,6 @@ include 'includes/data.php';
 </div>
 <!-- About Section End -->
 
-<!-- Theme Section Start -->
-<div class="home1-destination-section mb-80">
-    <div class="container">
-        <div class="section-title text-center mb-60 wow animate fadeInDown" data-wow-delay="200ms"
-            data-wow-duration="1500ms">
-            <h2>Explore by Theme</h2>
-            <p>Find journeys crafted around your passions.</p>
-        </div>
-
-        <div class="destination-slider-area">
-            <div class="swiper home1-destination-slider">
-                <div class="swiper-wrapper">
-
-                    <?php foreach ($themes as $theme) { ?>
-                        <div class="swiper-slide">
-                            <div class="destination-card">
-                                <div class="destination-img">
-                                    <img src="assets/img/themes/<?php echo htmlspecialchars($theme['image']); ?>"
-                                        alt="<?php echo htmlspecialchars($theme['alt']); ?>">
-                                </div>
-                                <div class="destination-content">
-                                    <h3>
-                                        <a href="tour-package.html">
-                                            <?php echo htmlspecialchars($theme['title']); ?>
-                                        </a>
-                                    </h3>
-                                    <span>
-                                        <?php //echo htmlspecialchars($theme['tours']); ?>
-                                    </span>
-                                </div>
-                            </div>
-                        </div>
-                    <?php } ?>
-
-                </div>
-            </div>
-
-            <div class="slider-btn-grp">
-                <div class="slider-btn destination-slider-prev">
-                    <svg width="16" height="16" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg">
-                        <path
-                            d="M4.11087 7.45372L10.341 1.22366C10.4851 1.07945 10.6775 1 10.8826 1C11.0877 1 11.2801 1.07945 11.4242 1.22366L11.883 1.68235C12.1815 1.98124 12.1815 2.46703 11.883 2.76547L6.65133 7.9971L11.8888 13.2345C12.0329 13.3787 12.1124 13.571 11.8884 13.776L11.43 14.7763C11.2858 14.9206 11.0935 15 10.8884 15C10.6833 15 10.4909 14.9206 10.3468 14.7763L4.11087 8.54059Z">
-                        </path>
-                    </svg>
-                </div>
-
-                <div class="slider-btn destination-slider-next">
-                    <svg width="16" height="16" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg">
-                        <path
-                            d="M11.7828 7.45372L5.72295 1.22366C5.5828 1.07945 5.3957 1 5.1962 1C4.99671 1 4.80961 1.07945 4.66945 1.22366L4.22319 1.68235C3.9328 1.98124 3.9328 2.46703 4.22319 2.76547L9.31178 7.9971L4.21754 13.2345C4.07739 13.3787 4 13.571 4 13.776C4 13.9812 4.07739 14.1734 4.21754 14.3178L4.66381 14.7763C4.80407 14.9206 4.99106 15 5.19056 15C5.39005 15 5.57715 14.9206 5.71731 14.7763L11.7828 8.54059Z">
-                        </path>
-                    </svg>
-                </div>
-            </div>
-        </div>
-    </div>
-</div>
-<!-- Theme Section End -->
-
 <!-- Testimonial Section Start -->
 <div class="home1-testimonial-section mb-80" style="background-image:
           url(assets/img/home1/home1-tour-package-section-bg.png),
@@ -319,43 +261,43 @@ include 'includes/data.php';
             <div class="swiper-wrapper">
                 <?php foreach ($testimonials as $testimonial) { ?>
 
-                    <div class="swiper-slide">
-                        <div class="testimonial-card">
-                            <div class="testimonial-content">
-                                <div class="testimonial-card-top">
-                                    <ul class="rating-area">
-                                        <?php for ($i = 1; $i <= $testimonial['rating']; $i++) { ?>
-                                            <li><i class="bi bi-star-fill"></i></li>
-                                        <?php } ?>
-                                    </ul>
+                <div class="swiper-slide">
+                    <div class="testimonial-card">
+                        <div class="testimonial-content">
+                            <div class="testimonial-card-top">
+                                <ul class="rating-area">
+                                    <?php for ($i = 1; $i <= $testimonial['rating']; $i++) { ?>
+                                    <li><i class="bi bi-star-fill"></i></li>
+                                    <?php } ?>
+                                </ul>
 
-                                    <span class="quote-mark" aria-hidden="true">
-                                        <i class="fa-solid fa-quote-right"></i>
-                                    </span>
-                                </div>
-                                <strong>
-                                    <?php echo htmlspecialchars($testimonial['title']); ?>
-                                </strong>
-                                <p>
-                                    <?php echo htmlspecialchars($testimonial['review']); ?>
-                                </p>
+                                <span class="quote-mark" aria-hidden="true">
+                                    <i class="fa-solid fa-quote-right"></i>
+                                </span>
                             </div>
-                            <div class="author-area">
-                                <div class="author-img">
-                                    <img src="assets/img/<?php echo htmlspecialchars($testimonial['image']); ?>"
-                                        alt="<?php echo htmlspecialchars($testimonial['name']); ?>">
-                                </div>
-                                <div class="author-info">
-                                    <strong>
-                                        <?php echo htmlspecialchars($testimonial['name']); ?>
-                                    </strong>
-                                    <span>
-                                        <?php echo htmlspecialchars($testimonial['designation']); ?>
-                                    </span>
-                                </div>
+                            <strong>
+                                <?php echo htmlspecialchars($testimonial['title']); ?>
+                            </strong>
+                            <p>
+                                <?php echo htmlspecialchars($testimonial['review']); ?>
+                            </p>
+                        </div>
+                        <div class="author-area">
+                            <div class="author-img">
+                                <img src="assets/img/<?php echo htmlspecialchars($testimonial['image']); ?>"
+                                    alt="<?php echo htmlspecialchars($testimonial['name']); ?>">
+                            </div>
+                            <div class="author-info">
+                                <strong>
+                                    <?php echo htmlspecialchars($testimonial['name']); ?>
+                                </strong>
+                                <span>
+                                    <?php echo htmlspecialchars($testimonial['designation']); ?>
+                                </span>
                             </div>
                         </div>
                     </div>
+                </div>
                 <?php } ?>
             </div>
         </div>
@@ -399,56 +341,24 @@ include 'includes/data.php';
             <span>Tailored For Every Explorer</span>
             <h2>Who is travelling?</h2>
             <p>Discover the world with us and create unforgettable memories that match your unique travel style.</p>
+
         </div>
         <div class="travel-style-grid">
-            <a href="tour-package.html" class="travel-style-card wow animate fadeInUp" data-wow-delay="100ms"
-                data-wow-duration="1200ms">
-                <img src="assets/img/home1/destination-img1.jpg" alt="Couples">
+            <?php foreach ($travelStyles as $index => $style) { ?>
+            <a href="tour-package.html" class="travel-style-card wow animate fadeInUp"
+                data-wow-delay="<?php echo ($index + 1) * 100; ?>ms" data-wow-duration="1200ms">
+                <img src="assets/img/travel-styles/<?php echo htmlspecialchars($style['image']); ?>"
+                    alt="<?php echo htmlspecialchars($style['alt']); ?>">
                 <div class="travel-style-caption">
-                    <span class="travel-style-title">Couples</span>
-                    <span class="travel-style-sub">Romantic Escapes</span>
+                    <span class="travel-style-title">
+                        <?php echo htmlspecialchars($style['title']); ?>
+                    </span>
+                    <span class="travel-style-sub">
+                        <?php echo htmlspecialchars($style['subtitle']); ?>
+                    </span>
                 </div>
             </a>
-            <a href="tour-package.html" class="travel-style-card wow animate fadeInUp" data-wow-delay="200ms"
-                data-wow-duration="1200ms">
-                <img src="assets/img/home1/destination-img2.jpg" alt="Families">
-                <div class="travel-style-caption">
-                    <span class="travel-style-title">Families</span>
-                    <span class="travel-style-sub">Fun For All Ages</span>
-                </div>
-            </a>
-            <a href="tour-package.html" class="travel-style-card wow animate fadeInUp" data-wow-delay="300ms"
-                data-wow-duration="1200ms">
-                <img src="assets/img/home1/destination-img3.jpg" alt="Friends">
-                <div class="travel-style-caption">
-                    <span class="travel-style-title">Friends</span>
-                    <span class="travel-style-sub">Squad Adventures</span>
-                </div>
-            </a>
-            <a href="tour-package.html" class="travel-style-card wow animate fadeInUp" data-wow-delay="400ms"
-                data-wow-duration="1200ms">
-                <img src="assets/img/home1/destination-img4.jpg" alt="Group Tour">
-                <div class="travel-style-caption">
-                    <span class="travel-style-title">Group Tour</span>
-                    <span class="travel-style-sub">Guided Journeys</span>
-                </div>
-            </a>
-            <a href="tour-package.html" class="travel-style-card wow animate fadeInUp" data-wow-delay="500ms"
-                data-wow-duration="1200ms">
-                <img src="assets/img/home1/destination-img5.jpg" alt="Solo Traveler">
-                <div class="travel-style-caption">
-                    <span class="travel-style-title">Solo Traveler</span>
-                    <span class="travel-style-sub">Explore Freely</span>
-                </div>
-            </a>
-            <a href="tour-package.html" class="travel-style-card wow animate fadeInUp" data-wow-delay="600ms"
-                data-wow-duration="1200ms">
-                <img src="assets/img/home1/destination-img6.jpg" alt="Senior Citizen">
-                <div class="travel-style-caption">
-                    <span class="travel-style-title">Senior Citizen</span>
-                    <span class="travel-style-sub">Relaxed Comfort</span>
-                </div>
-            </a>
+            <?php } ?>
         </div>
     </div>
 </div>
@@ -495,7 +405,7 @@ include 'includes/data.php';
 <!-- Counter Section End -->
 
 <!--  Blog Section Start -->
-<div class="home1-blog-section mb-100">
+<div class="home1-blog-section mb-80">
     <div class="container">
         <div class="row align-items-end justify-content-between mb-60 gy-4 wow animate fadeInDown"
             data-wow-delay="200ms" data-wow-duration="1500ms">
@@ -646,47 +556,6 @@ include 'includes/data.php';
     </div>
 </div>
 <!-- Blog Section End -->
-
-<!-- CTA Section Start -->
-<div class="home1-newletter-section mb-40" style="
-        background-image:
-          url(assets/img/home1/home1-newletter-section-bg.png),
-          linear-gradient(135deg, #0052cc 0%, #0067ee 55%, #0ea5e9 100%);
-      ">
-    <img src="assets/img/home1/home1-newletter-section-vector1.png" alt="" class="vector1">
-    <img src="assets/img/home1/home1-newletter-section-vector2.png" alt="" class="vector2">
-    <div class="container">
-        <div class="row gy-4 align-items-center justify-content-between">
-            <div class="col-lg-7 wow animate fadeInLeft" data-wow-delay="200ms" data-wow-duration="1500ms">
-                <div class="newletter-content cta-content">
-                    <span class="cta-eyebrow">Start Your Next Adventure</span>
-                    <h2>Ready to Plan Your Dream Holiday?</h2>
-                    <p>Let our travel experts craft a personalized itinerary tailored to your budget, dates, and travel
-                        style.</p>
-                </div>
-            </div>
-            <div class="col-lg-5 wow animate fadeInRight" data-wow-delay="200ms" data-wow-duration="1500ms">
-                <div class="cta-actions-wrap">
-                    <div class="cta-btn-group">
-                        <a href="customize-package.html" class="cta-btn-primary">
-                            <span>Plan My Trip</span>
-                            <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
-                        </a>
-                        <a href="tel:+919876543210" class="cta-btn-secondary">
-                            <i class="fa-solid fa-phone" aria-hidden="true"></i>
-                            <span>Call +91 98765 43210</span>
-                        </a>
-                    </div>
-                    <div class="cta-trust-note">
-                        <i class="fa-solid fa-circle-check" aria-hidden="true"></i>
-                        <span>Free custom quotes &bull; 24/7 travel support &bull; Best price guarantee</span>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
-</div>
-<!-- CTA Section End -->
 
 <?php
 $content = ob_get_clean();

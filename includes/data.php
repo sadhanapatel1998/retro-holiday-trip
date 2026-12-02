@@ -108,4 +108,43 @@ $testimonials = [
     ]
 ];
 
+$travelStyles = [
+    [
+        'title' => 'Couples',
+        'subtitle' => 'Romantic Escapes',
+        'image' => 'couples.jpg',
+        'alt' => 'Couples'
+    ],
+    [
+        'title' => 'Families',
+        'subtitle' => 'Fun For All Ages',
+        'image' => 'families.jpg',
+        'alt' => 'Families'
+    ],
+    [
+        'title' => 'Friends',
+        'subtitle' => 'Squad Adventures',
+        'image' => 'friends.jpg',
+        'alt' => 'Friends'
+    ],
+    [
+        'title' => 'Group Tour',
+        'subtitle' => 'Guided Journeys',
+        'image' => 'group-tour.jpg',
+        'alt' => 'Group Tour'
+    ],
+    [
+        'title' => 'Solo Traveler',
+        'subtitle' => 'Explore Freely',
+        'image' => 'solo-traveler.jpg',
+        'alt' => 'Solo Traveler'
+    ],
+    [
+        'title' => 'Senior Citizen',
+        'subtitle' => 'Relaxed Comfort',
+        'image' => 'senior-citizen.jpg',
+        'alt' => 'Senior Citizen'
+    ]
+];
+
 ?>
