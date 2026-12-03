@@ -516,6 +516,10 @@ include 'includes/data.php';
                             The Maldives is a dream destination known for its
                             crystal-clear lagoons and luxury overwater villas.
                         </p>
+                        <div class="blog-author-date">
+                            <span class="blog-author"><i class="fa-regular fa-user" aria-hidden="true"></i> Aarav Mehta</span>
+                            <time class="blog-date" datetime="2026-11-18"><i class="fa-regular fa-calendar" aria-hidden="true"></i> 18 Nov 2026</time>
+                        </div>
                         <a href="blog-details.html" class="read-more-btn">
                             <span>Read More</span>
                             <svg width="9" height="9" viewbox="0 0 9 9" xmlns="http://www.w3.org/2000/svg">
@@ -560,6 +564,10 @@ include 'includes/data.php';
                             experiences in the world. Visitors can witness the Big Five
                             wildlife.
                         </p>
+                        <div class="blog-author-date">
+                            <span class="blog-author"><i class="fa-regular fa-user" aria-hidden="true"></i> Priya Sharma</span>
+                            <time class="blog-date" datetime="2026-11-10"><i class="fa-regular fa-calendar" aria-hidden="true"></i> 10 Nov 2026</time>
+                        </div>
                         <a href="blog-details.html" class="read-more-btn">
                             <span>Read More</span>
                             <svg width="9" height="9" viewbox="0 0 9 9" xmlns="http://www.w3.org/2000/svg">
@@ -602,6 +610,10 @@ include 'includes/data.php';
                             Switzerland is famous for its snow-capped Alps, charming
                             villages, and scenic train journeys.
                         </p>
+                        <div class="blog-author-date">
+                            <span class="blog-author"><i class="fa-regular fa-user" aria-hidden="true"></i> Rohan Kapoor</span>
+                            <time class="blog-date" datetime="2026-11-02"><i class="fa-regular fa-calendar" aria-hidden="true"></i> 02 Nov 2026</time>
+                        </div>
                         <a href="blog-details.html" class="read-more-btn">
                             <span>Read More</span>
                             <svg width="9" height="9" viewbox="0 0 9 9" xmlns="http://www.w3.org/2000/svg">

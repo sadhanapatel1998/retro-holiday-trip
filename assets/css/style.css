@@ -1781,7 +1781,7 @@ body.tt-magic-cursor #magic-cursor {
   color: var(--white-color);
   line-height: 1;
   padding: 18px 24px;
-  border-radius: 10px;
+  border-radius: 35px;
   position: relative;
   align-items: center;
   display: inline-flex;
@@ -11149,11 +11149,37 @@ header.style-1 .mobile-logo-area .menu-close-btn:hover i {
   font-size: 14.5px;
   font-weight: 400;
   line-height: 1.65;
-  margin-bottom: 22px;
+  margin-bottom: 18px;
+}
+
+.blog-card .blog-content .blog-author-date {
+  margin-top: auto;
+  margin-bottom: 18px;
+  padding-top: 14px;
+  border-top: 1px solid rgba(15, 23, 42, 0.07);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px 14px;
+  font-family: var(--font-poppins);
+  font-size: 13px;
+  color: #64748b;
+}
+
+.blog-card .blog-content .blog-author-date .blog-author,
+.blog-card .blog-content .blog-author-date .blog-date {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.blog-card .blog-content .blog-author-date i {
+  color: var(--primary-color1);
+  font-size: 13px;
 }
 
 .blog-card .blog-content .read-more-btn {
-  margin-top: auto;
   color: var(--primary-color1);
   font-family: var(--font-poppins);
   font-size: 14.5px;
@@ -33472,13 +33498,14 @@ header.style-1 .mobile-logo-area .menu-close-btn:hover i {
 }
 
 .rht-filter-sidebar {
-  background: var(--white-color);
-  border: 1px solid var(--borders-color);
+  background: #063076;
+  border: 1px solid rgba(255, 255, 255, 0.12);
   border-radius: 16px;
   padding: 24px;
   position: sticky;
   top: 95px;
-  box-shadow: 0 10px 30px rgba(15, 23, 42, 0.04);
+  color: var(--white-color);
+  box-shadow: 0 14px 36px rgba(6, 48, 118, 0.22);
 }
 
 .rht-filter-header {
@@ -33487,7 +33514,7 @@ header.style-1 .mobile-logo-area .menu-close-btn:hover i {
   justify-content: space-between;
   padding-bottom: 16px;
   margin-bottom: 20px;
-  border-bottom: 1px solid var(--borders-color);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.22);
 }
 
 .rht-filter-header h4 {
@@ -33495,7 +33522,7 @@ header.style-1 .mobile-logo-area .menu-close-btn:hover i {
   font-size: 17px;
   font-weight: 700;
   margin: 0;
-  color: var(--title-color);
+  color: var(--white-color);
   display: flex;
   align-items: center;
   gap: 8px;
@@ -33504,7 +33531,7 @@ header.style-1 .mobile-logo-area .menu-close-btn:hover i {
 .rht-clear-btn {
   border: none;
   background: transparent;
-  color: var(--primary-color1);
+  color: #3b9eff;
   font-size: 13px;
   font-weight: 600;
   padding: 0;
@@ -33512,6 +33539,7 @@ header.style-1 .mobile-logo-area .menu-close-btn:hover i {
 }
 
 .rht-clear-btn:hover {
+  color: #7cc0ff;
   text-decoration: underline;
 }
 
@@ -33525,21 +33553,25 @@ header.style-1 .mobile-logo-area .menu-close-btn:hover i {
   width: 100% !important;
   height: auto !important;
   line-height: 1.5 !important;
+  background-color: var(--white-color) !important;
   background-image: none !important;
+  color: var(--title-color) !important;
   padding: 10px 34px 10px 14px !important;
   border-radius: 10px !important;
-  border: 1px solid var(--borders-color) !important;
+  border: 1px solid rgba(255, 255, 255, 0.25) !important;
 }
 
 .rht-tours-page .nice-select .list {
   width: 100%;
   z-index: 20;
+  color: var(--title-color);
 }
 
 .rht-tours-page .rht-sort-wrap .nice-select {
   width: auto !important;
   min-width: 195px;
   padding: 7px 32px 7px 12px !important;
+  border: 1px solid var(--borders-color) !important;
 }
 
 .rht-filter-label {
@@ -33547,19 +33579,24 @@ header.style-1 .mobile-logo-area .menu-close-btn:hover i {
   font-family: var(--font-plusJakartaSans);
   font-size: 14px;
   font-weight: 600;
-  color: var(--title-color);
+  color: var(--white-color);
   margin-bottom: 8px;
 }
 
 .rht-select,
 .rht-select-sm,
 .rht-input {
+  background-color: var(--white-color);
   border: 1px solid var(--borders-color);
   border-radius: 10px;
   font-family: var(--font-poppins);
   font-size: 14px;
   color: var(--title-color);
   padding: 10px 14px;
+}
+
+.rht-filter-sidebar .rht-select {
+  border-color: rgba(255, 255, 255, 0.25);
 }
 
 .rht-select-sm {
@@ -33571,7 +33608,15 @@ header.style-1 .mobile-logo-area .menu-close-btn:hover i {
 .rht-price-readout {
   font-size: 13px;
   font-weight: 600;
-  color: var(--primary-color1);
+  color: #7cc0ff;
+}
+
+.rht-filter-sidebar .text-muted {
+  color: rgba(255, 255, 255, 0.72) !important;
+}
+
+.rht-filter-sidebar .rht-range {
+  accent-color: #3b9eff;
 }
 
 .rht-nights-list {
@@ -33585,21 +33630,27 @@ header.style-1 .mobile-logo-area .menu-close-btn:hover i {
   align-items: center;
   gap: 10px;
   padding: 8px 12px;
-  border: 1px solid var(--borders-color);
+  background-color: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.18);
   border-radius: 10px;
   cursor: pointer;
   font-size: 14px;
-  color: var(--title-color);
+  color: var(--white-color);
   transition: all 0.2s ease;
 }
 
 .rht-radio-pill:hover {
-  border-color: var(--primary-color1);
-  background-color: #f4f9ff;
+  border-color: #3b9eff;
+  background-color: rgba(255, 255, 255, 0.15);
+}
+
+.rht-radio-pill:has(input:checked) {
+  border-color: #3b9eff;
+  background-color: rgba(59, 158, 255, 0.2);
 }
 
 .rht-radio-pill input {
-  accent-color: var(--primary-color1);
+  accent-color: #3b9eff;
 }
 
 .rht-listing-toolbar {
@@ -33651,14 +33702,15 @@ header.style-1 .mobile-logo-area .menu-close-btn:hover i {
 }
 
 .rht-package-card {
-  background: var(--white-color);
-  border: 1px solid var(--borders-color);
-  border-radius: 16px;
-  overflow: hidden;
-  height: 100%;
-  display: flex;
-  flex-direction: column;
-  transition: transform 0.3s ease, box-shadow 0.3s ease;
+    background: #f2f9fd;
+    border: 1px solid var(--borders-color);
+    border-radius: 16px;
+    overflow: hidden;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    padding: 15px;
 }
 
 .rht-package-card:hover {
@@ -33668,7 +33720,7 @@ header.style-1 .mobile-logo-area .menu-close-btn:hover i {
 
 .rht-card-img-wrap {
   position: relative;
-  height: 220px;
+  height: 250px;
   overflow: hidden;
 }
 
@@ -33677,21 +33729,23 @@ header.style-1 .mobile-logo-area .menu-close-btn:hover i {
   height: 100%;
   object-fit: cover;
   transition: transform 0.5s ease;
+      border-radius: 12px !important;
 }
 
 .rht-package-card:hover .rht-card-img-wrap img {
   transform: scale(1.05);
+      border-radius: 25px;
 }
 
 .rht-card-badge {
   position: absolute;
   top: 14px;
   left: 14px;
-  background: var(--primary-color1);
-  color: var(--white-color);
-  font-size: 12px;
-  font-weight: 600;
-  padding: 5px 12px;
+    background: #063076;
+    color: var(--white-color);
+    font-size: 12px;
+    font-weight: 600;
+    padding: 0px 12px;
   border-radius: 50px;
 }
 
@@ -33768,7 +33822,7 @@ header.style-1 .mobile-logo-area .menu-close-btn:hover i {
   list-style: none;
   padding: 0;
   margin: 0 0 16px 0;
-  display: flex;
+  display: none;
   flex-direction: column;
   gap: 5px;
 }
