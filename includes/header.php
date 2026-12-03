@@ -49,7 +49,7 @@
             <div class="main-menu">
                 <div class="mobile-logo-area d-lg-none d-flex align-items-center justify-content-between">
                     <a href="index.php" class="mobile-logo-wrap">
-                        <img src="assets/img/header-logo.svg" alt="">
+                       <img src="assets/img/logo/retro-logo.png" alt="Retro Holiday Trip">
                     </a>
                     <div class="menu-close-btn">
                         <i class="bi bi-x"></i>
@@ -58,682 +58,129 @@
                 <ul class="menu-list">
                     <li class="active">
                         <a href="index.php" class="drop-down">
-                            Home
+                           Home
                         </a>
                     </li>
                     <li class="menu-item-has-children position-inherit">
-                        <a href="destination-01.html" class="drop-down">
+                        <a href="tours.php" class="drop-down">
                             Destination
                             <i class="bi bi-caret-down-fill"></i>
                         </a>
                         <i class="bi bi-plus dropdown-icon"></i>
                         <div class="mega-menu">
                             <div class="mega-menu-wrapper">
-                                <div class="menu-list-area">
-                                    <div class="menu-row">
-                                        <div class="menu-single-item" id="asia-destination">
-                                            <div class="menu-title">
-                                                <svg width="9" height="9" viewbox="0 0 9 9"
-                                                    xmlns="http://www.w3.org/2000/svg">
-                                                    <g>
-                                                        <path d="M8 4.5L2 9L2 0L8 4.5Z"></path>
-                                                    </g>
-                                                </svg>
-                                                <h2>Asia</h2>
-                                            </div>
-                                            <i class="bi bi-plus dropdown-icon"></i>
-                                            <ul>
-                                                <li>
-                                                    <a href="destination-details.html">Indonesia</a>
-                                                </li>
-                                                <li>
-                                                    <a href="destination-details.html">Japan</a>
-                                                </li>
-                                                <li>
-                                                    <a href="destination-details.html">Thailand</a>
-                                                </li>
-                                                <li>
-                                                    <a href="destination-details.html">Malaysia</a>
-                                                </li>
-                                                <li>
-                                                    <a href="destination-details.html">Vietnam</a>
-                                                </li>
-                                                <li>
-                                                    <a href="destination-details.html">India</a>
-                                                </li>
-                                                <li>
-                                                    <a href="destination-details.html">Bangladesh</a>
-                                                </li>
-                                                <li>
-                                                    <a href="destination-details.html">Nepal</a>
-                                                </li>
-                                                <li>
-                                                    <a href="destination-details.html">Cambodia</a>
-                                                </li>
-                                                <li>
-                                                    <a href="destination-details.html">China</a>
-                                                </li>
-                                            </ul>
-                                        </div>
-                                        <div class="menu-single-item" id="europe-destination">
-                                            <div class="menu-title">
-                                                <svg width="9" height="9" viewbox="0 0 9 9"
-                                                    xmlns="http://www.w3.org/2000/svg">
-                                                    <g>
-                                                        <path d="M8 4.5L2 9L2 0L8 4.5Z"></path>
-                                                    </g>
-                                                </svg>
-                                                <h2>Europe</h2>
-                                            </div>
-                                            <i class="bi bi-plus dropdown-icon"></i>
-                                            <ul>
-                                                <li>
-                                                    <a href="destination-details.html">France</a>
-                                                </li>
-                                                <li>
-                                                    <a href="destination-details.html">Switzerland</a>
-                                                </li>
-                                                <li>
-                                                    <a href="destination-details.html">Italy</a>
-                                                </li>
-                                                <li>
-                                                    <a href="destination-details.html">United Kingdom</a>
-                                                </li>
-                                                <li>
-                                                    <a href="destination-details.html">Greece</a>
-                                                </li>
-                                                <li>
-                                                    <a href="destination-details.html">Istanbul</a>
-                                                </li>
-                                                <li>
-                                                    <a href="destination-details.html">Barcelona</a>
-                                                </li>
-                                                <li>
-                                                    <a href="destination-details.html">Prague</a>
-                                                </li>
-                                            </ul>
-                                        </div>
-                                        <div class="menu-single-item" id="oceania-destination">
-                                            <div class="menu-title">
-                                                <svg width="9" height="9" viewbox="0 0 9 9"
-                                                    xmlns="http://www.w3.org/2000/svg">
-                                                    <g>
-                                                        <path d="M8 4.5L2 9L2 0L8 4.5Z"></path>
-                                                    </g>
-                                                </svg>
-                                                <h2>Oceania</h2>
-                                            </div>
-                                            <i class="bi bi-plus dropdown-icon"></i>
-                                            <ul>
-                                                <li>
-                                                    <a href="destination-details.html">Australia</a>
-                                                </li>
-                                                <li>
-                                                    <a href="destination-details.html">New Zealand</a>
-                                                </li>
-                                                <li>
-                                                    <a href="destination-details.html">Fiji</a>
-                                                </li>
-                                                <li>
-                                                    <a href="destination-details.html">Tonga</a>
-                                                </li>
-                                                <li>
-                                                    <a href="destination-details.html">Palau</a>
-                                                </li>
-                                                <li>
-                                                    <a href="destination-details.html">Vanuatu</a>
-                                                </li>
-                                            </ul>
-                                        </div>
-                                        <div class="menu-single-item" id="africa-destination">
-                                            <div class="menu-title">
-                                                <svg width="9" height="9" viewbox="0 0 9 9"
-                                                    xmlns="http://www.w3.org/2000/svg">
-                                                    <g>
-                                                        <path d="M8 4.5L2 9L2 0L8 4.5Z"></path>
-                                                    </g>
-                                                </svg>
-                                                <h2>Africa</h2>
-                                            </div>
-                                            <i class="bi bi-plus dropdown-icon"></i>
-                                            <ul>
-                                                <li>
-                                                    <a href="destination-details.html">South Africa</a>
-                                                </li>
-                                                <li>
-                                                    <a href="destination-details.html">Morocco</a>
-                                                </li>
-                                                <li>
-                                                    <a href="destination-details.html">Egypt</a>
-                                                </li>
-                                                <li>
-                                                    <a href="destination-details.html">Kenya</a>
-                                                </li>
-                                                <li>
-                                                    <a href="destination-details.html">Tanzania</a>
-                                                </li>
-                                                <li>
-                                                    <a href="destination-details.html">Mauritius</a>
-                                                </li>
-                                            </ul>
-                                        </div>
-                                        <div class="menu-single-item" id="middle-east-destination">
-                                            <div class="menu-title">
-                                                <svg width="9" height="9" viewbox="0 0 9 9"
-                                                    xmlns="http://www.w3.org/2000/svg">
-                                                    <g>
-                                                        <path d="M8 4.5L2 9L2 0L8 4.5Z"></path>
-                                                    </g>
-                                                </svg>
-                                                <h2>Middle East</h2>
-                                            </div>
-                                            <i class="bi bi-plus dropdown-icon"></i>
-                                            <ul>
-                                                <li>
-                                                    <a href="destination-details.html">UAE</a>
-                                                </li>
-                                                <li>
-                                                    <a href="destination-details.html">Saudi Arabia</a>
-                                                </li>
-                                                <li>
-                                                    <a href="destination-details.html">Qatar</a>
-                                                </li>
-                                                <li>
-                                                    <a href="destination-details.html">Turkey</a>
-                                                </li>
-                                                <li>
-                                                    <a href="destination-details.html">Jordan</a>
-                                                </li>
-                                                <li>
-                                                    <a href="destination-details.html">Kuwait</a>
-                                                </li>
-                                            </ul>
-                                        </div>
-                                        <div class="menu-single-item" id="north-america-destination">
-                                            <div class="menu-title">
-                                                <svg width="9" height="9" viewbox="0 0 9 9"
-                                                    xmlns="http://www.w3.org/2000/svg">
-                                                    <g>
-                                                        <path d="M8 4.5L2 9L2 0L8 4.5Z"></path>
-                                                    </g>
-                                                </svg>
-                                                <h2>North America</h2>
-                                            </div>
-                                            <i class="bi bi-plus dropdown-icon"></i>
-                                            <ul>
-                                                <li>
-                                                    <a href="destination-details.html">United States</a>
-                                                </li>
-                                                <li>
-                                                    <a href="destination-details.html">Canada</a>
-                                                </li>
-                                                <li>
-                                                    <a href="destination-details.html">Mexico</a>
-                                                </li>
-                                                <li>
-                                                    <a href="destination-details.html">Jamaica</a>
-                                                </li>
-                                                <li>
-                                                    <a href="destination-details.html">Costa Rica</a>
-                                                </li>
-                                            </ul>
-                                        </div>
-                                    </div>
-                                    <a href="customize-package.html" class="primary-btn1 two white-bg">
-                                        <span>Customize Package</span>
-                                        <span>Customize Package</span>
-                                    </a>
-                                </div>
-                                <div class="menu-destination-area show" data-region="asia-destination">
-                                    <h3>Asia Top Destinations</h3>
+                                <div class="menu-destination-area show">
+                                    <h3>Popular Destinations</h3>
                                     <ul class="destination-list">
                                         <li class="single-destination">
-                                            <a href="destination-details.html" class="destination-img">
-                                                <img src="assets/img/home1/menu-destination-img1.jpg" alt="">
+                                            <a href="tours.php?destination=rajasthan" class="destination-img">
+                                                <img src="assets/img/destination/rajasthan.jpg" alt="Rajasthan">
                                             </a>
                                             <div class="destination-content">
                                                 <h4>
-                                                    <a href="destination-details.html">Indonesia</a>
+                                                    <a href="tours.php?destination=rajasthan">Rajasthan</a>
                                                 </h4>
                                             </div>
                                         </li>
                                         <li class="single-destination">
-                                            <a href="destination-details.html" class="destination-img">
-                                                <img src="assets/img/home1/menu-destination-img2.jpg" alt="">
+                                            <a href="tours.php?destination=andaman-nicobar" class="destination-img">
+                                                <img src="assets/img/themes/beach-escapes.jpg" alt="Andaman &amp; Nicobar">
                                             </a>
                                             <div class="destination-content">
                                                 <h4>
-                                                    <a href="destination-details.html">Japan</a>
+                                                    <a href="tours.php?destination=andaman-nicobar">Andaman &amp; Nicobar</a>
                                                 </h4>
                                             </div>
                                         </li>
                                         <li class="single-destination">
-                                            <a href="destination-details.html" class="destination-img">
-                                                <img src="assets/img/home1/menu-destination-img3.jpg" alt="">
+                                            <a href="tours.php?destination=leh" class="destination-img">
+                                                <img src="assets/img/destination/leh.jpg" alt="Leh">
                                             </a>
                                             <div class="destination-content">
                                                 <h4>
-                                                    <a href="destination-details.html">Thailand</a>
+                                                    <a href="tours.php?destination=leh">Leh</a>
                                                 </h4>
                                             </div>
                                         </li>
                                         <li class="single-destination">
-                                            <a href="destination-details.html" class="destination-img">
-                                                <img src="assets/img/home1/menu-destination-img4.jpg" alt="">
+                                            <a href="tours.php?destination=madhya-pradesh" class="destination-img">
+                                                <img src="assets/img/destination/madhya-pradesh.jpg" alt="Madhya Pradesh">
                                             </a>
                                             <div class="destination-content">
                                                 <h4>
-                                                    <a href="destination-details.html">Malaysia</a>
+                                                    <a href="tours.php?destination=madhya-pradesh">Madhya Pradesh</a>
                                                 </h4>
                                             </div>
                                         </li>
                                         <li class="single-destination">
-                                            <a href="destination-details.html" class="destination-img">
-                                                <img src="assets/img/home1/menu-destination-img5.jpg" alt="">
+                                            <a href="tours.php?destination=gujarat" class="destination-img">
+                                                <img src="assets/img/destination/gujarat.jpg" alt="Gujarat">
                                             </a>
                                             <div class="destination-content">
                                                 <h4>
-                                                    <a href="destination-details.html">Vietnam</a>
+                                                    <a href="tours.php?destination=gujarat">Gujarat</a>
                                                 </h4>
                                             </div>
                                         </li>
                                         <li class="single-destination">
-                                            <a href="destination-details.html" class="destination-img">
-                                                <img src="assets/img/home1/menu-destination-img6.jpg" alt="">
+                                            <a href="tours.php?destination=himachal-pradesh" class="destination-img">
+                                                <img src="assets/img/destination/himachal-pradesh.jpg" alt="Himachal Pradesh">
                                             </a>
                                             <div class="destination-content">
                                                 <h4>
-                                                    <a href="destination-details.html">India</a>
+                                                    <a href="tours.php?destination=himachal-pradesh">Himachal Pradesh</a>
                                                 </h4>
                                             </div>
                                         </li>
                                         <li class="single-destination">
-                                            <a href="destination-details.html" class="destination-img">
-                                                <img src="assets/img/home1/menu-destination-img7.jpg" alt="">
+                                            <a href="tours.php?destination=karnataka" class="destination-img">
+                                                <img src="assets/img/destination/karnataka.jpg" alt="Karnataka">
                                             </a>
                                             <div class="destination-content">
                                                 <h4>
-                                                    <a href="destination-details.html">Bangladesh</a>
+                                                    <a href="tours.php?destination=karnataka">Karnataka</a>
                                                 </h4>
                                             </div>
                                         </li>
                                         <li class="single-destination">
-                                            <a href="destination-details.html" class="destination-img">
-                                                <img src="assets/img/home1/menu-destination-img8.jpg" alt="">
+                                            <a href="tours.php?destination=goa" class="destination-img">
+                                                <img src="assets/img/destination/goa.jpg" alt="Goa">
                                             </a>
                                             <div class="destination-content">
                                                 <h4>
-                                                    <a href="destination-details.html">Nepal</a>
+                                                    <a href="tours.php?destination=goa">Goa</a>
                                                 </h4>
                                             </div>
                                         </li>
                                         <li class="single-destination">
-                                            <a href="destination-details.html" class="destination-img">
-                                                <img src="assets/img/home1/menu-destination-img9.jpg" alt="">
+                                            <a href="tours.php?destination=kashmir" class="destination-img">
+                                                <img src="assets/img/destination/kashmir.jpg" alt="Kashmir">
                                             </a>
                                             <div class="destination-content">
                                                 <h4>
-                                                    <a href="destination-details.html">Cambodia</a>
+                                                    <a href="tours.php?destination=kashmir">Kashmir</a>
                                                 </h4>
                                             </div>
                                         </li>
                                         <li class="single-destination">
-                                            <a href="destination-details.html" class="destination-img">
-                                                <img src="assets/img/home1/menu-destination-img10.jpg" alt="">
+                                            <a href="tours.php?destination=kerala" class="destination-img">
+                                                <img src="assets/img/destination/kerala.jpg" alt="Kerala">
                                             </a>
                                             <div class="destination-content">
                                                 <h4>
-                                                    <a href="destination-details.html">China</a>
-                                                </h4>
-                                            </div>
-                                        </li>
-                                    </ul>
-                                </div>
-                                <div class="menu-destination-area" data-region="europe-destination">
-                                    <h3>Europe Top Destinations</h3>
-                                    <ul class="destination-list">
-                                        <li class="single-destination">
-                                            <a href="destination-details.html" class="destination-img">
-                                                <img src="assets/img/home1/menu-destination-img11.jpg" alt="">
-                                            </a>
-                                            <div class="destination-content">
-                                                <h4>
-                                                    <a href="destination-details.html">France</a>
-                                                </h4>
-                                            </div>
-                                        </li>
-                                        <li class="single-destination">
-                                            <a href="destination-details.html" class="destination-img">
-                                                <img src="assets/img/home1/menu-destination-img12.jpg" alt="">
-                                            </a>
-                                            <div class="destination-content">
-                                                <h4>
-                                                    <a href="destination-details.html">Switzerland</a>
-                                                </h4>
-                                            </div>
-                                        </li>
-                                        <li class="single-destination">
-                                            <a href="destination-details.html" class="destination-img">
-                                                <img src="assets/img/home1/menu-destination-img13.jpg" alt="">
-                                            </a>
-                                            <div class="destination-content">
-                                                <h4>
-                                                    <a href="destination-details.html">Italy</a>
-                                                </h4>
-                                            </div>
-                                        </li>
-                                        <li class="single-destination">
-                                            <a href="destination-details.html" class="destination-img">
-                                                <img src="assets/img/home1/menu-destination-img14.jpg" alt="">
-                                            </a>
-                                            <div class="destination-content">
-                                                <h4>
-                                                    <a href="destination-details.html">United Kingdom</a>
-                                                </h4>
-                                            </div>
-                                        </li>
-                                        <li class="single-destination">
-                                            <a href="destination-details.html" class="destination-img">
-                                                <img src="assets/img/home1/menu-destination-img15.jpg" alt="">
-                                            </a>
-                                            <div class="destination-content">
-                                                <h4>
-                                                    <a href="destination-details.html">Greece</a>
-                                                </h4>
-                                            </div>
-                                        </li>
-                                        <li class="single-destination">
-                                            <a href="destination-details.html" class="destination-img">
-                                                <img src="assets/img/home1/menu-destination-img16.jpg" alt="">
-                                            </a>
-                                            <div class="destination-content">
-                                                <h4>
-                                                    <a href="destination-details.html">Istanbul</a>
-                                                </h4>
-                                            </div>
-                                        </li>
-                                        <li class="single-destination">
-                                            <a href="destination-details.html" class="destination-img">
-                                                <img src="assets/img/home1/menu-destination-img17.jpg" alt="">
-                                            </a>
-                                            <div class="destination-content">
-                                                <h4>
-                                                    <a href="destination-details.html">Barcelona</a>
-                                                </h4>
-                                            </div>
-                                        </li>
-                                        <li class="single-destination">
-                                            <a href="destination-details.html" class="destination-img">
-                                                <img src="assets/img/home1/menu-destination-img18.jpg" alt="">
-                                            </a>
-                                            <div class="destination-content">
-                                                <h4>
-                                                    <a href="destination-details.html">Prague</a>
-                                                </h4>
-                                            </div>
-                                        </li>
-                                    </ul>
-                                </div>
-                                <div class="menu-destination-area" data-region="oceania-destination">
-                                    <h3>Oceania Top Destinations</h3>
-                                    <ul class="destination-list">
-                                        <li class="single-destination">
-                                            <a href="destination-details.html" class="destination-img">
-                                                <img src="assets/img/home1/menu-destination-img19.jpg" alt="">
-                                            </a>
-                                            <div class="destination-content">
-                                                <h4>
-                                                    <a href="destination-details.html">Australia</a>
-                                                </h4>
-                                            </div>
-                                        </li>
-                                        <li class="single-destination">
-                                            <a href="destination-details.html" class="destination-img">
-                                                <img src="assets/img/home1/menu-destination-img20.jpg" alt="">
-                                            </a>
-                                            <div class="destination-content">
-                                                <h4>
-                                                    <a href="destination-details.html">New Zealand</a>
-                                                </h4>
-                                            </div>
-                                        </li>
-                                        <li class="single-destination">
-                                            <a href="destination-details.html" class="destination-img">
-                                                <img src="assets/img/home1/menu-destination-img21.jpg" alt="">
-                                            </a>
-                                            <div class="destination-content">
-                                                <h4>
-                                                    <a href="destination-details.html">Fiji</a>
-                                                </h4>
-                                            </div>
-                                        </li>
-                                        <li class="single-destination">
-                                            <a href="destination-details.html" class="destination-img">
-                                                <img src="assets/img/home1/menu-destination-img22.jpg" alt="">
-                                            </a>
-                                            <div class="destination-content">
-                                                <h4>
-                                                    <a href="destination-details.html">Tonga</a>
-                                                </h4>
-                                            </div>
-                                        </li>
-                                        <li class="single-destination">
-                                            <a href="destination-details.html" class="destination-img">
-                                                <img src="assets/img/home1/menu-destination-img23.jpg" alt="">
-                                            </a>
-                                            <div class="destination-content">
-                                                <h4>
-                                                    <a href="destination-details.html">Palau</a>
-                                                </h4>
-                                            </div>
-                                        </li>
-                                        <li class="single-destination">
-                                            <a href="destination-details.html" class="destination-img">
-                                                <img src="assets/img/home1/menu-destination-img24.jpg" alt="">
-                                            </a>
-                                            <div class="destination-content">
-                                                <h4>
-                                                    <a href="destination-details.html">Vanuatu</a>
-                                                </h4>
-                                            </div>
-                                        </li>
-                                    </ul>
-                                </div>
-                                <div class="menu-destination-area" data-region="africa-destination">
-                                    <h3>Africa Top Destinations</h3>
-                                    <ul class="destination-list">
-                                        <li class="single-destination">
-                                            <a href="destination-details.html" class="destination-img">
-                                                <img src="assets/img/home1/menu-destination-img25.jpg" alt="">
-                                            </a>
-                                            <div class="destination-content">
-                                                <h4>
-                                                    <a href="destination-details.html">South Africa</a>
-                                                </h4>
-                                            </div>
-                                        </li>
-                                        <li class="single-destination">
-                                            <a href="destination-details.html" class="destination-img">
-                                                <img src="assets/img/home1/menu-destination-img26.jpg" alt="">
-                                            </a>
-                                            <div class="destination-content">
-                                                <h4>
-                                                    <a href="destination-details.html">Morocco</a>
-                                                </h4>
-                                            </div>
-                                        </li>
-                                        <li class="single-destination">
-                                            <a href="destination-details.html" class="destination-img">
-                                                <img src="assets/img/home1/menu-destination-img27.jpg" alt="">
-                                            </a>
-                                            <div class="destination-content">
-                                                <h4>
-                                                    <a href="destination-details.html">Egypt</a>
-                                                </h4>
-                                            </div>
-                                        </li>
-                                        <li class="single-destination">
-                                            <a href="destination-details.html" class="destination-img">
-                                                <img src="assets/img/home1/menu-destination-img28.jpg" alt="">
-                                            </a>
-                                            <div class="destination-content">
-                                                <h4>
-                                                    <a href="destination-details.html">Kenya</a>
-                                                </h4>
-                                            </div>
-                                        </li>
-                                        <li class="single-destination">
-                                            <a href="destination-details.html" class="destination-img">
-                                                <img src="assets/img/home1/menu-destination-img29.jpg" alt="">
-                                            </a>
-                                            <div class="destination-content">
-                                                <h4>
-                                                    <a href="destination-details.html">Tanzania</a>
-                                                </h4>
-                                            </div>
-                                        </li>
-                                        <li class="single-destination">
-                                            <a href="destination-details.html" class="destination-img">
-                                                <img src="assets/img/home1/menu-destination-img30.jpg" alt="">
-                                            </a>
-                                            <div class="destination-content">
-                                                <h4>
-                                                    <a href="destination-details.html">Mauritius</a>
-                                                </h4>
-                                            </div>
-                                        </li>
-                                    </ul>
-                                </div>
-                                <div class="menu-destination-area" data-region="middle-east-destination">
-                                    <h3>Middle East Top Destinations</h3>
-                                    <ul class="destination-list">
-                                        <li class="single-destination">
-                                            <a href="destination-details.html" class="destination-img">
-                                                <img src="assets/img/home1/menu-destination-img31.jpg" alt="">
-                                            </a>
-                                            <div class="destination-content">
-                                                <h4>
-                                                    <a href="destination-details.html">UAE</a>
-                                                </h4>
-                                            </div>
-                                        </li>
-                                        <li class="single-destination">
-                                            <a href="destination-details.html" class="destination-img">
-                                                <img src="assets/img/home1/menu-destination-img32.jpg" alt="">
-                                            </a>
-                                            <div class="destination-content">
-                                                <h4>
-                                                    <a href="destination-details.html">Saudi Arabia</a>
-                                                </h4>
-                                            </div>
-                                        </li>
-                                        <li class="single-destination">
-                                            <a href="destination-details.html" class="destination-img">
-                                                <img src="assets/img/home1/menu-destination-img33.jpg" alt="">
-                                            </a>
-                                            <div class="destination-content">
-                                                <h4>
-                                                    <a href="destination-details.html">Qatar</a>
-                                                </h4>
-                                            </div>
-                                        </li>
-                                        <li class="single-destination">
-                                            <a href="destination-details.html" class="destination-img">
-                                                <img src="assets/img/home1/menu-destination-img34.jpg" alt="">
-                                            </a>
-                                            <div class="destination-content">
-                                                <h4>
-                                                    <a href="destination-details.html">Turkey</a>
-                                                </h4>
-                                            </div>
-                                        </li>
-                                        <li class="single-destination">
-                                            <a href="destination-details.html" class="destination-img">
-                                                <img src="assets/img/home1/menu-destination-img35.jpg" alt="">
-                                            </a>
-                                            <div class="destination-content">
-                                                <h4>
-                                                    <a href="destination-details.html">Jordan</a>
-                                                </h4>
-                                            </div>
-                                        </li>
-                                        <li class="single-destination">
-                                            <a href="destination-details.html" class="destination-img">
-                                                <img src="assets/img/home1/menu-destination-img36.jpg" alt="">
-                                            </a>
-                                            <div class="destination-content">
-                                                <h4>
-                                                    <a href="destination-details.html">Kuwait</a>
-                                                </h4>
-                                            </div>
-                                        </li>
-                                    </ul>
-                                </div>
-                                <div class="menu-destination-area" data-region="north-america-destination">
-                                    <h3>North America Top Destinations</h3>
-                                    <ul class="destination-list">
-                                        <li class="single-destination">
-                                            <a href="destination-details.html" class="destination-img">
-                                                <img src="assets/img/home1/menu-destination-img37.jpg" alt="">
-                                            </a>
-                                            <div class="destination-content">
-                                                <h4>
-                                                    <a href="destination-details.html">United States</a>
-                                                </h4>
-                                            </div>
-                                        </li>
-                                        <li class="single-destination">
-                                            <a href="destination-details.html" class="destination-img">
-                                                <img src="assets/img/home1/menu-destination-img38.jpg" alt="">
-                                            </a>
-                                            <div class="destination-content">
-                                                <h4>
-                                                    <a href="destination-details.html">Canada</a>
-                                                </h4>
-                                            </div>
-                                        </li>
-                                        <li class="single-destination">
-                                            <a href="destination-details.html" class="destination-img">
-                                                <img src="assets/img/home1/menu-destination-img39.jpg" alt="">
-                                            </a>
-                                            <div class="destination-content">
-                                                <h4>
-                                                    <a href="destination-details.html">Mexico</a>
-                                                </h4>
-                                            </div>
-                                        </li>
-                                        <li class="single-destination">
-                                            <a href="destination-details.html" class="destination-img">
-                                                <img src="assets/img/home1/menu-destination-img40.jpg" alt="">
-                                            </a>
-                                            <div class="destination-content">
-                                                <h4>
-                                                    <a href="destination-details.html">Jamaica</a>
-                                                </h4>
-                                            </div>
-                                        </li>
-                                        <li class="single-destination">
-                                            <a href="destination-details.html" class="destination-img">
-                                                <img src="assets/img/home1/menu-destination-img41.jpg" alt="">
-                                            </a>
-                                            <div class="destination-content">
-                                                <h4>
-                                                    <a href="destination-details.html">Costa Rica</a>
+                                                    <a href="tours.php?destination=kerala">Kerala</a>
                                                 </h4>
                                             </div>
                                         </li>
                                     </ul>
                                 </div>
                                 <div class="menu-offer-banner">
-                                    <img src="assets/img/home1/menu-offer-banner-img.jpg" alt="">
+                                    <img src="assets/img/home1/about-img2.jpg" alt="Special Holiday Packages">
                                     <div class="offer-banner-content">
                                         <div class="badge-and-content">
-                                            <div class="banner-badge">
-                                                <img src="assets/img/home1/menu-offer-banner-badge.png" alt="">
-                                            </div>
-                                            <span>(summer offer for Dubai & Egypt upto 20%.)</span>
+                                            <span>Explore Handcrafted India Holiday Packages</span>
                                         </div>
-                                        <a href="tour-package.html" class="primary-btn1 two">
+                                        <a href="tours.php" class="primary-btn1 two">
                                             <span>See Packages</span>
                                             <span>See Packages</span>
                                         </a>

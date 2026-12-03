@@ -292,24 +292,27 @@
   });
   // Home1 Offer Slider
   var swiper = new Swiper(".home1-offer-slider", {
-    slidesPerView: 1,
+    slidesPerView: 2,
     speed: 1500,
-    spaceBetween: 24,
-    autoplay: {
-      delay: 2500,
-      disableOnInteraction: false,
-      pauseOnMouseEnter: true,
-    },
+    spaceBetween: 12,
+    autoplay: false,
+    // autoplay: {
+    //   delay: 2500,
+    //   disableOnInteraction: false,
+    //   pauseOnMouseEnter: true,
+    // },
     navigation: {
       nextEl: ".offer-slider-next",
       prevEl: ".offer-slider-prev",
     },
     breakpoints: {
       280: {
-        slidesPerView: 1,
+        slidesPerView: 2,
+        spaceBetween: 12,
       },
       386: {
-        slidesPerView: 1,
+        slidesPerView: 2,
+        spaceBetween: 15,
       },
       576: {
         slidesPerView: 2,
@@ -329,6 +332,7 @@
       },
       1400: {
         slidesPerView: 4,
+        spaceBetween: 24,
       },
     },
   });
@@ -560,14 +564,15 @@
     },
     breakpoints: {
       280: {
-        slidesPerView: 1,
+        slidesPerView: 2,
+        spaceBetween: 12,
       },
       350: {
-        slidesPerView: 1,
-        spaceBetween: 15,
+        slidesPerView: 2,
+        spaceBetween: 12,
       },
       576: {
-        slidesPerView: 1,
+        slidesPerView: 2,
         spaceBetween: 15,
       },
       768: {
@@ -603,14 +608,15 @@
     },
     breakpoints: {
       280: {
-        slidesPerView: 1,
+        slidesPerView: 2,
+        spaceBetween: 12,
       },
       350: {
-        slidesPerView: 1,
-        spaceBetween: 15,
+        slidesPerView: 2,
+        spaceBetween: 12,
       },
       576: {
-        slidesPerView: 1,
+        slidesPerView: 2,
         spaceBetween: 15,
       },
       768: {
@@ -647,14 +653,15 @@
     },
     breakpoints: {
       280: {
-        slidesPerView: 1,
+        slidesPerView: 2,
+        spaceBetween: 12,
       },
       350: {
-        slidesPerView: 1,
-        spaceBetween: 15,
+        slidesPerView: 2,
+        spaceBetween: 12,
       },
       576: {
-        slidesPerView: 1,
+        slidesPerView: 2,
         spaceBetween: 15,
       },
       768: {
