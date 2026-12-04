@@ -45,6 +45,38 @@ $initialFilters = [
 
 $filteredPackages = getFilteredPackages($tourPackages, $initialFilters);
 $totalPackages = count($filteredPackages);
+
+include_once 'includes/seo.php';
+$seoImage = 'assets/img/destination/rajasthan.jpg';
+$seoCanonical = 'tours.php';
+$seoKeywords = 'India tour packages, holiday packages, ' . $pageHeading;
+
+if ($activeDestination !== '' && isset($destinationCategories[$activeDestination])) {
+    $seoImage = $destinationCategories[$activeDestination]['image'];
+    $seoCanonical = 'tours.php?destination=' . urlencode($activeDestination);
+    $seoKeywords = $destinationCategories[$activeDestination]['name'] . ' tour packages, ' . $destinationCategories[$activeDestination]['name'] . ' holidays, Retro Holiday Trip';
+} elseif ($activeTheme !== '' && isset($themeCategories[$activeTheme])) {
+    $seoCanonical = 'tours.php?theme=' . urlencode($activeTheme);
+    $seoKeywords = $themeCategories[$activeTheme]['name'] . ', India theme tours, Retro Holiday Trip';
+} elseif ($activeTraveller !== '' && isset($travellerCategories[$activeTraveller])) {
+    $seoCanonical = 'tours.php?traveller=' . urlencode($activeTraveller);
+    $seoKeywords = $travellerCategories[$activeTraveller]['name'] . ' tour packages, Retro Holiday Trip';
+}
+
+$seo = [
+    'title' => $pageHeading . ' | Retro Holiday Trip',
+    'description' => $pageDescription,
+    'keywords' => $seoKeywords,
+    'canonical' => $seoCanonical,
+    'image' => $seoImage,
+    'schema' => [
+        '@context' => 'https://schema.org',
+        '@type' => 'CollectionPage',
+        'name' => $pageHeading,
+        'description' => $pageDescription,
+        'url' => rhtAbsoluteUrl($seoCanonical),
+    ],
+];
 ?>
 
 <!-- Breadcrumb Section Start -->

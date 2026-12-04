@@ -2,7 +2,21 @@
 ob_start();
 include 'includes/data.php';
 include 'includes/packages-data.php';
+include_once 'includes/seo.php';
 $selectedDest = trim((string)($_GET['destination'] ?? ''));
+
+$seo = [
+    'title' => 'Contact Us | Plan Your Trip with Retro Holiday Trip',
+    'description' => 'Get in touch with Retro Holiday Trip in Jaipur for custom India holiday quotes, itinerary planning, and 24/7 travel support via WhatsApp or phone.',
+    'keywords' => 'Contact Retro Holiday Trip, Jaipur travel agency phone, custom tour enquiry, WhatsApp travel booking',
+    'canonical' => 'contact.php',
+    'schema' => [
+        '@context' => 'https://schema.org',
+        '@type' => 'ContactPage',
+        'name' => 'Contact Retro Holiday Trip',
+        'url' => rhtAbsoluteUrl('contact.php'),
+    ],
+];
 ?>
 
 
@@ -60,7 +74,7 @@ $selectedDest = trim((string)($_GET['destination'] ?? ''));
                         <div class="icon">
                             <i class="fa-solid fa-phone-volume" aria-hidden="true"></i>
                         </div>
-                        <h3>Call Us Anytime</h3>
+                        <h3>Call Us</h3>
                         <strong><a href="tel:+917665333000">+91 7665333000</a></strong>
                         <p>Mon – Sat: 9:30 AM – 7:00 PM IST &bull; 24/7 Trip Support</p>
                     </div>

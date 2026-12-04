@@ -34624,6 +34624,110 @@ header.style-1 .mobile-logo-area .menu-close-btn:hover i {
   box-shadow: 0 0 0 2px rgba(220, 38, 38, 0.12);
 }
 
+.rht-sitemap-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.rht-sitemap-list li a {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--title-color);
+  font-family: var(--font-poppins);
+  font-size: 14.5px;
+  font-weight: 500;
+  text-decoration: none;
+  transition: color 0.25s ease, transform 0.25s ease;
+}
+
+.rht-sitemap-list li a i {
+  color: var(--primary-color1);
+  font-size: 12px;
+}
+
+.rht-sitemap-list li a:hover {
+  color: var(--primary-color1);
+  transform: translateX(4px);
+}
+
+.rht-sitemap-pkg-link {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 14px 16px;
+  border-radius: 12px;
+  border: 1px solid var(--borders-color);
+  background: #f8fafc;
+  text-decoration: none;
+  height: 100%;
+  transition: border-color 0.25s ease, background-color 0.25s ease, transform 0.25s ease;
+}
+
+.rht-sitemap-pkg-link strong {
+  color: var(--title-color);
+  font-family: var(--font-plusJakartaSans);
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.rht-sitemap-pkg-link span {
+  color: var(--text-color);
+  font-family: var(--font-poppins);
+  font-size: 12.5px;
+}
+
+.rht-sitemap-pkg-link:hover {
+  border-color: var(--primary-color1);
+  background: #eef5ff;
+  transform: translateY(-2px);
+}
+
+.rht-sitemap-pkg-link:hover strong {
+  color: var(--primary-color1);
+}
+
+.mobile-contact-info {
+  margin-top: 22px;
+  padding-top: 18px;
+  border-top: 1px solid var(--borders-color);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.mobile-contact-info .mobile-contact-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  color: #334155;
+  font-family: var(--font-poppins);
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.mobile-contact-info .mobile-contact-item i {
+  color: var(--primary-color1);
+  font-size: 14px;
+  margin-top: 2px;
+  flex-shrink: 0;
+}
+
+.mobile-contact-info .mobile-contact-item a {
+  color: #1e293b;
+  font-weight: 500;
+  text-decoration: none;
+  word-break: break-word;
+}
+
+.mobile-contact-info .mobile-contact-item a:hover {
+  color: var(--primary-color1);
+}
+
 @media (max-width: 991px) {
 
   .rht-enquiry-sidebar {

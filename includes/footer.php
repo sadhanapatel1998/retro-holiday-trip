@@ -86,6 +86,7 @@
                             <li><a href="tours.php">Tour Packages</a></li>
                             <li><a href="blogs.php">Travel Blog</a></li>
                             <li><a href="contact.php">Contact Us</a></li>
+                            <li><a href="sitemap.xml">Sitemap</a></li>
                         </ul>
                     </div>
                 </div>

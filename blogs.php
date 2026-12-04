@@ -1,6 +1,21 @@
 <?php
 ob_start();
 include 'includes/data.php';
+include_once 'includes/seo.php';
+
+$seo = [
+    'title' => 'Travel Blog & Guides | Retro Holiday Trip',
+    'description' => 'Read travel tips, destination guides, wildlife safari insights, and seasonal inspiration from Retro Holiday Trip experts.',
+    'keywords' => 'Retro Holiday Trip blog, India travel tips, Maldives travel guide, wildlife safari tips, Switzerland travel',
+    'canonical' => 'blogs.php',
+    'image' => 'assets/img/home1/blog-img1.jpg',
+    'schema' => [
+        '@context' => 'https://schema.org',
+        '@type' => 'Blog',
+        'name' => 'Retro Holiday Trip Travel Blog',
+        'url' => rhtAbsoluteUrl('blogs.php'),
+    ],
+];
 ?>
 
 

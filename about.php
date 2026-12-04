@@ -1,6 +1,21 @@
 <?php
 ob_start();
 include 'includes/data.php';
+include_once 'includes/seo.php';
+
+$seo = [
+    'title' => 'About Us | Retro Holiday Trip — Trusted India Travel Partner',
+    'description' => 'Learn about Retro Holiday Trip, our mission, vision, curated travel themes, and 15+ years of crafting memorable holidays across India.',
+    'keywords' => 'About Retro Holiday Trip, Jaipur travel agency, India holiday planner, custom tour operator',
+    'canonical' => 'about.php',
+    'image' => 'assets/img/home1/about-img2.jpg',
+    'schema' => [
+        '@context' => 'https://schema.org',
+        '@type' => 'AboutPage',
+        'name' => 'About Retro Holiday Trip',
+        'url' => rhtAbsoluteUrl('about.php'),
+    ],
+];
 ?>
 
 

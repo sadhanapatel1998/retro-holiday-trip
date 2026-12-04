@@ -12,6 +12,38 @@ if (!$package) {
 
 $relatedPackages = getRelatedPackages($tourPackages, $package, 3);
 $destSlug = $package['destinationSlug'];
+
+include_once 'includes/seo.php';
+$pkgCanonical = 'package-details.php?slug=' . urlencode($package['slug']);
+$pkgTitle = $package['title'] . ' (' . (int)$package['durationDays'] . 'D/' . (int)$package['durationNights'] . 'N) | ' . $package['destination'] . ' | Retro Holiday Trip';
+$seo = [
+    'title' => $pkgTitle,
+    'description' => $package['description'],
+    'keywords' => $package['title'] . ', ' . $package['destination'] . ' tour package, Retro Holiday Trip',
+    'canonical' => $pkgCanonical,
+    'image' => $package['images'][0] ?? 'assets/img/logo/retro-logo.png',
+    'type' => 'product',
+    'schema' => [
+        '@context' => 'https://schema.org',
+        '@type' => 'TouristTrip',
+        'name' => $package['title'],
+        'description' => $package['description'],
+        'touristType' => $package['destination'],
+        'image' => rhtAbsoluteUrl($package['images'][0] ?? 'assets/img/logo/retro-logo.png'),
+        'url' => rhtAbsoluteUrl($pkgCanonical),
+        'offers' => [
+            '@type' => 'Offer',
+            'price' => (int)$package['price'],
+            'priceCurrency' => 'INR',
+            'availability' => 'https://schema.org/InStock',
+        ],
+        'aggregateRating' => [
+            '@type' => 'AggregateRating',
+            'ratingValue' => (float)$package['rating'],
+            'reviewCount' => (int)$package['reviewsCount'],
+        ],
+    ],
+];
 ?>
 
 <!-- Breadcrumb Section Start -->

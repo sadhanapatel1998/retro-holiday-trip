@@ -77,42 +77,42 @@ $themes = [
 
 $testimonials = [
     [
-        'title' => 'Good Support!',
-        'review' => 'Our honeymoon package to the Maldives was beyond amazing! The Retro Holiday Trip team took care of every detail.',
+        'title' => 'Royal Rajasthan Experience!',
+        'review' => 'Our Rajasthan heritage package covering Jaipur, Jodhpur, and Udaipur was beyond amazing! The Retro Holiday Trip team arranged great stays and smooth private transfers.',
         'name' => 'Jatin Pal',
-        'designation' => 'Verified Traveler',
+        'designation' => 'Rajasthan Tour Traveler',
         'image' => 'user-icon.png',
         'rating' => 5
     ],
     [
-        'title' => 'Excellent Trip!',
-        'review' => 'Retro Holiday Trip is superb! The team is so friendly, responsive, and helpful. Highly recommended.',
+        'title' => 'Unforgettable Ladakh Trip!',
+        'review' => 'From Pangong Lake to Nubra Valley, our Leh Ladakh package was super well-coordinated. The team stayed responsive throughout the mountain journey.',
         'name' => 'Sadhana Patel',
-        'designation' => 'Verified Traveler',
+        'designation' => 'Leh Ladakh Traveler',
         'image' => 'user-icon.png',
         'rating' => 5
     ],
     [
-        'title' => 'Perfect Itinerary!',
-        'review' => 'Our trip to Vietnam was perfectly organized from start to finish. Highly recommended for international travel.',
+        'title' => 'Dream Kashmir Honeymoon!',
+        'review' => 'Our Kashmir honeymoon package with Dal Lake houseboat stay and Gulmarg sightseeing was perfectly organized from start to finish. Truly memorable!',
         'name' => 'Mehak Kapoor',
-        'designation' => 'Verified Traveler',
+        'designation' => 'Kashmir Package Traveler',
         'image' => 'user-icon.png',
         'rating' => 5
     ],
     [
-        'title' => 'Great Visitors Venue!',
-        'review' => 'Thank you so much for your work on our honeymoon. We really did have such an unforgettable time.',
+        'title' => 'Relaxing Kerala Family Holiday!',
+        'review' => 'Thank you for planning our Kerala package across Munnar tea gardens and Alleppey backwaters. Everything was comfortable and hassle-free for our family.',
         'name' => 'Rahul Sharma',
-        'designation' => 'Verified Traveler',
+        'designation' => 'Kerala Tour Traveler',
         'image' => 'user-icon.png',
         'rating' => 5
     ],
     [
-        'title' => 'Fantastic Service!',
-        'review' => 'We have returned from Greece and want to let you know how terrific the trip was! Everything was great.',
+        'title' => 'Amazing Andaman Escape!',
+        'review' => 'We just returned from our Andaman & Nicobar package at Havelock and Radhanagar Beach—ferry bookings, hotels, and sightseeing were all spot on.',
         'name' => 'Manish Rathore',
-        'designation' => 'Verified Traveler',
+        'designation' => 'Andaman Package Traveler',
         'image' => 'user-icon.png',
         'rating' => 5
     ]

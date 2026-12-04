@@ -1,3 +1,4 @@
+<?php include_once __DIR__ . '/includes/seo.php'; ?>
 <!doctype html>
 <html lang="en">
 
@@ -6,8 +7,8 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
 
-    <!-- Title -->
-    <title>Retro Holiday Trip.</title>
+    <!-- Dynamic SEO Meta Tags -->
+    <?php rhtRenderSeoTags($seo ?? []); ?>
 
     <!-- Standard Favicon -->
     <link rel="icon" type="image/x-icon" href="assets/favicon/favicon.ico">

@@ -1,3 +1,10 @@
+<?php
+$currentPage = basename($_SERVER['SCRIPT_NAME'] ?? 'index.php');
+$isHomeActive = ($currentPage === 'index.php' || $currentPage === '');
+$isDestinationActive = in_array($currentPage, ['tours.php', 'package-details.php'], true);
+$isAboutActive = ($currentPage === 'about.php');
+$isContactActive = ($currentPage === 'contact.php');
+?>
 <!-- header Section Start-->
 <header class="header-area style-1">
     <div class="topbar-area">
@@ -56,12 +63,12 @@
                     </div>
                 </div>
                 <ul class="menu-list">
-                    <li class="active">
+                    <li class="<?php echo $isHomeActive ? 'active' : ''; ?>">
                         <a href="index.php" class="drop-down">
                            Home
                         </a>
                     </li>
-                    <li class="menu-item-has-children position-inherit">
+                    <li class="menu-item-has-children position-inherit<?php echo $isDestinationActive ? ' active' : ''; ?>">
                         <a href="tours.php" class="drop-down">
                             Destination
                             <i class="bi bi-caret-down-fill"></i>
@@ -189,8 +196,8 @@
                             </div>
                         </div>
                     </li>
-                    <li><a href="about.php">About Us</a></li>
-                    <li><a href="contact.php">Contact</a></li>
+                    <li class="<?php echo $isAboutActive ? 'active' : ''; ?>"><a href="about.php">About Us</a></li>
+                    <li class="<?php echo $isContactActive ? 'active' : ''; ?>"><a href="contact.php">Contact</a></li>
                 </ul>
                 <div class="btn-grp d-lg-none d-flex">
                     <a href="https://wa.me/917665333000" target="_blank" class="ai-btn">
@@ -215,6 +222,16 @@
                         </svg>
                         +91 76653 33000
                     </a>
+                </div>
+                <div class="mobile-contact-info d-lg-none">
+                    <div class="mobile-contact-item">
+                        <i class="bi bi-geo-alt-fill" aria-hidden="true"></i>
+                        <span>Shop No.- 15, Vijay Nagar D, Kartarpura Phatak, Jaipur, Rajasthan PIN - 302015</span>
+                    </div>
+                    <div class="mobile-contact-item">
+                        <i class="bi bi-envelope-fill" aria-hidden="true"></i>
+                        <a href="mailto:retroholidaytrip@gmail.com">retroholidaytrip@gmail.com</a>
+                    </div>
                 </div>
             </div>
         </div>

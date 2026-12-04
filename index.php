@@ -1,6 +1,31 @@
 <?php
 ob_start();
 include 'includes/data.php';
+include_once 'includes/seo.php';
+
+$seo = [
+    'title' => 'Retro Holiday Trip | Curated India Holiday Packages & Custom Tours',
+    'description' => 'Discover handcrafted India holiday packages across Rajasthan, Leh Ladakh, Kashmir, Kerala, Goa, and Andaman with curated stays and 24/7 travel support.',
+    'keywords' => 'Retro Holiday Trip, India tour packages, Rajasthan holiday, Leh Ladakh trips, Kashmir packages, Kerala tours, custom holiday packages',
+    'canonical' => 'index.php',
+    'image' => 'assets/img/destination/rajasthan.jpg',
+    'schema' => [
+        '@context' => 'https://schema.org',
+        '@type' => 'TravelAgency',
+        'name' => 'Retro Holiday Trip',
+        'url' => rhtAbsoluteUrl('index.php'),
+        'telephone' => '+91-7665333000',
+        'email' => 'retroholidaytrip@gmail.com',
+        'address' => [
+            '@type' => 'PostalAddress',
+            'streetAddress' => 'Shop No.- 15, Vijay Nagar D, Kartarpura Phatak',
+            'addressLocality' => 'Jaipur',
+            'addressRegion' => 'Rajasthan',
+            'postalCode' => '302015',
+            'addressCountry' => 'IN',
+        ],
+    ],
+];
 ?>
 
 <div class="home1-banner-section mb-80">
@@ -247,10 +272,12 @@ include 'includes/data.php';
                     <?php foreach ($themes as $theme): ?>
                         <div class="swiper-slide">
                             <div class="destination-card">
+                                <a href="<?php echo htmlspecialchars($theme['link']); ?>">
                                 <div class="destination-img">
-                                    <img src="assets/img/themes/<?php echo htmlspecialchars($theme['image']); ?>"
-                                        alt="<?php echo htmlspecialchars($theme['title']); ?>">
+                                        <img src="assets/img/themes/<?php echo htmlspecialchars($theme['image']); ?>"
+                                            alt="<?php echo htmlspecialchars($theme['title']); ?>">
                                 </div>
+                                </a>
                                 <div class="destination-content">
                                     <h3>
                                         <a href="<?php echo htmlspecialchars($theme['link']); ?>">
@@ -436,7 +463,8 @@ include 'includes/data.php';
                 data-wow-duration="1500ms">
                 <span><i class="fa-solid fa-earth-asia" aria-hidden="true"></i> Trusted Worldwide</span>
                 <h2>We’ve Real Experience!</h2>
-                <p>Crafting unforgettable holidays across India and worldwide with curated stays and trusted local support.</p>
+                <p>Crafting unforgettable holidays across India and worldwide with curated stays and trusted local
+                    support.</p>
             </div>
             <div class="row g-4">
                 <div class="col-lg-3 col-sm-6">
@@ -454,7 +482,7 @@ include 'includes/data.php';
                 <div class="col-lg-3 col-sm-6">
                     <div class="single-counter">
                         <h2><strong class="counter_number">1500</strong></h2>
-                        <span>Happy Travelers Since 2014.</span>
+                        <span>Happy Travelers Since 2016.</span>
                     </div>
                 </div>
                 <div class="col-lg-3 col-sm-6">
@@ -465,9 +493,12 @@ include 'includes/data.php';
                 </div>
             </div>
             <div class="counter-trust-strip">
-                <span class="trust-item"><i class="fa-solid fa-circle-check" aria-hidden="true"></i> Handpicked Hotels &amp; Resorts</span>
-                <span class="trust-item"><i class="fa-solid fa-shield-halved" aria-hidden="true"></i> Transparent Pricing</span>
-                <span class="trust-item"><i class="fa-solid fa-headset" aria-hidden="true"></i> 24/7 On-Trip Assistance</span>
+                <span class="trust-item"><i class="fa-solid fa-circle-check" aria-hidden="true"></i> Handpicked Hotels
+                    &amp; Resorts</span>
+                <span class="trust-item"><i class="fa-solid fa-shield-halved" aria-hidden="true"></i> Transparent
+                    Pricing</span>
+                <span class="trust-item"><i class="fa-solid fa-headset" aria-hidden="true"></i> 24/7 On-Trip
+                    Assistance</span>
             </div>
         </div>
     </div>
@@ -486,7 +517,7 @@ include 'includes/data.php';
                 </div>
             </div>
             <div class="col-lg-auto">
-                <a href="blog.php" class="primary-btn1 two transparent">
+                <a href="blogs.php" class="primary-btn1 two transparent">
                     <span>View All Blogs</span>
                     <span>View All Blogs</span>
                 </a>
