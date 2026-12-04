@@ -79,7 +79,7 @@ $testimonials = [
     [
         'title' => 'Good Support!',
         'review' => 'Our honeymoon package to the Maldives was beyond amazing! The Retro Holiday Trip team took care of every detail.',
-        'name' => 'Robert Kcarery',
+        'name' => 'Jatin Pal',
         'designation' => 'Verified Traveler',
         'image' => 'user-icon.png',
         'rating' => 5
@@ -87,7 +87,7 @@ $testimonials = [
     [
         'title' => 'Excellent Trip!',
         'review' => 'Retro Holiday Trip is superb! The team is so friendly, responsive, and helpful. Highly recommended.',
-        'name' => 'Mrs. Emelia Jong',
+        'name' => 'Sadhana Patel',
         'designation' => 'Verified Traveler',
         'image' => 'user-icon.png',
         'rating' => 5
@@ -95,7 +95,7 @@ $testimonials = [
     [
         'title' => 'Perfect Itinerary!',
         'review' => 'Our trip to Vietnam was perfectly organized from start to finish. Highly recommended for international travel.',
-        'name' => 'Anderson',
+        'name' => 'Mehak Kapoor',
         'designation' => 'Verified Traveler',
         'image' => 'user-icon.png',
         'rating' => 5
@@ -103,7 +103,7 @@ $testimonials = [
     [
         'title' => 'Great Visitors Venue!',
         'review' => 'Thank you so much for your work on our honeymoon. We really did have such an unforgettable time.',
-        'name' => 'James Bonde',
+        'name' => 'Rahul Sharma',
         'designation' => 'Verified Traveler',
         'image' => 'user-icon.png',
         'rating' => 5
@@ -111,7 +111,7 @@ $testimonials = [
     [
         'title' => 'Fantastic Service!',
         'review' => 'We have returned from Greece and want to let you know how terrific the trip was! Everything was great.',
-        'name' => 'Amber Lashleye',
+        'name' => 'Manish Rathore',
         'designation' => 'Verified Traveler',
         'image' => 'user-icon.png',
         'rating' => 5

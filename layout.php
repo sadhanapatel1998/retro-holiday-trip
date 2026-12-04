@@ -20,22 +20,14 @@
 
     <!-- Bootstrap CSS -->
     <link href="assets/css/bootstrap.min.css" rel="stylesheet">
-    <link href="assets/css/jquery-ui.css" rel="stylesheet">
     <!-- Bootstrap Icon CSS -->
     <link href="assets/css/bootstrap-icons.css" rel="stylesheet">
-    <!-- CSS -->
+    <!-- Animate CSS -->
     <link href="assets/css/animate.min.css" rel="stylesheet">
-    <!-- FancyBox CSS -->
-    <link href="assets/css/jquery.fancybox.min.css" rel="stylesheet">
     <!-- Nice Select CSS -->
     <link href="assets/css/nice-select.css" rel="stylesheet">
     <!-- Swiper slider CSS -->
     <link rel="stylesheet" href="assets/css/swiper-bundle.min.css">
-    <!-- BoxIcon  CSS -->
-    <link href="assets/css/boxicons.min.css" rel="stylesheet">
-    <!--  Calendar CSS  -->
-    <link rel="stylesheet" href="assets/css/calendar-css.css">
-    <link rel="stylesheet" href="assets/css/leaflet.css">
     <!--  Style CSS  -->
     <link rel="stylesheet" href="assets/css/style.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
@@ -127,115 +119,6 @@
         </svg>
     </div>
 
-    <!-- Map View Modal section Start-->
-    <div class="modal map-view-modal fade" id="mapViewModal" tabindex="-1" aria-hidden="true">
-        <div class="modal-dialog modal-dialog-centered">
-            <div class="modal-content">
-                <button type="button" class="close-btn" data-bs-dismiss="modal" aria-label="Close">
-                    <svg width="10" height="10" viewbox="0 0 10 10" xmlns="http://www.w3.org/2000/svg">
-                        <path
-                            d="M2.00247 0.500545C1.79016 0.505525 1.58918 0.582706 1.4362 0.735547L0.694403 1.479C0.345704 1.82743 0.389689 2.43243 0.79164 2.83493L3.00694 5.05341L0.79164 7.27092C0.389689 7.67328 0.345566 8.27842 0.694403 8.62753L1.4362 9.37044C1.7849 9.71872 2.38879 9.67543 2.7913 9.27293L5.00659 7.05473L7.22189 9.27293C7.62467 9.67543 8.22898 9.71872 8.57699 9.37044L9.31989 8.62753C9.6679 8.27856 9.62461 7.67342 9.22182 7.27092L7.00653 5.05341L9.22182 2.83493C9.62461 2.43243 9.6679 1.82743 9.31989 1.479L8.57699 0.735547C8.22898 0.386433 7.62467 0.430557 7.22189 0.833614L5.00659 3.05126L2.7913 0.833753C2.56515 0.606635 2.27482 0.493906 2.00247 0.500545Z">
-                        </path>
-                    </svg>
-                </button>
-                <div class="title-area">
-                    <a href="https://business.google.com/reviews" class="rating-area">
-                        <ul class="rating">
-                            <li><i class="bi bi-star-fill"></i></li>
-                            <li><i class="bi bi-star-fill"></i></li>
-                            <li><i class="bi bi-star-fill"></i></li>
-                            <li><i class="bi bi-star-fill"></i></li>
-                            <li><i class="bi bi-star-fill"></i></li>
-                        </ul>
-                        <span>(4.9)</span>
-                    </a>
-                    <h2 class="modal-title" id="ratingModalLabel">
-                        Bali Tropical Island Retreat
-                    </h2>
-                    <ul class="package-features">
-                        <li>
-                            <svg width="10" height="10" viewbox="0 0 10 10" xmlns="http://www.w3.org/2000/svg">
-                                <path
-                                    d="M9.61933 3.0722L4.05903 8.6355C3.97043 8.7211 3.85813 8.7655 3.74593 8.7655C3.68772 8.76559 3.63008 8.75415 3.57632 8.73184C3.52256 8.70952 3.47376 8.67678 3.43272 8.6355L0.380725 5.5835C0.206425 5.4121 0.206425 5.1315 0.380725 4.9572L1.45912 3.8758C1.62462 3.7104 1.92002 3.7104 2.08552 3.8758L3.74593 5.5362L7.91463 1.3645C7.95569 1.32334 8.00445 1.29068 8.05814 1.26837C8.11183 1.24607 8.16939 1.23456 8.22753 1.2345C8.34563 1.2345 8.45792 1.2818 8.54063 1.3645L9.61903 2.446C9.79363 2.6203 9.79363 2.9009 9.61933 3.0722Z">
-                                </path>
-                            </svg>
-                            No Booking Fee
-                        </li>
-                        <li>
-                            <svg width="10" height="10" viewbox="0 0 10 10" xmlns="http://www.w3.org/2000/svg">
-                                <path
-                                    d="M9.61933 3.0722L4.05903 8.6355C3.97043 8.7211 3.85813 8.7655 3.74593 8.7655C3.68772 8.76559 3.63008 8.75415 3.57632 8.73184C3.52256 8.70952 3.47376 8.67678 3.43272 8.6355L0.380725 5.5835C0.206425 5.4121 0.206425 5.1315 0.380725 4.9572L1.45912 3.8758C1.62462 3.7104 1.92002 3.7104 2.08552 3.8758L3.74593 5.5362L7.91463 1.3645C7.95569 1.32334 8.00445 1.29068 8.05814 1.26837C8.11183 1.24607 8.16939 1.23456 8.22753 1.2345C8.34563 1.2345 8.45792 1.2818 8.54063 1.3645L9.61903 2.446C9.79363 2.6203 9.79363 2.9009 9.61933 3.0722Z">
-                                </path>
-                            </svg>
-                            Best Price Ever
-                        </li>
-                    </ul>
-                </div>
-                <div class="modal-body">
-                    <div class="map-wrapper">
-                        <div class="map-area">
-                            <div id="mapModal"></div>
-                        </div>
-                        <div class="map-info">
-                            <div class="map-info-title-area">
-                                <h3>
-                                    <img src="assets/img/home1/icon/carbon-icon.svg" alt="">
-                                    100% Carbon Neutral.
-                                </h3>
-                                <p>
-                                    Indonesia is not just a destination—it’s a collection of
-                                    over <strong>17,000 islands</strong>, each offering
-                                    something unique.
-                                </p>
-                            </div>
-                            <div class="tour-schedule">
-                                <div class="schedule-stop">
-                                    <div class="schedule-badge">Start</div>
-                                    <div class="schedule-content">
-                                        <h4>Bali, Indonesia</h4>
-                                        <span>Departure: 8:00 am - 8:30 am</span>
-                                    </div>
-                                </div>
-                                <ul class="schedule-points">
-                                    <li>Yogyakarta (Java).</li>
-                                    <li>Komodo National Park.</li>
-                                    <li>Raja Ampat Archipelago.</li>
-                                    <li>Mount Bromo (East Java).</li>
-                                    <li>Gili Islands (near Lombok).</li>
-                                    <li>Tumpak Sewu Waterfall.</li>
-                                </ul>
-                                <div class="schedule-stop">
-                                    <div class="schedule-badge">End</div>
-                                    <div class="schedule-content">
-                                        <h4>Bali, Indonesia</h4>
-                                        <span>Arrival: 9:00 pm - 10:30 pm</span>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="bottom-area">
-                        <a href="tour-package-details.html" class="primary-btn1 two">
-                            <span> Book Now</span>
-                            <span>Book Now </span>
-                        </a>
-                        <span class="notes">
-                            <svg width="14" height="14" viewbox="0 0 14 14" xmlns="http://www.w3.org/2000/svg">
-                                <rect width="14" height="14" rx="7"></rect>
-                                <path
-                                    d="M10.6947 5.45771L6.24644 9.90835C6.17556 9.97683 6.08572 10.0123 5.99596 10.0123C5.9494 10.0124 5.90328 10.0033 5.86027 9.98542C5.81727 9.96757 5.77822 9.94138 5.7454 9.90835L3.3038 7.46675C3.16436 7.32963 3.16436 7.10515 3.3038 6.96571L4.16652 6.10059C4.29892 5.96827 4.53524 5.96827 4.66764 6.10059L5.99596 7.42891L9.33092 4.09155C9.36377 4.05862 9.40278 4.03249 9.44573 4.01465C9.48868 3.9968 9.53473 3.98759 9.58124 3.98755C9.67572 3.98755 9.76556 4.02539 9.83172 4.09155L10.6944 4.95675C10.8341 5.09619 10.8341 5.32067 10.6947 5.45771Z">
-                                </path>
-                            </svg>
-                            No Hidden Fee, Secure Booking
-                        </span>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
-    <!-- Map View Modal section End-->
-
-
 
     <?php require_once("includes/header.php") ?>
     <?= $content ?? ''; ?>
@@ -244,30 +127,15 @@
 
 
     <!--  Main jQuery  -->
-    <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script>
     <script src="assets/js/jquery-3.7.1.min.js"></script>
-
-    <script src="assets/js/jquery-ui.js"></script>
-    <script src="assets/js/moment.min.js"></script>
-    <!-- Popper and Bootstrap JS -->
+    <!-- Bootstrap JS -->
     <script src="assets/js/bootstrap.min.js"></script>
-    <script src="assets/js/popper.min.js"></script>
     <!-- Swiper slider JS -->
     <script src="assets/js/swiper-bundle.min.js"></script>
     <!-- Wow JS -->
     <script src="assets/js/wow.min.js"></script>
     <!-- Nice Select JS -->
     <script src="assets/js/jquery.nice-select.min.js"></script>
-    <!-- Gsap  JS -->
-    <script src="assets/js/gsap.min.js"></script>
-    <script src="assets/js/ScrollTrigger.min.js"></script>
-    <!-- FancyBox  JS -->
-    <script src="assets/js/jquery.fancybox.min.js"></script>
-    <!-- Calendar JS -->
-    <script src="assets/js/helper.js"></script>
-    <script src="assets/js/custom-range-calendar.js"></script>
-    <script src="assets/js/custom-calendar.js"></script>
-    <script src="assets/js/leaflet.js"></script>
     <!-- Custom JS -->
     <script src="assets/js/custom.js"></script>
 </body>

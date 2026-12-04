@@ -22,7 +22,7 @@ include 'includes/data.php';
     </div>
 </div>
 
-<!-- Destinations Section Start-->
+<!-- Trending Destinations Section Start-->
 <div class="home1-offer-section mb-80">
     <div class="container">
 
@@ -40,6 +40,9 @@ include 'includes/data.php';
                             <div class="offer-card">
                                 <img src="<?= htmlspecialchars($destination['image']); ?>"
                                     alt="<?= htmlspecialchars($destination['name']); ?>" class="offer-img">
+                                <div class="offer-card-title">
+                                    <h3><?= htmlspecialchars($destination['name']); ?></h3>
+                                </div>
                                 <div class="offer-info">
                                     <div class="offer-info-content">
                                         <h3>
@@ -86,7 +89,7 @@ include 'includes/data.php';
 
     </div>
 </div>
-<!-- Destinations Section End-->
+<!-- Trending Destinations Section End-->
 
 <!-- About Section Start -->
 <div class="home1-about-section pt-100 pb-80 mb-80" style="background-image:url(assets/img/home1/home1-tour-package-section-bg.png),
@@ -109,7 +112,7 @@ include 'includes/data.php';
                         smooth, comfortable, and hassle-free. We focus on your preferences to help
                         create journeys worth remembering.
                     </p>
-                    <a href="about.html" class="primary-btn1 two">
+                    <a href="about.php" class="primary-btn1 two">
                         <span>Discover More</span>
                         <span>Discover More</span>
                     </a>
@@ -230,7 +233,7 @@ include 'includes/data.php';
 </div>
 <!-- About Section End -->
 
-<!-- home1 Destination Section Start -->
+<!-- Top Destinations Section Start -->
 <div class="home1-destination-section mb-60">
     <div class="container">
         <div class="section-title text-center mb-60 wow animate fadeInDown" data-wow-delay="200ms"
@@ -279,7 +282,7 @@ include 'includes/data.php';
         </div>
     </div>
 </div>
-<!-- home1 Destination Section End -->
+<!-- Top Destinations Section End -->
 
 <!-- Testimonial Section Start -->
 <div class="home1-testimonial-section mb-80" style="background-image:
@@ -431,25 +434,26 @@ include 'includes/data.php';
         <div class="counter-wrapper">
             <div class="section-title text-center wow animate fadeInDown" data-wow-delay="200ms"
                 data-wow-duration="1500ms">
-                <span>Trusted Worldwide</span>
+                <span><i class="fa-solid fa-earth-asia" aria-hidden="true"></i> Trusted Worldwide</span>
                 <h2>We’ve Real Experience!</h2>
+                <p>Crafting unforgettable holidays across India and worldwide with curated stays and trusted local support.</p>
             </div>
             <div class="row g-4">
                 <div class="col-lg-3 col-sm-6">
                     <div class="single-counter">
-                        <h2><strong class="counter_number">26</strong>K+</h2>
+                        <h2><strong class="counter_number">5</strong>K+</h2>
                         <span>Successfully Tours Completed.</span>
                     </div>
                 </div>
                 <div class="col-lg-3 col-sm-6">
                     <div class="single-counter">
-                        <h2><strong class="counter_number">15</strong>+</h2>
+                        <h2><strong class="counter_number">10</strong>+</h2>
                         <span>Years of Travel Experience.</span>
                     </div>
                 </div>
                 <div class="col-lg-3 col-sm-6">
                     <div class="single-counter">
-                        <h2><strong class="counter_number">15000</strong></h2>
+                        <h2><strong class="counter_number">1500</strong></h2>
                         <span>Happy Travelers Since 2014.</span>
                     </div>
                 </div>
@@ -459,6 +463,11 @@ include 'includes/data.php';
                         <span>Traveler Satisfaction Rate.</span>
                     </div>
                 </div>
+            </div>
+            <div class="counter-trust-strip">
+                <span class="trust-item"><i class="fa-solid fa-circle-check" aria-hidden="true"></i> Handpicked Hotels &amp; Resorts</span>
+                <span class="trust-item"><i class="fa-solid fa-shield-halved" aria-hidden="true"></i> Transparent Pricing</span>
+                <span class="trust-item"><i class="fa-solid fa-headset" aria-hidden="true"></i> 24/7 On-Trip Assistance</span>
             </div>
         </div>
     </div>
@@ -472,14 +481,14 @@ include 'includes/data.php';
             data-wow-delay="200ms" data-wow-duration="1500ms">
             <div class="col-lg-7">
                 <div class="section-title">
-                    <span>Get to know more with Retro Holiday Trip</span>
-                    <h2>Travel Tips & Inspirations.</h2>
+                    <span>Travel Stories & Guides</span>
+                    <h2>Explore, Discover & Get Inspired.</h2>
                 </div>
             </div>
             <div class="col-lg-auto">
-                <a href="blog.html" class="primary-btn1 two transparent">
-                    <span>View All Inspiration</span>
-                    <span>View All Inspiration</span>
+                <a href="blog.php" class="primary-btn1 two transparent">
+                    <span>View All Blogs</span>
+                    <span>View All Blogs</span>
                 </a>
             </div>
         </div>
@@ -487,10 +496,10 @@ include 'includes/data.php';
             <div class="col-lg-4 col-md-6 wow animate fadeInUp" data-wow-delay="200ms" data-wow-duration="1500ms">
                 <div class="blog-card">
                     <div class="blog-img-wrap">
-                        <a class="blog-img" href="blog-details.html">
-                            <img src="assets/img/home1/blog-img1.jpg" alt="Best Time to Visit the Maldives">
+                        <a class="blog-img" href="blogs.php">
+                            <img src="assets/img/blog/blog-img1.jpg" alt="Explore the Royal Heritage of Rajasthan">
                         </a>
-                        <a class="location" href="blog.html">
+                        <a class="location" href="blogs.php">
                             <svg width="14" height="14" viewbox="0 0 14 14" xmlns="http://www.w3.org/2000/svg">
                                 <path
                                     d="M6.83615 0C3.77766 0 1.28891 2.48879 1.28891 5.54892C1.28891 7.93837 4.6241 11.8351 6.05811 13.3994C6.25669 13.6175 6.54154 13.7411 6.83615 13.7411C7.13076 13.7411 7.41561 13.6175 7.6142 13.3994C9.04821 11.8351 12.3834 7.93833 12.3834 5.54892C12.3834 2.48879 9.89464 0 6.83615 0ZM7.31469 13.1243C7.18936 13.2594 7.02008 13.3342 6.83615 13.3342C6.65222 13.3342 6.48295 13.2594 6.35761 13.1243C4.95614 11.5959 1.69584 7.79515 1.69584 5.54896C1.69584 2.7134 4.00067 0.406933 6.83615 0.406933C9.67164 0.406933 11.9765 2.7134 11.9765 5.54896C11.9765 7.79515 8.71617 11.5959 7.31469 13.1243Z">
@@ -499,28 +508,21 @@ include 'includes/data.php';
                                     d="M6.83618 8.54529C8.4624 8.54529 9.7807 7.22698 9.7807 5.60077C9.7807 3.97456 8.4624 2.65625 6.83618 2.65625C5.20997 2.65625 3.89166 3.97456 3.89166 5.60077C3.89166 7.22698 5.20997 8.54529 6.83618 8.54529Z">
                                 </path>
                             </svg>
-                            Maldives Beach
+                            Rajasthan
                         </a>
                     </div>
                     <div class="blog-content">
-                        <div class="blog-meta">
-                            <span class="blog-tag">Beach Guide</span>
-                            <span class="blog-read-time"><i class="fa-regular fa-clock" aria-hidden="true"></i> 4 min
-                                read</span>
-                        </div>
-                        <h2>
-                            <a href="blog-details.html">Best Time to Visit the Maldives for a Perfect Beach
-                                Escape.</a>
-                        </h2>
-                        <p>
-                            The Maldives is a dream destination known for its
-                            crystal-clear lagoons and luxury overwater villas.
-                        </p>
                         <div class="blog-author-date">
-                            <span class="blog-author"><i class="fa-regular fa-user" aria-hidden="true"></i> Aarav Mehta</span>
-                            <time class="blog-date" datetime="2026-11-18"><i class="fa-regular fa-calendar" aria-hidden="true"></i> 18 Nov 2026</time>
+                            <span class="blog-author"><i class="fa-regular fa-user" aria-hidden="true"></i>Travel
+                                Team</span>
+                            <time class="blog-date" datetime="2026-11-18"><i class="fa-regular fa-calendar"
+                                    aria-hidden="true"></i> 18 Nov 2026</time>
                         </div>
-                        <a href="blog-details.html" class="read-more-btn">
+                        <h2 class="mb-4">
+                            <a href="blogs.php">Discover Rajasthan: A Journey Through Royal India.</a>
+                        </h2>
+
+                        <a href="blogs.php" class="read-more-btn">
                             <span>Read More</span>
                             <svg width="9" height="9" viewbox="0 0 9 9" xmlns="http://www.w3.org/2000/svg">
                                 <g>
@@ -534,10 +536,10 @@ include 'includes/data.php';
             <div class="col-lg-4 col-md-6 wow animate fadeInUp" data-wow-delay="400ms" data-wow-duration="1500ms">
                 <div class="blog-card">
                     <div class="blog-img-wrap">
-                        <a class="blog-img" href="blog-details.html">
-                            <img src="assets/img/home1/blog-img2.jpg" alt="Wildlife Adventure Africa Safari">
+                        <a class="blog-img" href="blogs.php">
+                            <img src="assets/img/blog/blog-img2.jpg" alt="Discover the Scenic Beauty of Leh Ladakh">
                         </a>
-                        <a class="location" href="blog.html">
+                        <a class="location" href="blogs.php">
                             <svg width="14" height="14" viewbox="0 0 14 14" xmlns="http://www.w3.org/2000/svg">
                                 <path
                                     d="M6.83615 0C3.77766 0 1.28891 2.48879 1.28891 5.54892C1.28891 7.93837 4.6241 11.8351 6.05811 13.3994C6.25669 13.6175 6.54154 13.7411 6.83615 13.7411C7.13076 13.7411 7.41561 13.6175 7.6142 13.3994C9.04821 11.8351 12.3834 7.93833 12.3834 5.54892C12.3834 2.48879 9.89464 0 6.83615 0ZM7.31469 13.1243C7.18936 13.2594 7.02008 13.3342 6.83615 13.3342C6.65222 13.3342 6.48295 13.2594 6.35761 13.1243C4.95614 11.5959 1.69584 7.79515 1.69584 5.54896C1.69584 2.7134 4.00067 0.406933 6.83615 0.406933C9.67164 0.406933 11.9765 2.7134 11.9765 5.54896C11.9765 7.79515 8.71617 11.5959 7.31469 13.1243Z">
@@ -546,29 +548,20 @@ include 'includes/data.php';
                                     d="M6.83618 8.54529C8.4624 8.54529 9.7807 7.22698 9.7807 5.60077C9.7807 3.97456 8.4624 2.65625 6.83618 2.65625C5.20997 2.65625 3.89166 3.97456 3.89166 5.60077C3.89166 7.22698 5.20997 8.54529 6.83618 8.54529Z">
                                 </path>
                             </svg>
-                            South Africa
+                            Leh Ladakh
                         </a>
                     </div>
                     <div class="blog-content">
-                        <div class="blog-meta">
-                            <span class="blog-tag">Wildlife Safari</span>
-                            <span class="blog-read-time"><i class="fa-regular fa-clock" aria-hidden="true"></i> 5 min
-                                read</span>
-                        </div>
-                        <h2>
-                            <a href="blog-details.html">What to Expect on Your First Wildlife Adventure Africa
-                                Safari.</a>
-                        </h2>
-                        <p>
-                            An African safari is one of the most exciting travel
-                            experiences in the world. Visitors can witness the Big Five
-                            wildlife.
-                        </p>
                         <div class="blog-author-date">
-                            <span class="blog-author"><i class="fa-regular fa-user" aria-hidden="true"></i> Priya Sharma</span>
-                            <time class="blog-date" datetime="2026-11-10"><i class="fa-regular fa-calendar" aria-hidden="true"></i> 10 Nov 2026</time>
+                            <span class="blog-author"><i class="fa-regular fa-user" aria-hidden="true"></i> Travel Team
+                            </span>
+                            <time class="blog-date" datetime="2026-11-10"><i class="fa-regular fa-calendar"
+                                    aria-hidden="true"></i> 10 Nov 2026</time>
                         </div>
-                        <a href="blog-details.html" class="read-more-btn">
+                        <h2 class="mb-4">
+                            <a href="blogs.php">Leh Ladakh: The Ultimate Mountain Adventure.</a>
+                        </h2>
+                        <a href="blogs.php" class="read-more-btn">
                             <span>Read More</span>
                             <svg width="9" height="9" viewbox="0 0 9 9" xmlns="http://www.w3.org/2000/svg">
                                 <g>
@@ -582,10 +575,10 @@ include 'includes/data.php';
             <div class="col-lg-4 col-md-6 wow animate fadeInUp" data-wow-delay="600ms" data-wow-duration="1500ms">
                 <div class="blog-card">
                     <div class="blog-img-wrap">
-                        <a class="blog-img" href="blog-details.html">
-                            <img src="assets/img/home1/blog-img3.jpg" alt="Top Places to Visit in Switzerland">
+                        <a class="blog-img" href="blogs.php">
+                            <img src="assets/img/blog/blog-img3.jpg" alt="Explore the Backwaters and Beauty of Kerala">
                         </a>
-                        <a class="location" href="blog.html">
+                        <a class="location" href="blogs.php">
                             <svg width="14" height="14" viewbox="0 0 14 14" xmlns="http://www.w3.org/2000/svg">
                                 <path
                                     d="M6.83615 0C3.77766 0 1.28891 2.48879 1.28891 5.54892C1.28891 7.93837 4.6241 11.8351 6.05811 13.3994C6.25669 13.6175 6.54154 13.7411 6.83615 13.7411C7.13076 13.7411 7.41561 13.6175 7.6142 13.3994C9.04821 11.8351 12.3834 7.93833 12.3834 5.54892C12.3834 2.48879 9.89464 0 6.83615 0ZM7.31469 13.1243C7.18936 13.2594 7.02008 13.3342 6.83615 13.3342C6.65222 13.3342 6.48295 13.2594 6.35761 13.1243C4.95614 11.5959 1.69584 7.79515 1.69584 5.54896C1.69584 2.7134 4.00067 0.406933 6.83615 0.406933C9.67164 0.406933 11.9765 2.7134 11.9765 5.54896C11.9765 7.79515 8.71617 11.5959 7.31469 13.1243Z">
@@ -594,27 +587,20 @@ include 'includes/data.php';
                                     d="M6.83618 8.54529C8.4624 8.54529 9.7807 7.22698 9.7807 5.60077C9.7807 3.97456 8.4624 2.65625 6.83618 2.65625C5.20997 2.65625 3.89166 3.97456 3.89166 5.60077C3.89166 7.22698 5.20997 8.54529 6.83618 8.54529Z">
                                 </path>
                             </svg>
-                            Switzerland
+                            Kerala
                         </a>
                     </div>
                     <div class="blog-content">
-                        <div class="blog-meta">
-                            <span class="blog-tag">Mountain Escapes</span>
-                            <span class="blog-read-time"><i class="fa-regular fa-clock" aria-hidden="true"></i> 3 min
-                                read</span>
-                        </div>
-                        <h2>
-                            <a href="blog-details.html">Top Places to Visit in Switzerland for Nature Lovers.</a>
-                        </h2>
-                        <p>
-                            Switzerland is famous for its snow-capped Alps, charming
-                            villages, and scenic train journeys.
-                        </p>
                         <div class="blog-author-date">
-                            <span class="blog-author"><i class="fa-regular fa-user" aria-hidden="true"></i> Rohan Kapoor</span>
-                            <time class="blog-date" datetime="2026-11-02"><i class="fa-regular fa-calendar" aria-hidden="true"></i> 02 Nov 2026</time>
+                            <span class="blog-author"><i class="fa-regular fa-user" aria-hidden="true"></i>Travel Team
+                            </span>
+                            <time class="blog-date" datetime="2026-11-02"><i class="fa-regular fa-calendar"
+                                    aria-hidden="true"></i> 02 Nov 2026</time>
                         </div>
-                        <a href="blog-details.html" class="read-more-btn">
+                        <h2 class="mb-4">
+                            <a href="blogs.php">Kerala: Discover India's Beautiful Green Paradise.</a>
+                        </h2>
+                        <a href="blogs.php" class="read-more-btn">
                             <span>Read More</span>
                             <svg width="9" height="9" viewbox="0 0 9 9" xmlns="http://www.w3.org/2000/svg">
                                 <g>

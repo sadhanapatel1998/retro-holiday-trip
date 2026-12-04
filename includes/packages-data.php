@@ -28,7 +28,7 @@ $destinationCategories = [
     'andaman-nicobar' => [
         'name' => 'Andaman & Nicobar',
         'description' => 'Unwind on pristine white-sand beaches, crystal-clear coral reefs, Radhanagar Beach, and historic Cellular Jail.',
-        'image' => 'assets/img/themes/beach-escapes.jpg',
+        'image' => 'assets/img/destination/andaman.jpg',
     ],
     'gujarat' => [
         'name' => 'Gujarat',
@@ -129,9 +129,6 @@ $tourPackages = [
         'badge' => 'Bestseller',
         'images' => [
             'assets/img/destination/rajasthan.jpg',
-            'assets/img/themes/heritage-trails.jpg',
-            'assets/img/travel-styles/families.jpg',
-            'assets/img/themes/honeymoon-packages.jpg',
         ],
         'description' => 'Experience the grandeur of Rajasthan across the Pink City Jaipur, the Blue City Jodhpur, and the City of Lakes Udaipur with royal forts, palace museums, and cultural evenings.',
         'highlights' => [
@@ -253,9 +250,7 @@ $tourPackages = [
         'reviewsCount' => 94,
         'badge' => 'Wildlife Special',
         'images' => [
-            'assets/img/themes/wildlife-adventures.jpg',
-            'assets/img/destination/rajasthan.jpg',
-            'assets/img/travel-styles/friends.jpg',
+            'assets/img/themes/wildlife-adventures.jpg'
         ],
         'description' => 'Combine thrilling jungle safaris in Ranthambore National Park with Jaipur’s iconic forts on an action-packed 4-day wildlife and heritage getaway.',
         'highlights' => [
@@ -342,8 +337,6 @@ $tourPackages = [
         'badge' => 'Trending',
         'images' => [
             'assets/img/destination/leh.jpg',
-            'assets/img/themes/hill-stations.jpg',
-            'assets/img/travel-styles/solo-traveler.jpg',
         ],
         'description' => 'Conquer Khardung La, ride double-humped Bactrian camels in Hunder sand dunes, meditate at Thiksey Monastery, and wake up beside color-changing Pangong Tso.',
         'highlights' => [
@@ -665,9 +658,7 @@ $tourPackages = [
         'reviewsCount' => 165,
         'badge' => 'Honeymoon Pick',
         'images' => [
-            'assets/img/themes/beach-escapes.jpg',
-            'assets/img/themes/honeymoon-packages.jpg',
-            'assets/img/travel-styles/couples.jpg',
+            'assets/img/destination/andaman.jpg',
         ],
         'description' => 'Sail across turquoise waters to Havelock and Neil Islands, walk on Asia’s finest Radhanagar Beach, and enjoy coral snorkeling.',
         'highlights' => [
@@ -771,9 +762,7 @@ $tourPackages = [
         'reviewsCount' => 195,
         'badge' => 'Best Value',
         'images' => [
-            'assets/img/themes/hill-stations.jpg',
-            'assets/img/home1/about-img2.jpg',
-            'assets/img/travel-styles/couples.jpg',
+            'assets/img/destination/himachal-pradesh.jpg',
         ],
         'description' => 'Wake up to pine-scented Himalayan mornings in Shimla and Manali, play in the snow at Solang Valley, and drive through the iconic Atal Tunnel.',
         'highlights' => [
@@ -873,9 +862,7 @@ $tourPackages = [
         'reviewsCount' => 210,
         'badge' => 'Squad Favorite',
         'images' => [
-            'assets/img/themes/beach-escapes.jpg',
-            'assets/img/travel-styles/friends.jpg',
-            'assets/img/home1/about-img3.jpg',
+            'assets/img/destination/goa.jpg',
         ],
         'description' => 'Soak in Goa’s laid-back coastal charm with North Goa’s lively beaches & forts, Old Goa’s UNESCO churches, and a Mandovi River sunset cruise.',
         'highlights' => [
@@ -957,9 +944,7 @@ $tourPackages = [
         'reviewsCount' => 154,
         'badge' => 'Romantic Special',
         'images' => [
-            'assets/img/themes/honeymoon-packages.jpg',
-            'assets/img/themes/hill-stations.jpg',
-            'assets/img/travel-styles/couples.jpg',
+            'assets/img/destination/kashmir.jpg',
         ],
         'description' => 'Glide across Dal Lake on a traditional Shikara, ride the Gulmarg Gondola over snow-capped peaks, and stroll through Pahalgam’s Betaab Valley.',
         'highlights' => [
@@ -1059,9 +1044,7 @@ $tourPackages = [
         'reviewsCount' => 136,
         'badge' => 'All-Season Hit',
         'images' => [
-            'assets/img/home1/about-img1.jpg',
-            'assets/img/themes/honeymoon-packages.jpg',
-            'assets/img/travel-styles/senior-citizen.jpg',
+            'assets/img/destination/kerala.jpg',
         ],
         'description' => 'Unwind in misty Munnar tea plantations, spot wild elephants at Periyar Lake in Thekkady, and cruise Kerala’s emerald backwaters in a private Alleppey houseboat.',
         'highlights' => [
@@ -1247,8 +1230,8 @@ $tourPackages = [
     ],
     [
         'id' => 12,
-        'slug' => 'varanasi-ayodhya-prayagraj-divine-spiritual-tour',
-        'title' => 'Divine Ganga Trail: Varanasi, Prayagraj & Ayodhya',
+        'slug' => 'madhya-pradesh-spiritual-heritage-tour',
+        'title' => 'Divine Madhya Pradesh: Ujjain, Omkareshwar & Maheshwar',
         'destination' => 'Madhya Pradesh',
         'destinationSlug' => 'madhya-pradesh',
         'themes' => ['spiritual-journeys', 'heritage-trails'],
@@ -1261,84 +1244,89 @@ $tourPackages = [
         'reviewsCount' => 128,
         'badge' => 'Senior Friendly',
         'images' => [
-            'assets/img/themes/spiritual-journeys.jpg',
-            'assets/img/travel-styles/group-tour.jpg',
-            'assets/img/travel-styles/senior-citizen.jpg',
+            'assets/img/destination/ujjain.jpg',
         ],
-        'description' => 'Experience the soul-stirring Ganga Aarti at Dashashwamedh Ghat, sunrise boat ride in Kashi, Triveni Sangam in Prayagraj, and Shri Ram Janmabhoomi in Ayodhya.',
+        'description' => 'Discover the spiritual and cultural beauty of Madhya Pradesh with Mahakaleshwar Jyotirlinga in Ujjain, the sacred island temple of Omkareshwar, the beautiful ghats of Maheshwar and the vibrant city of Indore.',
         'highlights' => [
-            'Sunrise boat ride & Evening Ganga Aarti in Varanasi',
-            'Kashi Vishwanath Corridor & Sarnath Buddhist Stupa',
-            'Triveni Sangam holy dip & Ayodhya Ram Mandir darshan',
+            'Mahakaleshwar Jyotirlinga darshan & Mahakal Lok in Ujjain',
+            'Omkareshwar Jyotirlinga temple visit & Narmada river views',
+            'Maheshwar Fort, riverside ghats & traditional handloom heritage',
         ],
         'itinerary' => [
             [
                 'day' => 1,
-                'title' => 'Arrival in Varanasi & Ganga Aarti',
-                'distance' => 'Airport / Station Pickup',
-                'stay' => 'Varanasi',
+                'title' => 'Arrival in Indore & Local Sightseeing',
+                'distance' => 'Airport / Railway Station Pickup',
+                'stay' => 'Indore',
                 'activities' => [
                     'Pickup and hotel check-in',
-                    'Evening mesmerizing Ganga Aarti at Dashashwamedh Ghat',
+                    'Visit Rajwada Palace, Lal Bagh Palace and local markets',
+                    'Enjoy famous Indore street food at Sarafa Bazaar',
                 ],
             ],
             [
                 'day' => 2,
-                'title' => 'Sunrise Boat Ride, Kashi Vishwanath & Sarnath',
-                'distance' => 'Local Sightseeing',
-                'stay' => 'Varanasi',
+                'title' => 'Indore to Ujjain – Mahakal Darshan',
+                'distance' => 'Approx. 55 KMs',
+                'stay' => 'Ujjain',
                 'activities' => [
-                    'Early morning boat ride along ancient ghats & Kashi Vishwanath darshan',
-                    'Afternoon excursion to Sarnath Stupa & Museum',
+                    'Visit Shri Mahakaleshwar Jyotirlinga Temple and Mahakal Lok',
+                    'Explore Harsiddhi Temple, Ram Ghat and Kal Bhairav Temple',
+                    'Experience the peaceful atmosphere of the Shipra River',
                 ],
             ],
             [
                 'day' => 3,
-                'title' => 'Varanasi to Prayagraj to Ayodhya',
-                'distance' => 'Approx. 290 KMs',
-                'stay' => 'Ayodhya',
+                'title' => 'Ujjain to Omkareshwar & Return to Indore',
+                'distance' => 'Approx. 140 KMs',
+                'stay' => 'Indore',
                 'activities' => [
-                    'Visit Triveni Sangam & Anand Bhavan in Prayagraj',
-                    'Continue to Ayodhya and evening Saryu River Aarti',
+                    'Visit Omkareshwar Jyotirlinga Temple on the sacred Narmada island',
+                    'Explore Mamleshwar Temple and nearby ghats',
+                    'Enjoy scenic views of the Narmada River before returning to Indore',
                 ],
             ],
             [
                 'day' => 4,
-                'title' => 'Ayodhya Ram Mandir & Return to Varanasi',
-                'distance' => 'Approx. 210 KMs',
-                'stay' => 'Varanasi',
+                'title' => 'Maheshwar Fort & Narmada Riverside Experience',
+                'distance' => 'Approx. 95 KMs',
+                'stay' => 'Indore',
                 'activities' => [
-                    'Morning darshan at Shri Ram Janmabhoomi, Hanuman Garhi & Kanak Bhawan',
-                    'Evening return drive to Varanasi',
+                    'Explore the historic Ahilya Fort and beautiful Maheshwar Ghats',
+                    'Visit temples and experience traditional Maheshwari handloom weaving',
+                    'Enjoy peaceful riverside views before returning to Indore',
                 ],
             ],
             [
                 'day' => 5,
-                'title' => 'Departure from Varanasi',
-                'distance' => 'Airport / Station Drop',
+                'title' => 'Departure from Indore',
+                'distance' => 'Airport / Railway Station Drop',
                 'stay' => 'Departure',
                 'activities' => [
-                    'Breakfast and transfer to Varanasi Airport/Railway Station',
+                    'Breakfast at the hotel',
+                    'Transfer to Indore Airport or Railway Station',
                 ],
             ],
         ],
         'inclusions' => [
             '4 Nights accommodation in comfortable 3★ / 4★ hotels',
             'Daily breakfast',
-            'Private AC vehicle for entire spiritual circuit',
-            'Shared morning boat ride in Varanasi',
+            'Private AC vehicle for the entire tour',
+            'All sightseeing as per the itinerary',
         ],
         'exclusions' => [
             'Flights / Train tickets',
-            'Special darshan passes & personal offerings',
+            'Special darshan passes and personal offerings',
+            'Lunch, dinner and personal expenses',
         ],
         'accommodation' => [
-            'Standard' => 'Clean 3-Star hotels near temple corridors.',
-            'Deluxe' => '4-Star modern hotels with elevator & elderly-friendly access.',
-            'Premium' => 'Heritage riverside boutique hotels.',
+            'Standard' => 'Clean and comfortable 3-Star hotels.',
+            'Deluxe' => '4-Star hotels with modern amenities and comfortable rooms.',
+            'Premium' => 'Premium heritage-style stays with enhanced comfort.',
         ],
         'importantInfo' => [
-            'Wheelchair & senior-assistance arrangements available on request.',
+            'Wheelchair and senior-assistance arrangements available on request.',
+            'Temple darshan timings and entry rules are subject to local authorities.',
         ],
     ],
 ];
@@ -1348,13 +1336,13 @@ $tourPackages = [
  */
 function getFilteredPackages(array $packages, array $filters): array
 {
-    $destination = trim((string)($filters['destination'] ?? ''));
-    $theme = trim((string)($filters['theme'] ?? ''));
-    $traveller = trim((string)($filters['traveller'] ?? ''));
-    $minPrice = isset($filters['min_price']) && $filters['min_price'] !== '' ? (int)$filters['min_price'] : null;
-    $maxPrice = isset($filters['max_price']) && $filters['max_price'] !== '' ? (int)$filters['max_price'] : null;
-    $nights = trim((string)($filters['nights'] ?? ''));
-    $sort = trim((string)($filters['sort'] ?? 'recommended'));
+    $destination = trim((string) ($filters['destination'] ?? ''));
+    $theme = trim((string) ($filters['theme'] ?? ''));
+    $traveller = trim((string) ($filters['traveller'] ?? ''));
+    $minPrice = isset($filters['min_price']) && $filters['min_price'] !== '' ? (int) $filters['min_price'] : null;
+    $maxPrice = isset($filters['max_price']) && $filters['max_price'] !== '' ? (int) $filters['max_price'] : null;
+    $nights = trim((string) ($filters['nights'] ?? ''));
+    $sort = trim((string) ($filters['sort'] ?? 'recommended'));
 
     $result = array_values(array_filter($packages, function ($pkg) use ($destination, $theme, $traveller, $minPrice, $maxPrice, $nights) {
         if ($destination !== '' && ($pkg['destinationSlug'] ?? '') !== $destination) {
@@ -1373,11 +1361,15 @@ function getFilteredPackages(array $packages, array $filters): array
             return false;
         }
         if ($nights !== '') {
-            $n = (int)$pkg['durationNights'];
-            if ($nights === '1-3' && ($n < 1 || $n > 3)) return false;
-            if ($nights === '4-5' && ($n < 4 || $n > 5)) return false;
-            if ($nights === '6-7' && ($n < 6 || $n > 7)) return false;
-            if ($nights === '8+' && $n < 8) return false;
+            $n = (int) $pkg['durationNights'];
+            if ($nights === '1-3' && ($n < 1 || $n > 3))
+                return false;
+            if ($nights === '4-5' && ($n < 4 || $n > 5))
+                return false;
+            if ($nights === '6-7' && ($n < 6 || $n > 7))
+                return false;
+            if ($nights === '8+' && $n < 8)
+                return false;
         }
         return true;
     }));

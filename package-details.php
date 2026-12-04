@@ -16,8 +16,7 @@ $destSlug = $package['destinationSlug'];
 
 <!-- Breadcrumb Section Start -->
 <div class="home1-breadcrumb-section mb-60"
-    style="background-image: linear-gradient(rgb(8 63 134 / 30%), rgb(0 2 6)), url(assets/img/breadcrumb.jpg);
-}">
+    style="background-image: linear-gradient(rgb(8 63 134 / 30%), rgb(0 2 6)), url(assets/img/breadcrumb.jpg);">
     <div class="container">
         <div class="row justify-content-center">
             <div class="col-lg-9">

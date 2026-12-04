@@ -167,21 +167,23 @@
   });
 
   // FancyBox Js
-  $('[data-fancybox="gallery-01"]').fancybox({
-    buttons: ["close"],
-    loop: false,
-    protect: true,
-  });
-  $('[data-fancybox="package-details-gallery"]').fancybox({
-    buttons: ["close"],
-    loop: true,
-    protect: true,
-  });
-  $('[data-fancybox="video-player"]').fancybox({
-    buttons: ["close"],
-    loop: false,
-    protect: true,
-  });
+  if ($.fn.fancybox) {
+    $('[data-fancybox="gallery-01"]').fancybox({
+      buttons: ["close"],
+      loop: false,
+      protect: true,
+    });
+    $('[data-fancybox="package-details-gallery"]').fancybox({
+      buttons: ["close"],
+      loop: true,
+      protect: true,
+    });
+    $('[data-fancybox="video-player"]').fancybox({
+      buttons: ["close"],
+      loop: false,
+      protect: true,
+    });
+  }
 
   // Experience Details Gallery Modal
   const experienceGalleryModal = document.getElementById(
@@ -1221,7 +1223,7 @@
 
   initPageNavigation();
 
-  if ($("body").not(".is-mobile").hasClass("tt-magic-cursor")) {
+  if (typeof gsap !== "undefined" && $("body").not(".is-mobile").hasClass("tt-magic-cursor")) {
     if ($(window).width() > 1024) {
       gsap.config({
         nullTargetWarn: false,

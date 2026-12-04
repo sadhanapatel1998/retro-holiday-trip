@@ -6,8 +6,7 @@ include 'includes/data.php';
 
 <!-- home1 Breadcrumb Section Start-->
 <div class="home1-breadcrumb-section mb-80"
-    style="background-image: linear-gradient(rgb(8 63 134 / 30%), rgb(0 2 6)), url(assets/img/breadcrumb.jpg);
-}">
+    style="background-image: linear-gradient(rgb(8 63 134 / 30%), rgb(0 2 6)), url(assets/img/breadcrumb.jpg);">
     <div class="container">
         <div class="row justify-content-center">
             <div class="col-lg-9">
@@ -154,7 +153,7 @@ include 'includes/data.php';
                         smooth, comfortable, and hassle-free. We focus on your preferences to help
                         create journeys worth remembering.
                     </p>
-                    <a href="customize-package.html" class="primary-btn1 two">
+                    <a href="contact.php" class="primary-btn1 two">
                         <span>Plan Your Trip</span>
                         <span>Plan Your Trip</span>
                     </a>
@@ -270,7 +269,7 @@ include 'includes/data.php';
                         <img src="assets/img/themes/<?php echo htmlspecialchars($theme['image']); ?>"
                             alt="<?php echo htmlspecialchars($theme['alt']); ?>">
                         <div class="content">
-                            <h3><a href="tour-package.html"><?php echo htmlspecialchars($theme['title']); ?></a></h3>
+                            <h3><a href="<?php echo htmlspecialchars($theme['link']); ?>"><?php echo htmlspecialchars($theme['title']); ?></a></h3>
                         </div>
                     </div>
                 </div>
@@ -314,7 +313,7 @@ include 'includes/data.php';
                                             Flight Booking, Visa Processing &amp; Customized Travel Packages</strong>.
                                     </p>
                                     <span>Via this link you can easily explore packages &amp; customize your trip,
-                                        <a href="customize-package.html">Click here.</a></span>
+                                        <a href="contact.php">Click here.</a></span>
                                 </div>
                             </div>
                         </div>
@@ -415,7 +414,7 @@ include 'includes/data.php';
                             <i class="fa-regular fa-comments" aria-hidden="true"></i>
                             <span>Still have questions? Our travel experts are here to help.</span>
                         </div>
-                        <a href="contact.html" class="faq-cta-btn">Chat with Us</a>
+                        <a href="contact.php" class="faq-cta-btn">Chat with Us</a>
                     </div>
                 </div>
             </div>

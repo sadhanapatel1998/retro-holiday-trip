@@ -1,6 +1,8 @@
 <?php
 ob_start();
 include 'includes/data.php';
+include 'includes/packages-data.php';
+$selectedDest = trim((string)($_GET['destination'] ?? ''));
 ?>
 
 
@@ -104,7 +106,7 @@ include 'includes/data.php';
                         <h3>Send Us a Message</h3>
                         <p>Fill out the form below and our travel team will get back to you shortly.</p>
                     </div>
-                    <form>
+                    <form id="rhtContactForm">
                         <div class="contact-field-area">
                             <div class="row g-4 mb-4">
                                 <div class="col-md-6">
@@ -130,13 +132,13 @@ include 'includes/data.php';
                                         <label for="contactDestination">Where are you going?</label>
                                         <select id="contactDestination">
                                             <option value="">Select destination</option>
-                                            <option>Rajasthan</option>
-                                            <option>Leh Ladakh</option>
-                                            <option>Karnataka</option>
-                                            <option>Madhya Pradesh</option>
-                                            <option>Maldives</option>
-                                            <option>Switzerland</option>
-                                            <option>Custom Package</option>
+                                            <?php foreach ($destinationCategories as $slug => $cat): ?>
+                                                <option value="<?php echo htmlspecialchars($cat['name']); ?>"
+                                                    <?php echo ($selectedDest === $slug || strcasecmp($selectedDest, $cat['name']) === 0) ? 'selected' : ''; ?>>
+                                                    <?php echo htmlspecialchars($cat['name']); ?>
+                                                </option>
+                                            <?php endforeach; ?>
+                                            <option value="Custom Package">Custom Package</option>
                                         </select>
                                     </div>
                                 </div>
@@ -146,22 +148,13 @@ include 'includes/data.php';
                                         <textarea id="contactMessage" placeholder="Tell us about your travel dates, group size, and preferences..."></textarea>
                                     </div>
                                 </div>
-                                <div class="col-md-12">
-                                    <div class="form-inner2">
-                                        <div class="form-check">
-                                            <input class="form-check-input" type="checkbox" value="" id="contactCheck1" required>
-                                            <label class="form-check-label" for="contactCheck1">
-                                                By applying, you agree to our <a href="terms.html">privacy policy
-                                                    &amp; terms and conditions.</a>
-                                            </label>
-                                        </div>
-                                    </div>
-                                </div>
+
                             </div>
                             <button class="primary-btn1 two" type="submit">
-                                <span>Submit Enquiry</span>
-                                <span>Submit Enquiry</span>
+                                <span><i class="fa-brands fa-whatsapp" aria-hidden="true"></i> Send via WhatsApp</span>
+                                <span><i class="fa-brands fa-whatsapp" aria-hidden="true"></i> Send via WhatsApp</span>
                             </button>
+                            <div id="rhtContactStatus" class="mt-3 small text-success d-none" role="status"></div>
                         </div>
                     </form>
                 </div>
@@ -175,6 +168,45 @@ include 'includes/data.php';
 
 
 
+
+<script>
+(function() {
+    const form = document.getElementById('rhtContactForm');
+    if (!form) return;
+
+    form.addEventListener('submit', function(e) {
+        e.preventDefault();
+
+        const name = document.getElementById('contactName').value.trim();
+        const email = document.getElementById('contactEmail').value.trim();
+        const phone = document.getElementById('contactPhone').value.trim();
+        const destination = document.getElementById('contactDestination').value.trim() || 'Not specified';
+        const message = document.getElementById('contactMessage').value.trim();
+        const statusEl = document.getElementById('rhtContactStatus');
+
+        const lines = [
+            'Hello Retro Holiday Trip, I would like to enquire about a trip:',
+            '',
+            'Name: ' + name,
+            'Email: ' + email,
+            'Phone: ' + phone,
+            'Destination: ' + destination
+        ];
+
+        if (message) {
+            lines.push('Message: ' + message);
+        }
+
+        const whatsappUrl = 'https://wa.me/917665333000?text=' + encodeURIComponent(lines.join('\n'));
+        window.open(whatsappUrl, '_blank', 'noopener,noreferrer');
+
+        if (statusEl) {
+            statusEl.textContent = 'Opening WhatsApp with your enquiry details...';
+            statusEl.classList.remove('d-none');
+        }
+    });
+})();
+</script>
 
 <?php
 $content = ob_get_clean();

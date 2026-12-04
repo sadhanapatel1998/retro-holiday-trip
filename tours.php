@@ -49,8 +49,7 @@ $totalPackages = count($filteredPackages);
 
 <!-- Breadcrumb Section Start -->
 <div class="home1-breadcrumb-section mb-60"
-    style="background-image: linear-gradient(rgb(8 63 134 / 30%), rgb(0 2 6)), url(assets/img/breadcrumb.jpg);
-}">
+    style="background-image: linear-gradient(rgb(8 63 134 / 30%), rgb(0 2 6)), url(assets/img/breadcrumb.jpg);">
     <div class="container">
         <div class="row justify-content-center">
             <div class="col-lg-9">
@@ -97,6 +96,11 @@ $totalPackages = count($filteredPackages);
                     <span class="rht-cat-badge"><i class="bi bi-compass"></i> Curated India Holidays</span>
                     <h2 id="rht-cat-title"><?php echo htmlspecialchars($pageHeading); ?></h2>
                     <p id="rht-cat-desc" class="mb-0"><?php echo htmlspecialchars($pageDescription); ?></p>
+                    <!-- <div class="rht-banner-highlights">
+                        <span><i class="bi bi-patch-check-fill"></i> Handpicked Stays</span>
+                        <span><i class="bi bi-car-front-fill"></i> Private Transfers</span>
+                        <span><i class="bi bi-headset"></i> 24/7 Travel Support</span>
+                    </div> -->
                 </div>
                 <div class="col-lg-4 text-lg-end">
                     <div class="rht-total-pill">
@@ -110,10 +114,17 @@ $totalPackages = count($filteredPackages);
         <div class="row g-4">
             <!-- Sidebar Filters -->
             <div class="col-lg-3">
-                <aside class="rht-filter-sidebar" id="rhtFilterSidebar">
+                <div class="rht-filter-backdrop d-lg-none" id="rhtFilterBackdrop"></div>
+                <aside class="rht-filter-sidebar" id="rhtFilterSidebar" aria-label="Filter Packages">
+                    <div class="rht-drawer-handle d-lg-none" aria-hidden="true"></div>
                     <div class="rht-filter-header">
                         <h4><i class="bi bi-sliders"></i> Filter Packages</h4>
-                        <button type="button" id="rhtClearFilters" class="rht-clear-btn">Clear All</button>
+                        <div class="d-flex align-items-center gap-3">
+                            <button type="button" id="rhtClearFilters" class="rht-clear-btn">Clear All</button>
+                            <button type="button" id="rhtMobileFilterClose" class="rht-drawer-close d-lg-none" aria-label="Close filters">
+                                <i class="bi bi-x-lg"></i>
+                            </button>
+                        </div>
                     </div>
 
                     <!-- Destination Filter -->
@@ -191,6 +202,11 @@ $totalPackages = count($filteredPackages);
                             <?php endforeach; ?>
                         </div>
                     </div>
+
+                    <div class="rht-filter-mobile-actions d-lg-none">
+                        <button type="button" id="rhtMobileFilterCancel" class="rht-mobile-cancel-btn">Cancel</button>
+                        <button type="button" id="rhtMobileFilterApply" class="rht-mobile-apply-btn">Show Results</button>
+                    </div>
                 </aside>
             </div>
 
@@ -198,6 +214,9 @@ $totalPackages = count($filteredPackages);
             <div class="col-lg-9">
                 <!-- Toolbar: Active Filter Chips + Sort By -->
                 <div class="rht-listing-toolbar mb-4">
+                    <button type="button" class="rht-mobile-filter-btn d-lg-none" id="rhtMobileFilterOpen">
+                        <i class="bi bi-sliders"></i> Filters
+                    </button>
                     <div class="rht-active-chips" id="rhtActiveChips"></div>
                     <div class="rht-sort-wrap">
                         <label for="sortPackages" class="me-2">Sort By:</label>
@@ -574,6 +593,55 @@ $totalPackages = count($filteredPackages);
     });
 
     renderChips(getState());
+
+    // Mobile bottom-to-top offcanvas filter drawer
+    const elSidebar = document.getElementById('rhtFilterSidebar');
+    const elBackdrop = document.getElementById('rhtFilterBackdrop');
+    const elOpenBtn = document.getElementById('rhtMobileFilterOpen');
+    const elCloseBtn = document.getElementById('rhtMobileFilterClose');
+    const elCancelBtn = document.getElementById('rhtMobileFilterCancel');
+    const elApplyBtn = document.getElementById('rhtMobileFilterApply');
+    let filterSnapshot = null;
+
+    function openMobileFilters() {
+        if (!elSidebar || !elBackdrop) return;
+        filterSnapshot = getState();
+        elSidebar.classList.add('is-open');
+        elBackdrop.classList.add('is-open');
+        document.body.classList.add('rht-filter-open');
+    }
+
+    function closeMobileFilters(restoreSnapshot) {
+        if (!elSidebar || !elBackdrop) return;
+        if (restoreSnapshot && filterSnapshot) {
+            elDest.value = filterSnapshot.destination || '';
+            elTheme.value = filterSnapshot.theme || '';
+            elTraveller.value = filterSnapshot.traveller || '';
+            elMaxPrice.value = filterSnapshot.max_price || 35000;
+            setNightsValue(filterSnapshot.nights || '');
+            if (window.jQuery && window.jQuery.fn.niceSelect) {
+                window.jQuery([elDest, elTheme, elTraveller]).niceSelect('update');
+            }
+            visibleLimit = 6;
+            renderPackages(true);
+        }
+        elSidebar.classList.remove('is-open');
+        elBackdrop.classList.remove('is-open');
+        document.body.classList.remove('rht-filter-open');
+        filterSnapshot = null;
+    }
+
+    if (elOpenBtn) elOpenBtn.addEventListener('click', openMobileFilters);
+    if (elCloseBtn) elCloseBtn.addEventListener('click', function() { closeMobileFilters(true); });
+    if (elCancelBtn) elCancelBtn.addEventListener('click', function() { closeMobileFilters(true); });
+    if (elBackdrop) elBackdrop.addEventListener('click', function() { closeMobileFilters(true); });
+    if (elApplyBtn) elApplyBtn.addEventListener('click', function() { closeMobileFilters(false); });
+
+    document.addEventListener('keydown', function(e) {
+        if (e.key === 'Escape' && elSidebar && elSidebar.classList.contains('is-open')) {
+            closeMobileFilters(true);
+        }
+    });
 })();
 </script>
 

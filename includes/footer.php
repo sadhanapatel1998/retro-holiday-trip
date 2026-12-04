@@ -20,7 +20,7 @@
                 <div class="col-lg-5 wow animate fadeInRight" data-wow-delay="200ms" data-wow-duration="1500ms">
                     <div class="cta-actions-wrap">
                         <div class="cta-btn-group">
-                            <a href="customize-package.html" class="cta-btn-primary">
+                            <a href="contact.php" class="cta-btn-primary">
                                 <span>Plan My Trip</span>
                                 <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
                             </a>
@@ -79,36 +79,37 @@
                 </div>
                 <div class="col-lg-2 col-md-6 col-sm-6">
                     <div class="footer-widget">
-                        <strong class="widget-title">Explore</strong>
+                        <strong class="widget-title">Quick Links</strong>
                         <ul class="widget-list">
                             <li><a href="index.php">Home</a></li>
                             <li><a href="about.php">About Us</a></li>
-                            <li><a href="tour-package.html">Tour Packages</a></li>
-                            <li><a href="customize-package.html">Customize Tour</a></li>
-                            <li><a href="blog.html">Travel Blog</a></li>
+                            <li><a href="tours.php">Tour Packages</a></li>
+                            <li><a href="blogs.php">Travel Blog</a></li>
                             <li><a href="contact.php">Contact Us</a></li>
                         </ul>
                     </div>
                 </div>
                 <div class="col-lg-3 col-md-6 col-sm-6">
                     <div class="footer-widget">
-                        <strong class="widget-title">Travel Services</strong>
+                        <strong class="widget-title">Popular Destinations</strong>
                         <ul class="widget-list">
-                            <li><a href="flight.html">Flight Booking</a></li>
-                            <li><a href="hotel.html">Hotel Booking</a></li>
-                            <li><a href="visa.html">Visa Processing</a></li>
-                            <li><a href="transport.html">Car &amp; Transport</a></li>
-                            <li><a href="holidays.html">Honeymoon &amp; Family Deals</a></li>
+                            <li><a href="tours.php?destination=rajasthan">Rajasthan</a></li>
+                            <li><a href="tours.php?destination=leh">Leh Ladakh</a></li>
+                            <li><a href="tours.php?destination=kashmir">Kashmir</a></li>
+                            <li><a href="tours.php?destination=kerala">Kerala</a></li>
+                            <li><a href="tours.php?destination=andaman-nicobar">Andaman &amp; Nicobar</a></li>
+                            <li><a href="tours.php?destination=himachal-pradesh">Himachal Pradesh</a></li>
                         </ul>
                     </div>
                 </div>
                 <div class="col-lg-3 col-md-6">
                     <div class="footer-widget">
-                        <strong class="widget-title">Support &amp; Trust</strong>
+                        <strong class="widget-title">Holiday Themes</strong>
                         <ul class="widget-list mb-4">
-                            <li><a href="faq.html">FAQs</a></li>
-                            <li><a href="terms.html">Terms &amp; Conditions</a></li>
-                            <li><a href="contact.php">24/7 Travel Desk</a></li>
+                            <li><a href="tours.php?theme=honeymoon-packages">Honeymoon Packages</a></li>
+                            <li><a href="tours.php?theme=wildlife-adventures">Wildlife Adventures</a></li>
+                            <li><a href="tours.php?theme=spiritual-journeys">Spiritual Journeys</a></li>
+                            <li><a href="tours.php?theme=hill-stations">Hill Stations</a></li>
                         </ul>
                         <div class="footer-support-card">
                             <span class="support-label">Need Instant Help?</span>
