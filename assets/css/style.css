@@ -34605,6 +34605,25 @@ header.style-1 .mobile-logo-area .menu-close-btn:hover i {
   opacity: 0.88;
 }
 
+.rht-field-error {
+  color: #dc2626;
+  font-family: var(--font-poppins);
+  font-size: 12px;
+  font-weight: 500;
+  margin-top: 5px;
+  min-height: 0;
+  line-height: 1.35;
+}
+
+.rht-input.is-invalid,
+.form-inner input.is-invalid,
+.form-inner textarea.is-invalid,
+.form-inner select.is-invalid,
+.form-inner .nice-select.is-invalid {
+  border-color: #dc2626 !important;
+  box-shadow: 0 0 0 2px rgba(220, 38, 38, 0.12);
+}
+
 @media (max-width: 991px) {
 
   .rht-enquiry-sidebar {
@@ -34627,9 +34646,7 @@ header.style-1 .mobile-logo-area .menu-close-btn:hover i {
   .rht-category-banner h2 {
     font-size: 22px;
   }
-  .rht-package-detail-page{
-    margin-top: 30px;
-  }
+
 }
 @media (max-width: 480px) {
 .rht-pill-blue, .rht-pill-green, .rht-pill-gold {
@@ -34661,3 +34678,12 @@ header.style-1 .mobile-logo-area .menu-close-btn:hover i {
         padding: 15px 20px;
     }
 }
+
+  .rht-package-detail-page{
+    margin-top: 50px;
+  }
+  .rht-tours-page {
+    margin-top: 50px;
+  }
+
+  

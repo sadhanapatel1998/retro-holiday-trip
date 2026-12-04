@@ -67,7 +67,7 @@ include_once 'seo.php';
         <div class="preloader-wrap">
             <div class="loading">
                 <div class="icon-ani">
-                    <img src="assets/img/preloader.gif" alt="">
+                    <img src="assets/img/preloader.gif" alt="Preloader">
                 </div>
             </div>
         </div>

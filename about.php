@@ -162,9 +162,9 @@ include 'includes/data.php';
             <div class="col-lg-6 wow animate fadeInRight" data-wow-delay="200ms" data-wow-duration="1500ms">
                 <div class="about-image-area">
                     <div class="about-image-wrap">
-                        <img src="assets/img/home1/about-img2.jpg" alt="" class="about-center-img">
-                        <img src="assets/img/home1/about-img1.jpg" alt="" class="about-left-img">
-                        <img src="assets/img/home1/about-img3.jpg" alt="" class="about-right-img">
+                        <img src="assets/img/home1/about-img2.jpg" alt="About Image" class="about-center-img">
+                        <img src="assets/img/home1/about-img1.jpg" alt="About Image" class="about-left-img">
+                        <img src="assets/img/home1/about-img3.jpg" alt="About Image" class="about-right-img">
                     </div>
                 </div>
             </div>

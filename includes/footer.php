@@ -6,8 +6,8 @@
                   url(assets/img/home1/home1-newletter-section-bg.png),
                   linear-gradient(135deg, #0052cc 0%, #0067ee 55%, #0ea5e9 100%);
               ">
-            <img src="assets/img/home1/home1-newletter-section-vector1.png" alt="" class="vector1">
-            <img src="assets/img/home1/home1-newletter-section-vector2.png" alt="" class="vector2">
+            <img src="assets/img/home1/home1-newletter-section-vector1.png" alt="Decorative Vector" class="vector1">
+            <img src="assets/img/home1/home1-newletter-section-vector2.png" alt="Decorative Vector" class="vector2">
             <div class="row gy-4 align-items-center justify-content-between">
                 <div class="col-lg-7 wow animate fadeInLeft" data-wow-delay="200ms" data-wow-duration="1500ms">
                     <div class="newletter-content cta-content">

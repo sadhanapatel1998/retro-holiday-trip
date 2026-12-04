@@ -106,31 +106,34 @@ $selectedDest = trim((string)($_GET['destination'] ?? ''));
                         <h3>Send Us a Message</h3>
                         <p>Fill out the form below and our travel team will get back to you shortly.</p>
                     </div>
-                    <form id="rhtContactForm">
+                    <form id="rhtContactForm" novalidate>
                         <div class="contact-field-area">
                             <div class="row g-4 mb-4">
                                 <div class="col-md-6">
                                     <div class="form-inner">
                                         <label for="contactName">Full Name</label>
-                                        <input id="contactName" type="text" placeholder="Enter your full name" required>
+                                        <input id="contactName" type="text" placeholder="Enter your full name" maxlength="80" required>
+                                        <div class="rht-field-error" data-error-for="contactName"></div>
                                     </div>
                                 </div>
                                 <div class="col-md-6">
                                     <div class="form-inner">
                                         <label for="contactEmail">Email Address</label>
                                         <input id="contactEmail" type="email" placeholder="you@example.com" required>
+                                        <div class="rht-field-error" data-error-for="contactEmail"></div>
                                     </div>
                                 </div>
                                 <div class="col-md-6">
                                     <div class="form-inner">
                                         <label for="contactPhone">Phone Number</label>
-                                        <input id="contactPhone" type="tel" placeholder="+91 7665333000" required>
+                                        <input id="contactPhone" type="tel" placeholder="+91 7665333000" maxlength="20" required>
+                                        <div class="rht-field-error" data-error-for="contactPhone"></div>
                                     </div>
                                 </div>
                                 <div class="col-md-6">
                                     <div class="form-inner">
                                         <label for="contactDestination">Where are you going?</label>
-                                        <select id="contactDestination">
+                                        <select id="contactDestination" required>
                                             <option value="">Select destination</option>
                                             <?php foreach ($destinationCategories as $slug => $cat): ?>
                                                 <option value="<?php echo htmlspecialchars($cat['name']); ?>"
@@ -140,12 +143,14 @@ $selectedDest = trim((string)($_GET['destination'] ?? ''));
                                             <?php endforeach; ?>
                                             <option value="Custom Package">Custom Package</option>
                                         </select>
+                                        <div class="rht-field-error" data-error-for="contactDestination"></div>
                                     </div>
                                 </div>
                                 <div class="col-md-12">
                                     <div class="form-inner">
                                         <label for="contactMessage">Message</label>
-                                        <textarea id="contactMessage" placeholder="Tell us about your travel dates, group size, and preferences..."></textarea>
+                                        <textarea id="contactMessage" maxlength="500" placeholder="Tell us about your travel dates, group size, and preferences..."></textarea>
+                                        <div class="rht-field-error" data-error-for="contactMessage"></div>
                                     </div>
                                 </div>
 
@@ -174,27 +179,106 @@ $selectedDest = trim((string)($_GET['destination'] ?? ''));
     const form = document.getElementById('rhtContactForm');
     if (!form) return;
 
+    const elName = document.getElementById('contactName');
+    const elEmail = document.getElementById('contactEmail');
+    const elPhone = document.getElementById('contactPhone');
+    const elDest = document.getElementById('contactDestination');
+    const elMessage = document.getElementById('contactMessage');
+    const statusEl = document.getElementById('rhtContactStatus');
+
+    function setError(el, msg) {
+        const errEl = form.querySelector('[data-error-for="' + el.id + '"]');
+        const targetEl = (el === elDest && el.nextElementSibling && el.nextElementSibling.classList.contains('nice-select'))
+            ? el.nextElementSibling
+            : el;
+
+        if (msg) {
+            el.classList.add('is-invalid');
+            if (targetEl !== el) targetEl.classList.add('is-invalid');
+            if (errEl) errEl.textContent = msg;
+        } else {
+            el.classList.remove('is-invalid');
+            if (targetEl !== el) targetEl.classList.remove('is-invalid');
+            if (errEl) errEl.textContent = '';
+        }
+    }
+
+    function validateContact() {
+        let firstInvalid = null;
+        const nameVal = elName.value.trim();
+        const emailVal = elEmail.value.trim();
+        const phoneDigits = elPhone.value.replace(/[\s\-()+]/g, '');
+        const destVal = elDest.value.trim();
+        const msgVal = elMessage.value.trim();
+
+        if (!/^[a-zA-Z\s.'-]{2,80}$/.test(nameVal)) {
+            setError(elName, 'Please enter a valid full name (letters only, min 2 characters).');
+            firstInvalid = firstInvalid || elName;
+        } else {
+            setError(elName, '');
+        }
+
+        if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(emailVal)) {
+            setError(elEmail, 'Please enter a valid email address.');
+            firstInvalid = firstInvalid || elEmail;
+        } else {
+            setError(elEmail, '');
+        }
+
+if (!/^[6-9]\d{9}$/.test(phoneDigits) || /^(\d)\1{9}$/.test(phoneDigits)) {
+    setError(elPhone, 'Please enter a valid 10-digit mobile number.');
+    firstInvalid = firstInvalid || elPhone;
+} else {
+    setError(elPhone, '');
+}
+
+        if (!destVal) {
+            setError(elDest, 'Please select a destination.');
+            firstInvalid = firstInvalid || elDest;
+        } else {
+            setError(elDest, '');
+        }
+
+        if (msgVal.length > 0 && msgVal.length < 5) {
+            setError(elMessage, 'Message must be at least 5 characters if provided.');
+            firstInvalid = firstInvalid || elMessage;
+        } else {
+            setError(elMessage, '');
+        }
+
+        return firstInvalid;
+    }
+
+    [elName, elEmail, elPhone, elDest, elMessage].forEach(function(el) {
+        el.addEventListener('input', function() { setError(el, ''); });
+        el.addEventListener('change', function() { setError(el, ''); });
+    });
+
+    if (window.jQuery) {
+        window.jQuery(elDest).on('change', function() { setError(elDest, ''); });
+    }
+
     form.addEventListener('submit', function(e) {
         e.preventDefault();
+        if (statusEl) statusEl.classList.add('d-none');
 
-        const name = document.getElementById('contactName').value.trim();
-        const email = document.getElementById('contactEmail').value.trim();
-        const phone = document.getElementById('contactPhone').value.trim();
-        const destination = document.getElementById('contactDestination').value.trim() || 'Not specified';
-        const message = document.getElementById('contactMessage').value.trim();
-        const statusEl = document.getElementById('rhtContactStatus');
+        const firstInvalid = validateContact();
+        if (firstInvalid) {
+            firstInvalid.focus();
+            return;
+        }
 
         const lines = [
             'Hello Retro Holiday Trip, I would like to enquire about a trip:',
             '',
-            'Name: ' + name,
-            'Email: ' + email,
-            'Phone: ' + phone,
-            'Destination: ' + destination
+            'Name: ' + elName.value.trim(),
+            'Email: ' + elEmail.value.trim(),
+            'Phone: ' + elPhone.value.trim(),
+            'Destination: ' + elDest.value.trim()
         ];
 
-        if (message) {
-            lines.push('Message: ' + message);
+        if (elMessage.value.trim()) {
+            lines.push('Message: ' + elMessage.value.trim());
         }
 
         const whatsappUrl = 'https://wa.me/917665333000?text=' + encodeURIComponent(lines.join('\n'));
