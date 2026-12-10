@@ -156,7 +156,7 @@ $seo = [
                 <div class="about-content-wrap">
                     <div class="section-title">
                         <span>Your Journey, Our Passion</span>
-                        <h2>Discover the World, Create Memories That Last.</h2>
+                        <h2>Discover the Incredible India, Create Memories That Last.</h2>
                     </div>
                     <p>
                         Every journey is an opportunity to explore something new. From breathtaking

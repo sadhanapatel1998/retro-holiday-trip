@@ -48,6 +48,48 @@ $destinations = [
         'image' => 'assets/img/destination/gujarat.jpg',
         'description' => 'Journey through the White Rann of Kutch, Gir wildlife, sacred temples and rich traditions.',
         'button' => 'Explore Gujarat'
+    ],
+    [
+        'name' => 'Leh',
+        'slug' => 'leh',
+        'image' => 'assets/img/destination/leh.jpg',
+        'description' => 'Discover breathtaking mountains, beautiful valleys, peaceful lakes and thrilling road trips.',
+        'button' => 'Explore Leh'
+    ],
+    [
+        'name' => 'Karnataka',
+        'slug' => 'karnataka',
+        'image' => 'assets/img/destination/karnataka.jpg',
+        'description' => 'Experience magnificent heritage sites, beautiful landscapes, waterfalls and rich traditions.',
+        'button' => 'Explore Karnataka'
+    ],
+    [
+        'name' => 'Madhya Pradesh',
+        'slug' => 'madhya-pradesh',
+        'image' => 'assets/img/destination/madhya-pradesh.jpg',
+        'description' => 'Discover exciting wildlife safaris, ancient temples, historic monuments and natural beauty.',
+        'button' => 'Explore Madhya Pradesh'
+    ],
+    [
+        'name' => 'Andaman & Nicobar',
+        'slug' => 'andaman-nicobar',
+        'image' => 'assets/img/themes/beach-escapes.jpg',
+        'description' => 'Unwind on pristine white-sand beaches, crystal-clear coral reefs and scenic island getaways.',
+        'button' => 'Explore Andaman'
+    ],
+    [
+        'name' => 'Goa',
+        'slug' => 'goa',
+        'image' => 'assets/img/destination/goa.jpg',
+        'description' => 'Enjoy sun-kissed beaches, Portuguese heritage churches, vibrant nightlife and coastal resorts.',
+        'button' => 'Explore Goa'
+    ],
+    [
+        'name' => 'Kerala',
+        'slug' => 'kerala',
+        'image' => 'assets/img/destination/kerala.jpg',
+        'description' => 'Cruise tranquil Alleppey backwaters, explore Munnar tea gardens and lush green landscapes.',
+        'button' => 'Explore Kerala'
     ]
 ];
 

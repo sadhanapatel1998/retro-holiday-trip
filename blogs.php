@@ -194,6 +194,138 @@ $seo = [
                     </div>
                 </div>
             </div>
+            <div class="col-lg-4 col-md-6 wow animate fadeInUp" data-wow-delay="200ms" data-wow-duration="1500ms">
+                <div class="blog-card">
+                    <div class="blog-img-wrap">
+                        <a class="blog-img" href="tours.php?destination=uttarakhand">
+                            <img src="assets/img/destination/uttarakhand.jpg" alt="Explore Uttarakhand: Nainital, Rishikesh & Himalayan Retreats">
+                        </a>
+                        <a class="location" href="tours.php?destination=uttarakhand">
+                            <svg width="14" height="14" viewbox="0 0 14 14" xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M6.83615 0C3.77766 0 1.28891 2.48879 1.28891 5.54892C1.28891 7.93837 4.6241 11.8351 6.05811 13.3994C6.25669 13.6175 6.54154 13.7411 6.83615 13.7411C7.13076 13.7411 7.41561 13.6175 7.6142 13.3994C9.04821 11.8351 12.3834 7.93833 12.3834 5.54892C12.3834 2.48879 9.89464 0 6.83615 0ZM7.31469 13.1243C7.18936 13.2594 7.02008 13.3342 6.83615 13.3342C6.65222 13.3342 6.48295 13.2594 6.35761 13.1243C4.95614 11.5959 1.69584 7.79515 1.69584 5.54896C1.69584 2.7134 4.00067 0.406933 6.83615 0.406933C9.67164 0.406933 11.9765 2.7134 11.9765 5.54896C11.9765 7.79515 8.71617 11.5959 7.31469 13.1243Z">
+                                </path>
+                                <path
+                                    d="M6.83618 8.54529C8.4624 8.54529 9.7807 7.22698 9.7807 5.60077C9.7807 3.97456 8.4624 2.65625 6.83618 2.65625C5.20997 2.65625 3.89166 3.97456 3.89166 5.60077C3.89166 7.22698 5.20997 8.54529 6.83618 8.54529Z">
+                                </path>
+                            </svg>
+                            Uttarakhand
+                        </a>
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span class="blog-tag">Hill &amp; Spiritual</span>
+                            <span class="blog-read-time"><i class="fa-regular fa-clock" aria-hidden="true"></i> 4 min
+                                read</span>
+                        </div>
+                        <h2>
+                            <a href="tours.php?destination=uttarakhand">Explore Uttarakhand: Nainital, Rishikesh &amp; Himalayan Retreats.</a>
+                        </h2>
+                        <p>Experience serene Himalayan lakes, evening Ganga aarti in Rishikesh, and thrilling safaris in Jim Corbett.</p>
+                        <div class="blog-author-date">
+                            <span class="blog-author"><i class="fa-regular fa-user" aria-hidden="true"></i>Travel Team</span>
+                            <time class="blog-date" datetime="2026-12-05"><i class="fa-regular fa-calendar"
+                                    aria-hidden="true"></i> 05 Dec 2026</time>
+                        </div>
+                        <a href="tours.php?destination=uttarakhand" class="read-more-btn">
+                            <span>Explore Tours</span>
+                            <svg width="9" height="9" viewbox="0 0 9 9" xmlns="http://www.w3.org/2000/svg">
+                                <g>
+                                    <path d="M8 4.5L2 9L2 0L8 4.5Z"></path>
+                                </g>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-4 col-md-6 wow animate fadeInUp" data-wow-delay="400ms" data-wow-duration="1500ms">
+                <div class="blog-card">
+                    <div class="blog-img-wrap">
+                        <a class="blog-img" href="tours.php?destination=himachal-pradesh">
+                            <img src="assets/img/destination/himachal-pradesh.jpg" alt="Himachal Pradesh: Snow Peaks, Manali Valleys & Mountain Trails">
+                        </a>
+                        <a class="location" href="tours.php?destination=himachal-pradesh">
+                            <svg width="14" height="14" viewbox="0 0 14 14" xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M6.83615 0C3.77766 0 1.28891 2.48879 1.28891 5.54892C1.28891 7.93837 4.6241 11.8351 6.05811 13.3994C6.25669 13.6175 6.54154 13.7411 6.83615 13.7411C7.13076 13.7411 7.41561 13.6175 7.6142 13.3994C9.04821 11.8351 12.3834 7.93833 12.3834 5.54892C12.3834 2.48879 9.89464 0 6.83615 0ZM7.31469 13.1243C7.18936 13.2594 7.02008 13.3342 6.83615 13.3342C6.65222 13.3342 6.48295 13.2594 6.35761 13.1243C4.95614 11.5959 1.69584 7.79515 1.69584 5.54896C1.69584 2.7134 4.00067 0.406933 6.83615 0.406933C9.67164 0.406933 11.9765 2.7134 11.9765 5.54896C11.9765 7.79515 8.71617 11.5959 7.31469 13.1243Z">
+                                </path>
+                                <path
+                                    d="M6.83618 8.54529C8.4624 8.54529 9.7807 7.22698 9.7807 5.60077C9.7807 3.97456 8.4624 2.65625 6.83618 2.65625C5.20997 2.65625 3.89166 3.97456 3.89166 5.60077C3.89166 7.22698 5.20997 8.54529 6.83618 8.54529Z">
+                                </path>
+                            </svg>
+                            Himachal Pradesh
+                        </a>
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span class="blog-tag">Mountain Guide</span>
+                            <span class="blog-read-time"><i class="fa-regular fa-clock" aria-hidden="true"></i> 5 min
+                                read</span>
+                        </div>
+                        <h2>
+                            <a href="tours.php?destination=himachal-pradesh">Himachal Pradesh: Snow Peaks, Manali Valleys &amp; Mountain Trails.</a>
+                        </h2>
+                        <p>Discover Shimla heritage streets, Solang Valley adventures, and peaceful pine forests across Himachal.</p>
+                        <div class="blog-author-date">
+                            <span class="blog-author"><i class="fa-regular fa-user" aria-hidden="true"></i>Travel Team</span>
+                            <time class="blog-date" datetime="2026-11-28"><i class="fa-regular fa-calendar"
+                                    aria-hidden="true"></i> 28 Nov 2026</time>
+                        </div>
+                        <a href="tours.php?destination=himachal-pradesh" class="read-more-btn">
+                            <span>Explore Tours</span>
+                            <svg width="9" height="9" viewbox="0 0 9 9" xmlns="http://www.w3.org/2000/svg">
+                                <g>
+                                    <path d="M8 4.5L2 9L2 0L8 4.5Z"></path>
+                                </g>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-4 col-md-6 wow animate fadeInUp" data-wow-delay="600ms" data-wow-duration="1500ms">
+                <div class="blog-card">
+                    <div class="blog-img-wrap">
+                        <a class="blog-img" href="tours.php?destination=kashmir">
+                            <img src="assets/img/destination/kashmir.jpg" alt="Jammu & Kashmir: Dal Lake Shikara Rides & Gulmarg Meadows">
+                        </a>
+                        <a class="location" href="tours.php?destination=kashmir">
+                            <svg width="14" height="14" viewbox="0 0 14 14" xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M6.83615 0C3.77766 0 1.28891 2.48879 1.28891 5.54892C1.28891 7.93837 4.6241 11.8351 6.05811 13.3994C6.25669 13.6175 6.54154 13.7411 6.83615 13.7411C7.13076 13.7411 7.41561 13.6175 7.6142 13.3994C9.04821 11.8351 12.3834 7.93833 12.3834 5.54892C12.3834 2.48879 9.89464 0 6.83615 0ZM7.31469 13.1243C7.18936 13.2594 7.02008 13.3342 6.83615 13.3342C6.65222 13.3342 6.48295 13.2594 6.35761 13.1243C4.95614 11.5959 1.69584 7.79515 1.69584 5.54896C1.69584 2.7134 4.00067 0.406933 6.83615 0.406933C9.67164 0.406933 11.9765 2.7134 11.9765 5.54896C11.9765 7.79515 8.71617 11.5959 7.31469 13.1243Z">
+                                </path>
+                                <path
+                                    d="M6.83618 8.54529C8.4624 8.54529 9.7807 7.22698 9.7807 5.60077C9.7807 3.97456 8.4624 2.65625 6.83618 2.65625C5.20997 2.65625 3.89166 3.97456 3.89166 5.60077C3.89166 7.22698 5.20997 8.54529 6.83618 8.54529Z">
+                                </path>
+                            </svg>
+                            J &amp; K
+                        </a>
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span class="blog-tag">Paradise Escape</span>
+                            <span class="blog-read-time"><i class="fa-regular fa-clock" aria-hidden="true"></i> 4 min
+                                read</span>
+                        </div>
+                        <h2>
+                            <a href="tours.php?destination=kashmir">Jammu &amp; Kashmir: Dal Lake Shikara Rides &amp; Gulmarg Meadows.</a>
+                        </h2>
+                        <p>Glide across Srinagar’s Dal Lake, ride the Gulmarg Gondola, and unwind in scenic Pahalgam valleys.</p>
+                        <div class="blog-author-date">
+                            <span class="blog-author"><i class="fa-regular fa-user" aria-hidden="true"></i>Travel Team</span>
+                            <time class="blog-date" datetime="2026-11-22"><i class="fa-regular fa-calendar"
+                                    aria-hidden="true"></i> 22 Nov 2026</time>
+                        </div>
+                        <a href="tours.php?destination=kashmir" class="read-more-btn">
+                            <span>Explore Tours</span>
+                            <svg width="9" height="9" viewbox="0 0 9 9" xmlns="http://www.w3.org/2000/svg">
+                                <g>
+                                    <path d="M8 4.5L2 9L2 0L8 4.5Z"></path>
+                                </g>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
         </div>
     </div>
 </div>

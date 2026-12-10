@@ -30,17 +30,17 @@ $isContactActive = ($currentPage === 'contact.php');
                     <div class="topbar-social">
                         <span class="follow-label">Follow Us:</span>
                         <div class="social-icons">
-                            <a href="javascript:void(0)" class="social-icon facebook" aria-label="Facebook">
+                            <a href="https://www.facebook.com/share/1K3A4iDAS1/" class="social-icon facebook" aria-label="Facebook" target="_blank">
                                 <i class="fa-brands fa-facebook-f" aria-hidden="true"></i>
                             </a>
-                            <a href="javascript:void(0)" class="social-icon instagram" aria-label="Instagram">
+                            <a href="https://www.instagram.com/retro_holiday_trip?jplx=MXc0a3ozNjI0aGZ6MA==" class="social-icon instagram" aria-label="Instagram" target="_blank">
                                 <i class="fa-brands fa-instagram" aria-hidden="true"></i>
                             </a>
-                            <a href="javascript:void(0)" class="social-icon youtube" aria-label="YouTube">
+                            <a href="https://youtube.com/@retroholidaytriptour?si=iIXpjFqeWWsIwude" class="social-icon youtube" aria-label="YouTube" target="_blank">
                                 <i class="fa-brands fa-youtube" aria-hidden="true"></i>
                             </a>
-                            <a href="javascript:void(0)" class="social-icon linkedin" aria-label="LinkedIn">
-                                <i class="fa-brands fa-linkedin-in" aria-hidden="true"></i>
+                            <a href="javascript:void(0)" class="social-icon twitter" aria-label="Twitter">
+                                <i class="fa-brands fa-x-twitter" aria-hidden="true"></i>
                             </a>
                         </div>
                     </div>
@@ -51,12 +51,12 @@ $isContactActive = ($currentPage === 'contact.php');
     <div class="container d-flex flex-nowrap align-items-center justify-content-between position-relative">
         <div class="logo-and-menu-area">
             <a href="index.php" class="header-logo">
-                <img src="assets/img/logo/retro-logo.png" alt="Retro Holiday Trip">
+                <img src="assets/img/logo/retro-logo.webp" alt="Retro Holiday Trip">
             </a>
             <div class="main-menu">
                 <div class="mobile-logo-area d-lg-none d-flex align-items-center justify-content-between">
                     <a href="index.php" class="mobile-logo-wrap">
-                       <img src="assets/img/logo/retro-logo.png" alt="Retro Holiday Trip">
+                       <img src="assets/img/logo/retro-logo.webp" alt="Retro Holiday Trip">
                     </a>
                     <div class="menu-close-btn">
                         <i class="bi bi-x"></i>
@@ -77,7 +77,10 @@ $isContactActive = ($currentPage === 'contact.php');
                         <div class="mega-menu">
                             <div class="mega-menu-wrapper">
                                 <div class="menu-destination-area show">
-                                    <h3>Popular Destinations</h3>
+                                    <div class="mega-dest-header">
+                                        <h3>Popular Destinations</h3>
+                                        <a href="tours.php" class="mega-view-all">View All Packages <i class="bi bi-arrow-right"></i></a>
+                                    </div>
                                     <ul class="destination-list">
                                         <li class="single-destination">
                                             <a href="tours.php?destination=rajasthan" class="destination-img">

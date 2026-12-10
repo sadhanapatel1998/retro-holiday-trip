@@ -49,7 +49,7 @@
                 <div class="col-lg-4 col-md-6">
                     <div class="footer-brand-col">
                         <a href="index.php" class="footer-logo-wrap">
-                            <img src="assets/img/logo/retro-logo.png" alt="Retro Holiday Trip">
+                            <img src="assets/img/logo/retro-light-logo.png" alt="Retro Holiday Trip">
                         </a>
                         <p class="footer-tagline">
                             Thoughtfully crafted holidays, custom itineraries, and unforgettable travel experiences
@@ -70,10 +70,10 @@
                             </li>
                         </ul>
                         <ul class="footer-social-pills">
-                            <li><a href="https://www.facebook.com/" aria-label="Facebook"><i class="fa-brands fa-facebook-f" aria-hidden="true"></i></a></li>
-                            <li><a href="https://www.instagram.com/" aria-label="Instagram"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a></li>
-                            <li><a href="https://www.youtube.com/" aria-label="YouTube"><i class="fa-brands fa-youtube" aria-hidden="true"></i></a></li>
-                            <li><a href="https://www.linkedin.com/" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in" aria-hidden="true"></i></a></li>
+                            <li><a href="https://www.facebook.com/share/1K3A4iDAS1/" target="_blank" aria-label="Facebook"><i class="fa-brands fa-facebook-f" aria-hidden="true"></i></a></li>
+                            <li><a href="https://www.instagram.com/retro_holiday_trip?jplx=MXc0a3ozNjI0aGZ6MA==" target="_blank" aria-label="Instagram"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a></li>
+                            <li><a href="https://youtube.com/@retroholidaytriptour?si=iIXpjFqeWWsIwude" target="_blank" aria-label="YouTube"><i class="fa-brands fa-youtube" aria-hidden="true"></i></a></li>
+                            <li><a href="javascript:void(0)" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in" aria-hidden="true"></i></a></li>
                         </ul>
                     </div>
                 </div>
