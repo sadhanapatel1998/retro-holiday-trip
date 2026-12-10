@@ -34491,7 +34491,11 @@ header.style-1 .mobile-logo-area .menu-close-btn:hover i {
   padding: 16px;
   height: 100%;
 }
-
+.rht-accom-box p{
+  font-size: 14.5px;
+  color: var(--text-color);
+  line-height: 1.7;
+}
 .rht-accom-tier {
   display: inline-block;
   font-family: var(--font-plusJakartaSans);

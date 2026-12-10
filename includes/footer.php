@@ -95,11 +95,12 @@
                         <strong class="widget-title">Popular Destinations</strong>
                         <ul class="widget-list">
                             <li><a href="tours.php?destination=rajasthan">Rajasthan</a></li>
-                            <li><a href="tours.php?destination=leh">Leh Ladakh</a></li>
-                            <li><a href="tours.php?destination=kashmir">Kashmir</a></li>
-                            <li><a href="tours.php?destination=kerala">Kerala</a></li>
-                            <li><a href="tours.php?destination=andaman-nicobar">Andaman &amp; Nicobar</a></li>
+                            <li><a href="tours.php?destination=uttarakhand">Uttarakhand</a></li>
                             <li><a href="tours.php?destination=himachal-pradesh">Himachal Pradesh</a></li>
+                            <li><a href="tours.php?destination=uttar-pradesh">Uttar Pradesh</a></li>
+                            <li><a href="tours.php?destination=kashmir">J &amp; K (Kashmir)</a></li>
+                            <li><a href="tours.php?destination=maharashtra">Maharashtra</a></li>
+                            <li><a href="tours.php?destination=gujarat">Gujarat</a></li>
                         </ul>
                     </div>
                 </div>

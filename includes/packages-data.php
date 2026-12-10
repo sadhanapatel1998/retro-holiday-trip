@@ -55,6 +55,21 @@ $destinationCategories = [
         'description' => 'Cruise tranquil Alleppey backwaters, explore Munnar tea gardens, and relax in Ayurveda & coastal retreats.',
         'image' => 'assets/img/home1/about-img1.jpg',
     ],
+    'uttarakhand' => [
+        'name' => 'Uttarakhand',
+        'description' => 'Experience serene Himalayan hill stations in Nainital & Mussoorie, Rishikesh Ganga aarti, and Jim Corbett safaris.',
+        'image' => 'assets/img/destination/uttarakhand.jpg',
+    ],
+    'uttar-pradesh' => [
+        'name' => 'Uttar Pradesh',
+        'description' => 'Discover sacred Varanasi ghats, Ayodhya Ram Mandir, Prayagraj Sangam, and iconic Agra heritage.',
+        'image' => 'assets/img/destination/uttar-pradesh.jpg',
+    ],
+    'maharashtra' => [
+        'name' => 'Maharashtra',
+        'description' => 'Explore misty Sahyadri hill stations in Lonavala & Mahabaleshwar, ancient caves, and coastal getaways.',
+        'image' => 'assets/img/destination/maharashtra.jpg',
+    ],
 ];
 
 $themeCategories = [
@@ -1327,6 +1342,296 @@ $tourPackages = [
         'importantInfo' => [
             'Wheelchair and senior-assistance arrangements available on request.',
             'Temple darshan timings and entry rules are subject to local authorities.',
+        ],
+    ],
+    [
+        'id' => 13,
+        'slug' => 'uttarakhand-nainital-corbett-mussoorie',
+        'title' => 'Scenic Uttarakhand: Nainital, Jim Corbett & Mussoorie',
+        'destination' => 'Uttarakhand',
+        'destinationSlug' => 'uttarakhand',
+        'themes' => ['hill-stations', 'wildlife-adventures'],
+        'travellerTypes' => ['families', 'couples', 'friends', 'group-tour'],
+        'durationDays' => 6,
+        'durationNights' => 5,
+        'price' => 19999,
+        'originalPrice' => 23999,
+        'rating' => 4.8,
+        'reviewsCount' => 94,
+        'badge' => 'Mountain Escape',
+        'images' => [
+            'assets/img/destination/uttarakhand.jpg',
+        ],
+        'description' => 'Experience the best of Uttarakhand with tranquil lakes in Nainital, thrilling jungle safaris in Jim Corbett National Park, and misty Himalayan views in Mussoorie.',
+        'highlights' => [
+            'Naini Lake boating & Mall Road sightseeing in Nainital',
+            'Morning jeep safari in Jim Corbett National Park',
+            'Kempty Falls, Gun Hill & Camel Back Road in Mussoorie',
+        ],
+        'itinerary' => [
+            [
+                'day' => 1,
+                'title' => 'Delhi to Nainital',
+                'distance' => 'Approx. 300 KMs',
+                'stay' => 'Nainital',
+                'activities' => [
+                    'Pickup from Delhi and scenic drive to Nainital',
+                    'Hotel check-in and evening walk along Mall Road',
+                ],
+            ],
+            [
+                'day' => 2,
+                'title' => 'Nainital Lake Tour',
+                'distance' => 'Local Sightseeing',
+                'stay' => 'Nainital',
+                'activities' => [
+                    'Boating on Naini Lake and visit to Naina Devi Temple',
+                    'Explore Bhimtal, Sattal and Snow View Point',
+                ],
+            ],
+            [
+                'day' => 3,
+                'title' => 'Nainital to Jim Corbett',
+                'distance' => 'Approx. 70 KMs',
+                'stay' => 'Jim Corbett',
+                'activities' => [
+                    'Drive to Jim Corbett National Park and resort check-in',
+                    'Visit Garjiya Devi Temple and Kosi River',
+                ],
+            ],
+            [
+                'day' => 4,
+                'title' => 'Corbett Jungle Safari & Drive to Mussoorie',
+                'distance' => 'Approx. 240 KMs',
+                'stay' => 'Mussoorie',
+                'activities' => [
+                    'Early morning open-jeep wildlife safari in Corbett',
+                    'Proceed to Mussoorie and check into your hill resort',
+                ],
+            ],
+            [
+                'day' => 5,
+                'title' => 'Mussoorie Sightseeing',
+                'distance' => 'Local Sightseeing',
+                'stay' => 'Mussoorie',
+                'activities' => [
+                    'Visit Kempty Falls, Company Garden and Lal Tibba',
+                    'Enjoy sunset views from Gun Hill Ropeway',
+                ],
+            ],
+            [
+                'day' => 6,
+                'title' => 'Mussoorie to Delhi Departure',
+                'distance' => 'Approx. 290 KMs',
+                'stay' => 'Departure',
+                'activities' => [
+                    'Breakfast at hotel and check-out',
+                    'Drop-off at Delhi Airport / Railway Station',
+                ],
+            ],
+        ],
+        'inclusions' => [
+            '5 Nights stay in 3★ / 4★ hill resorts & jungle lodge',
+            'Daily breakfast and dinner',
+            'Private AC cab for transfers & sightseeing',
+        ],
+        'exclusions' => [
+            'Corbett safari permit fees & airfare/train tickets',
+            'Personal expenses and adventure activities',
+        ],
+        'accommodation' => [
+            'Standard' => 'Comfortable 3-Star hill hotels.',
+            'Deluxe' => '4-Star lake-view & forest resorts.',
+            'Premium' => 'Luxury boutique resorts with valley views.',
+        ],
+        'importantInfo' => [
+            'Advance ID proof is required for Jim Corbett safari booking.',
+        ],
+    ],
+    [
+        'id' => 14,
+        'slug' => 'uttar-pradesh-varanasi-ayodhya-prayagraj',
+        'title' => 'Sacred Uttar Pradesh: Varanasi, Ayodhya & Prayagraj',
+        'destination' => 'Uttar Pradesh',
+        'destinationSlug' => 'uttar-pradesh',
+        'themes' => ['spiritual-journeys', 'heritage-trails'],
+        'travellerTypes' => ['senior-citizen', 'families', 'group-tour'],
+        'durationDays' => 5,
+        'durationNights' => 4,
+        'price' => 17499,
+        'originalPrice' => 21499,
+        'rating' => 4.9,
+        'reviewsCount' => 142,
+        'badge' => 'Spiritual Special',
+        'images' => [
+            'assets/img/destination/uttar-pradesh.jpg',
+        ],
+        'description' => 'Embark on a deeply soulful journey through Uttar Pradesh covering Kashi Vishwanath & Ganga Aarti in Varanasi, Triveni Sangam in Prayagraj, and Shri Ram Janmabhoomi in Ayodhya.',
+        'highlights' => [
+            'Evening Dashashwamedh Ghat Ganga Aarti & Kashi Vishwanath Corridor',
+            'Morning sunrise boat ride on the sacred Ganges & Sarnath visit',
+            'Triveni Sangam holy dip in Prayagraj & Ram Mandir darshan in Ayodhya',
+        ],
+        'itinerary' => [
+            [
+                'day' => 1,
+                'title' => 'Arrival in Varanasi & Ganga Aarti',
+                'distance' => 'Airport / Station Pickup',
+                'stay' => 'Varanasi',
+                'activities' => [
+                    'Pickup and hotel check-in in Varanasi',
+                    'Witness the mesmerizing evening Ganga Aarti at Dashashwamedh Ghat',
+                ],
+            ],
+            [
+                'day' => 2,
+                'title' => 'Kashi Vishwanath Darshan & Sarnath',
+                'distance' => 'Local Sightseeing',
+                'stay' => 'Varanasi',
+                'activities' => [
+                    'Early morning boat ride & Kashi Vishwanath Temple darshan',
+                    'Afternoon excursion to Sarnath Stupa and Museum',
+                ],
+            ],
+            [
+                'day' => 3,
+                'title' => 'Varanasi to Prayagraj & Ayodhya',
+                'distance' => 'Approx. 290 KMs',
+                'stay' => 'Ayodhya',
+                'activities' => [
+                    'Visit Triveni Sangam, Anand Bhawan & Bade Hanuman Temple in Prayagraj',
+                    'Continue to Ayodhya and check into hotel',
+                ],
+            ],
+            [
+                'day' => 4,
+                'title' => 'Ayodhya Temple Darshan & Saryu Aarti',
+                'distance' => 'Local Sightseeing',
+                'stay' => 'Ayodhya',
+                'activities' => [
+                    'Visit Shri Ram Janmabhoomi Mandir, Hanuman Garhi & Kanak Bhawan',
+                    'Evening Saryu Ghat Aarti',
+                ],
+            ],
+            [
+                'day' => 5,
+                'title' => 'Departure from Ayodhya / Varanasi',
+                'distance' => 'Airport / Station Drop',
+                'stay' => 'Departure',
+                'activities' => [
+                    'Breakfast at hotel and transfer for onward journey',
+                ],
+            ],
+        ],
+        'inclusions' => [
+            '4 Nights accommodation in comfortable 3★ / 4★ hotels',
+            'Daily breakfast',
+            'Private AC vehicle for entire tour',
+        ],
+        'exclusions' => [
+            'Airfare / Train tickets & VIP darshan passes',
+            'Boat ride charges & personal offerings',
+        ],
+        'accommodation' => [
+            'Standard' => 'Clean 3-Star hotels near temple corridors.',
+            'Deluxe' => '4-Star hotels with modern comfort.',
+            'Premium' => 'Luxury heritage & riverside stays.',
+        ],
+        'importantInfo' => [
+            'Temple darshan slots are subject to local shrine trust guidelines.',
+        ],
+    ],
+    [
+        'id' => 15,
+        'slug' => 'maharashtra-lonavala-mahabaleshwar-escape',
+        'title' => 'Sahyadri Hills: Lonavala, Khandala & Mahabaleshwar',
+        'destination' => 'Maharashtra',
+        'destinationSlug' => 'maharashtra',
+        'themes' => ['hill-stations', 'honeymoon-packages'],
+        'travellerTypes' => ['couples', 'families', 'friends'],
+        'durationDays' => 5,
+        'durationNights' => 4,
+        'price' => 16999,
+        'originalPrice' => 20499,
+        'rating' => 4.7,
+        'reviewsCount' => 76,
+        'badge' => 'Weekend Favourite',
+        'images' => [
+            'assets/img/destination/maharashtra.jpg',
+        ],
+        'description' => 'Unwind in Maharashtra’s lush Western Ghats with misty valleys in Lonavala & Khandala, strawberry farms in Mahabaleshwar, and panoramic viewpoints in Panchgani.',
+        'highlights' => [
+            'Tiger Point, Bhushi Dam & Karla Caves in Lonavala',
+            'Arthur Seat, Elephant Head Point & Venna Lake in Mahabaleshwar',
+            'Table Land & Mapro Garden visit in Panchgani',
+        ],
+        'itinerary' => [
+            [
+                'day' => 1,
+                'title' => 'Mumbai / Pune to Lonavala',
+                'distance' => 'Approx. 85 KMs',
+                'stay' => 'Lonavala',
+                'activities' => [
+                    'Pickup and scenic drive to Lonavala',
+                    'Visit Tiger Point, Lion Point and Bhushi Dam',
+                ],
+            ],
+            [
+                'day' => 2,
+                'title' => 'Lonavala Caves & Drive to Mahabaleshwar',
+                'distance' => 'Approx. 180 KMs',
+                'stay' => 'Mahabaleshwar',
+                'activities' => [
+                    'Explore Karla & Bhaja Caves',
+                    'Drive to Mahabaleshwar and check into hill resort',
+                ],
+            ],
+            [
+                'day' => 3,
+                'title' => 'Mahabaleshwar Valley Viewpoints',
+                'distance' => 'Local Sightseeing',
+                'stay' => 'Mahabaleshwar',
+                'activities' => [
+                    'Visit Arthur Seat, Kate Point & Mahabaleshwar Temple',
+                    'Evening boating at Venna Lake',
+                ],
+            ],
+            [
+                'day' => 4,
+                'title' => 'Panchgani & Mapro Garden',
+                'distance' => 'Approx. 40 KMs',
+                'stay' => 'Mahabaleshwar',
+                'activities' => [
+                    'Visit Table Land plateau, Parsi Point & Mapro Garden',
+                    'Leisure evening for shopping & local treats',
+                ],
+            ],
+            [
+                'day' => 5,
+                'title' => 'Return to Pune / Mumbai',
+                'distance' => 'Approx. 120-260 KMs',
+                'stay' => 'Departure',
+                'activities' => [
+                    'Breakfast and transfer to Pune / Mumbai Airport or Railway Station',
+                ],
+            ],
+        ],
+        'inclusions' => [
+            '4 Nights accommodation in scenic hill resorts',
+            'Daily breakfast',
+            'Private AC vehicle for all transfers & sightseeing',
+        ],
+        'exclusions' => [
+            'Flights / Train tickets & entry tickets',
+            'Lunches, dinners & personal expenses',
+        ],
+        'accommodation' => [
+            'Standard' => 'Cozy 3-Star hill resorts.',
+            'Deluxe' => '4-Star valley-view resorts.',
+            'Premium' => 'Luxury spa & boutique hilltop resorts.',
+        ],
+        'importantInfo' => [
+            'Best visited year-round; monsoon & winter offer lush misty views.',
         ],
     ],
 ];

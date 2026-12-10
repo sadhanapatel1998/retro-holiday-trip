@@ -8,25 +8,46 @@ $destinations = [
         'button' => 'Explore Rajasthan'
     ],
     [
-        'name' => 'Leh',
-        'slug' => 'leh',
-        'image' => 'assets/img/destination/leh.jpg',
-        'description' => 'Discover breathtaking mountains, beautiful valleys, peaceful lakes and thrilling road trips.',
-        'button' => 'Explore Leh'
+        'name' => 'Uttarakhand',
+        'slug' => 'uttarakhand',
+        'image' => 'assets/img/destination/uttarakhand.jpg',
+        'description' => 'Experience serene Himalayan hill stations, sacred Ganga ghats, lush valleys and wildlife.',
+        'button' => 'Explore Uttarakhand'
     ],
     [
-        'name' => 'Karnataka',
-        'slug' => 'karnataka',
-        'image' => 'assets/img/destination/karnataka.jpg',
-        'description' => 'Experience magnificent heritage sites, beautiful landscapes, waterfalls and rich traditions.',
-        'button' => 'Explore Karnataka'
+        'name' => 'Himachal Pradesh',
+        'slug' => 'himachal-pradesh',
+        'image' => 'assets/img/destination/himachal-pradesh.jpg',
+        'description' => 'Escape to snow-capped mountains, scenic valleys, pine forests and adventure trails.',
+        'button' => 'Explore Himachal'
     ],
     [
-        'name' => 'Madhya Pradesh',
-        'slug' => 'madhya-pradesh',
-        'image' => 'assets/img/destination/madhya-pradesh.jpg',
-        'description' => 'Discover exciting wildlife safaris, ancient temples, historic monuments and natural beauty.',
-        'button' => 'Explore Madhya Pradesh'
+        'name' => 'Uttar Pradesh',
+        'slug' => 'uttar-pradesh',
+        'image' => 'assets/img/destination/uttar-pradesh.jpg',
+        'description' => 'Discover timeless heritage, sacred Varanasi ghats, Ayodhya and iconic Mughal architecture.',
+        'button' => 'Explore UP'
+    ],
+    [
+        'name' => 'J & K',
+        'slug' => 'kashmir',
+        'image' => 'assets/img/destination/kashmir.jpg',
+        'description' => 'Witness paradise on earth with Dal Lake shikara rides, Gulmarg snow peaks and lush valleys.',
+        'button' => 'Explore J & K'
+    ],
+    [
+        'name' => 'Maharashtra',
+        'slug' => 'maharashtra',
+        'image' => 'assets/img/destination/maharashtra.jpg',
+        'description' => 'Unwind across misty Sahyadri hill stations, ancient caves, coastal forts and vibrant cities.',
+        'button' => 'Explore Maharashtra'
+    ],
+    [
+        'name' => 'Gujarat',
+        'slug' => 'gujarat',
+        'image' => 'assets/img/destination/gujarat.jpg',
+        'description' => 'Journey through the White Rann of Kutch, Gir wildlife, sacred temples and rich traditions.',
+        'button' => 'Explore Gujarat'
     ]
 ];
 

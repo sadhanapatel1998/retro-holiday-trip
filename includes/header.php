@@ -179,6 +179,36 @@ $isContactActive = ($currentPage === 'contact.php');
                                                 </h4>
                                             </div>
                                         </li>
+                                        <li class="single-destination">
+                                            <a href="tours.php?destination=uttarakhand" class="destination-img">
+                                                <img src="assets/img/destination/uttarakhand.jpg" alt="Uttarakhand">
+                                            </a>
+                                            <div class="destination-content">
+                                                <h4>
+                                                    <a href="tours.php?destination=uttarakhand">Uttarakhand</a>
+                                                </h4>
+                                            </div>
+                                        </li>
+                                        <li class="single-destination">
+                                            <a href="tours.php?destination=uttar-pradesh" class="destination-img">
+                                                <img src="assets/img/destination/uttar-pradesh.jpg" alt="Uttar Pradesh">
+                                            </a>
+                                            <div class="destination-content">
+                                                <h4>
+                                                    <a href="tours.php?destination=uttar-pradesh">Uttar Pradesh</a>
+                                                </h4>
+                                            </div>
+                                        </li>
+                                        <li class="single-destination">
+                                            <a href="tours.php?destination=maharashtra" class="destination-img">
+                                                <img src="assets/img/destination/maharashtra.jpg" alt="Maharashtra">
+                                            </a>
+                                            <div class="destination-content">
+                                                <h4>
+                                                    <a href="tours.php?destination=maharashtra">Maharashtra</a>
+                                                </h4>
+                                            </div>
+                                        </li>
                                     </ul>
                                 </div>
                                 <div class="menu-offer-banner">
