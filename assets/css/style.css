@@ -12505,9 +12505,8 @@ header.style-1 .mobile-logo-area .menu-close-btn:hover i {
   font-weight: 400;
   font-size: 14px;
   line-height: 20px;
-  margin-bottom: 0;
-  margin-top: 10px;
   max-width: 895px;
+  margin: auto;
   width: 100%;
 }
 
@@ -34868,3 +34867,122 @@ header.style-1 .mobile-logo-area .menu-close-btn:hover i {
 .rht-tours-page {
   margin-top: 50px;
 }
+
+
+        .floating-contact {
+            position: fixed;
+            right: max(20px, env(safe-area-inset-right));
+            bottom: calc(20px + env(safe-area-inset-bottom));
+            z-index: 1030;
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        .floating-contact__link {
+            display: grid;
+            place-items: center;
+            width: 52px;
+            height: 52px;
+            border-radius: 50%;
+            font-size: 23px;
+            line-height: 1;
+            text-decoration: none;
+            box-shadow: 0 4px 14px rgb(0 0 0 / 22%);
+        }
+
+        .floating-contact__link--whatsapp {
+            background: #03b13b;
+            color: #fff;
+        }
+
+        .floating-contact__link--call {
+            background: #0067ee;
+            font-size: 20px;
+            color: #ffffff;
+        }
+
+        .floating-contact__link:hover {
+            filter: brightness(1.12);
+        }
+
+        .floating-contact__link--whatsapp:hover {
+            color: #fff;
+        }
+
+        .floating-contact__link--call:hover {
+               color: #ffffff;
+        }
+
+        .floating-contact__link:focus-visible {
+            outline: 2px solid #071832;
+            outline-offset: 3px;
+        }
+
+        .floating-contact__link {
+            position: relative;
+            transition: transform 180ms ease;
+        }
+
+        .floating-contact__link:hover {
+            transform: translateY(-3px);
+        }
+
+        @media (prefers-reduced-motion: no-preference) {
+            .floating-contact__link--whatsapp::after {
+                content: "";
+                position: absolute;
+                inset: 0;
+                border: 2px solid #12835a;
+                border-radius: inherit;
+                pointer-events: none;
+                animation: whatsapp-pulse 3s ease-out infinite;
+            }
+
+            .floating-contact__link--call .bi {
+                display: block;
+                animation: phone-ring 4s ease-in-out 1s infinite;
+            }
+        }
+
+        @keyframes whatsapp-pulse {
+            0% {
+                transform: scale(1);
+                opacity: 0.65;
+            }
+
+            40%,
+            100% {
+                transform: scale(1.45);
+                opacity: 0;
+            }
+        }
+
+        @keyframes phone-ring {
+
+            0%,
+            20%,
+            100% {
+                transform: rotate(0);
+            }
+
+            4%,
+            12% {
+                transform: rotate(-15deg);
+            }
+
+            8%,
+            16% {
+                transform: rotate(15deg);
+            }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            .floating-contact__link {
+                transition: none;
+            }
+
+            .floating-contact__link:hover {
+                transform: none;
+            }
+        }

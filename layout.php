@@ -54,6 +54,18 @@
     <?= $content ?? ''; ?>
     <?php require_once('includes/footer.php') ?>
 
+    <div class="floating-contact">
+        <a href="https://wa.me/917665333000" class="floating-contact__link floating-contact__link--whatsapp"
+            target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp">
+            <i class="bi bi-whatsapp" aria-hidden="true"></i>
+        </a>
+
+        <a href="tel:+917665333000" class="floating-contact__link floating-contact__link--call"
+            aria-label="Call Mahadev Travel Services">
+            <i class="bi bi-telephone-fill" aria-hidden="true"></i>
+        </a>
+    </div>
+
 
 
     <!--  Main jQuery  -->

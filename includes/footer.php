@@ -13,7 +13,8 @@
                     <div class="newletter-content cta-content">
                         <span class="cta-eyebrow">Start Your Next Adventure</span>
                         <h2>Ready to Plan Your Dream Holiday?</h2>
-                        <p>Let our travel experts craft a personalized itinerary tailored to your budget, dates, and travel
+                        <p>Let our travel experts craft a personalized itinerary tailored to your budget, dates, and
+                            travel
                             style.</p>
                     </div>
                 </div>
@@ -58,7 +59,8 @@
                         <ul class="footer-contact-list">
                             <li>
                                 <i class="fa-solid fa-location-dot" aria-hidden="true"></i>
-                                <span>Shop No.- 15, Vijay Nagar D, Kartarpura Phatak, Jaipur, Rajasthan PIN - 302015</span>
+                                <span>Shop No.- 15, Vijay Nagar D, Kartarpura Phatak, Jaipur, Rajasthan PIN -
+                                    302015</span>
                             </li>
                             <li>
                                 <i class="fa-solid fa-phone" aria-hidden="true"></i>
@@ -70,10 +72,17 @@
                             </li>
                         </ul>
                         <ul class="footer-social-pills">
-                            <li><a href="https://www.facebook.com/share/1K3A4iDAS1/" target="_blank" aria-label="Facebook"><i class="fa-brands fa-facebook-f" aria-hidden="true"></i></a></li>
-                            <li><a href="https://www.instagram.com/retro_holiday_trip?jplx=MXc0a3ozNjI0aGZ6MA==" target="_blank" aria-label="Instagram"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a></li>
-                            <li><a href="https://youtube.com/@retroholidaytriptour?si=iIXpjFqeWWsIwude" target="_blank" aria-label="YouTube"><i class="fa-brands fa-youtube" aria-hidden="true"></i></a></li>
-                            <li><a href="javascript:void(0)" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in" aria-hidden="true"></i></a></li>
+                            <li><a href="https://www.facebook.com/share/1K3A4iDAS1/" target="_blank"
+                                    aria-label="Facebook"><i class="fa-brands fa-facebook-f" aria-hidden="true"></i></a>
+                            </li>
+                            <li><a href="https://www.instagram.com/retro_holiday_trip?jplx=MXc0a3ozNjI0aGZ6MA=="
+                                    target="_blank" aria-label="Instagram"><i class="fa-brands fa-instagram"
+                                        aria-hidden="true"></i></a></li>
+                            <li><a href="https://youtube.com/@retroholidaytriptour?si=iIXpjFqeWWsIwude" target="_blank"
+                                    aria-label="YouTube"><i class="fa-brands fa-youtube" aria-hidden="true"></i></a>
+                            </li>
+                            <li><a href="javascript:void(0)" aria-label="Twitter"><i class="fa-brands fa-x-twitter"
+                                        aria-hidden="true"></i></a></li>
                         </ul>
                     </div>
                 </div>
@@ -126,9 +135,13 @@
             </div>
         </div>
 
-        <div class="copyright-area">
-            <span>&copy; 2026 <strong>Retro Holiday Trip</strong>. All Rights Reserved.</span>
-            <p>
+        <div class="copyright-area text-center">
+            <span>
+                &copy; 2026 <strong>Retro Holiday Trip</strong>. All Rights Reserved.
+                | Developed by <a href="https://hoverbusinessservices.com/" target="_blank" class="text-primary"
+                    rel="noopener noreferrer">Hover Business Services LLP</a>
+            </span>
+            <p class="w-100">
                 All travel services are provided in accordance with applicable travel regulations, airline policies,
                 and local tourism standards, ensuring transparency and reliability throughout your journey.
             </p>

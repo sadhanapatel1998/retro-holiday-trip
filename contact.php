@@ -107,7 +107,7 @@ $seo = [
                     <div class="panel-map-wrap">
                         <iframe
                             title="Retro Holiday Trip - Jaipur Office"
-                            src="https://www.google.com/maps?q=Kartarpura%20Phatak%2C%20Jaipur%2C%20Rajasthan%20302015&output=embed"
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3558.4753645364917!2d75.78730399999999!3d26.888404700000002!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x396db534c481a5d5%3A0x2f2f22044b3378b3!2sRetro%20Holiday%20Trip!5e0!3m2!1sen!2sin!4v1796984049332!5m2!1sen!2sin"
                             loading="lazy"
                             referrerpolicy="no-referrer-when-downgrade"></iframe>
                     </div>
