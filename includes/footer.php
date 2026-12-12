@@ -93,6 +93,8 @@
                             <li><a href="index.php">Home</a></li>
                             <li><a href="about.php">About Us</a></li>
                             <li><a href="tours.php">Tour Packages</a></li>
+                            <li><a href="cab-booking.php">Cab Booking</a></li>
+                            <li><a href="https://www.retro.cab" target="_blank" rel="noopener noreferrer">Retro Cab (retro.cab)</a></li>
                             <li><a href="blogs.php">Travel Blog</a></li>
                             <li><a href="contact.php">Contact Us</a></li>
                             <li><a href="sitemap.xml">Sitemap</a></li>

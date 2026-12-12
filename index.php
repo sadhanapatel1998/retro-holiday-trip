@@ -311,6 +311,52 @@ $seo = [
 </div>
 <!-- Top Destinations Section End -->
 
+<!-- Cab Booking Spotlight Section Start -->
+<section class="rht-cab-spotlight mb-80">
+    <div class="container">
+        <div class="rht-cab-spotlight-wrap wow animate fadeInUp" data-wow-delay="150ms" data-wow-duration="1200ms">
+            <div class="row align-items-center gy-5">
+                <!-- Asymmetric Overlapping Cab Photo Collage -->
+                <div class="col-lg-6">
+                    <div class="rht-cab-collage">
+                        <div class="rht-cab-main-photo">
+                            <img src="assets/img/home1/retro-cab-suv.png"
+                                onerror="this.onerror=null;this.src='assets/img/home1/about-img2.jpg';"
+                                alt="Retro Cab SUV &amp; Innova Crysta Outstation Taxi">
+                        </div>
+
+                    </div>
+                </div>
+
+                <!-- Editorial Content & Fleet Strip -->
+                <div class="col-lg-6">
+                    <div class="rht-cab-spotlight-content">
+                        <span class="rht-cab-eyebrow">
+                            <i class="fa-solid fa-taxi" aria-hidden="true"></i> Official Cab Partner &bull; www.retro.cab
+                        </span>
+                        <h2>Want Only a Cab or Taxi? Book Direct on <span>Retro Cab</span></h2>
+                        <p>
+                            Skip the full holiday package when all you need is a reliable ride. From punctual airport pickups to one-way intercity drops and multi-day chauffeur-driven road trips, book clean AC vehicles with transparent fares on <strong>www.retro.cab</strong>.
+                        </p>
+
+                        <div class="rht-cab-spotlight-actions">
+                            <a href="https://www.retro.cab" target="_blank" rel="noopener noreferrer" class="rht-cab-btn-primary">
+                                <span>Book Cab on retro.cab</span>
+                                <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+                            </a>
+                            <a href="cab-booking.php" class="rht-cab-btn-outline">
+                                <span>Explore Cab Services</span>
+                                <i class="bi bi-arrow-right" aria-hidden="true"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<!-- Cab Booking Spotlight Section End -->
+
 <!-- Testimonial Section Start -->
 <div class="home1-testimonial-section mb-80" style="background-image:
           url(assets/img/home1/home1-tour-package-section-bg.png),

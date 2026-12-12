@@ -9,6 +9,7 @@ $urls = [
     ['loc' => rhtAbsoluteUrl('index.php'), 'priority' => '1.0', 'changefreq' => 'weekly'],
     ['loc' => rhtAbsoluteUrl('about.php'), 'priority' => '0.8', 'changefreq' => 'monthly'],
     ['loc' => rhtAbsoluteUrl('tours.php'), 'priority' => '0.9', 'changefreq' => 'weekly'],
+    ['loc' => rhtAbsoluteUrl('cab-booking.php'), 'priority' => '0.85', 'changefreq' => 'monthly'],
     ['loc' => rhtAbsoluteUrl('blogs.php'), 'priority' => '0.8', 'changefreq' => 'weekly'],
     ['loc' => rhtAbsoluteUrl('contact.php'), 'priority' => '0.8', 'changefreq' => 'monthly'],
 ];

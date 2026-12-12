@@ -3,6 +3,7 @@ $currentPage = basename($_SERVER['SCRIPT_NAME'] ?? 'index.php');
 $isHomeActive = ($currentPage === 'index.php' || $currentPage === '');
 $isDestinationActive = in_array($currentPage, ['tours.php', 'package-details.php'], true);
 $isAboutActive = ($currentPage === 'about.php');
+$isCabActive = ($currentPage === 'cab-booking.php');
 $isContactActive = ($currentPage === 'contact.php');
 ?>
 <!-- header Section Start-->
@@ -230,6 +231,7 @@ $isContactActive = ($currentPage === 'contact.php');
                         </div>
                     </li>
                     <li class="<?php echo $isAboutActive ? 'active' : ''; ?>"><a href="about.php">About Us</a></li>
+                    <li class="<?php echo $isCabActive ? 'active' : ''; ?>"><a href="cab-booking.php">Cab Booking</a></li>
                     <li class="<?php echo $isContactActive ? 'active' : ''; ?>"><a href="contact.php">Contact</a></li>
                 </ul>
                 <div class="btn-grp d-lg-none d-flex">
