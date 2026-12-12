@@ -81,7 +81,7 @@
                             <li><a href="https://youtube.com/@retroholidaytriptour?si=iIXpjFqeWWsIwude" target="_blank"
                                     aria-label="YouTube"><i class="fa-brands fa-youtube" aria-hidden="true"></i></a>
                             </li>
-                            <li><a href="javascript:void(0)" aria-label="Twitter"><i class="fa-brands fa-x-twitter"
+                            <li><a href="https://x.com/retro_holiday" target="_blank" aria-label="Twitter"><i class="fa-brands fa-x-twitter"
                                         aria-hidden="true"></i></a></li>
                         </ul>
                     </div>

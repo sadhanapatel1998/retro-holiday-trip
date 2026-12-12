@@ -1,4 +1,10 @@
-<?php include_once __DIR__ . '/includes/seo.php'; ?>
+<?php
+include_once __DIR__ . '/includes/seo.php';
+if (!isset($destinationCategories)) {
+    include_once __DIR__ . '/includes/packages-data.php';
+}
+$isHomePage = in_array(basename($_SERVER['SCRIPT_NAME'] ?? 'index.php'), ['index.php', ''], true);
+?>
 <!doctype html>
 <html lang="en">
 
@@ -68,6 +74,77 @@
 
 
 
+    <?php if ($isHomePage): ?>
+    <!-- Welcome Enquiry Popup Modal (Homepage Only) -->
+    <div class="modal fade rht-popup-modal" id="rhtWelcomeEnquiryModal" tabindex="-1" aria-labelledby="rhtPopupTitle" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content rht-popup-card">
+                <button type="button" class="rht-popup-close" data-bs-dismiss="modal" aria-label="Close popup">
+                    <i class="bi bi-x-lg" aria-hidden="true"></i>
+                </button>
+                <div class="rht-popup-top-header">
+                    <span class="rht-popup-badge"><i class="bi bi-stars" aria-hidden="true"></i> Plan Your Dream Trip</span>
+                    <h3 id="rhtPopupTitle">Get a Custom Holiday Quote</h3>
+                    <p>Share your details below for an instant WhatsApp quote</p>
+                </div>
+                <div class="rht-popup-body">
+                    <form id="rhtWelcomeEnquiryForm" novalidate>
+                        <div class="row g-2">
+                            <div class="col-12">
+                                <label class="rht-popup-label" for="popupName">Full Name *</label>
+                                <input type="text" class="form-control rht-input" id="popupName" placeholder="Enter your full name" maxlength="80" required>
+                                <div class="rht-field-error" data-error-for="popupName"></div>
+                            </div>
+                            <div class="col-6">
+                                <label class="rht-popup-label" for="popupEmail">Email *</label>
+                                <input type="email" class="form-control rht-input" id="popupEmail" placeholder="you@example.com" required>
+                                <div class="rht-field-error" data-error-for="popupEmail"></div>
+                            </div>
+                            <div class="col-6">
+                                <label class="rht-popup-label" for="popupPhone">Phone / WhatsApp *</label>
+                                <input type="tel" class="form-control rht-input" id="popupPhone" placeholder="+91 7665333000" maxlength="20" required>
+                                <div class="rht-field-error" data-error-for="popupPhone"></div>
+                            </div>
+                            <div class="col-7">
+                                <label class="rht-popup-label" for="popupDestination">Destination *</label>
+                                <select class="rht-input" id="popupDestination" required>
+                                    <option value="">Select destination</option>
+                                    <?php foreach ($destinationCategories as $cat): ?>
+                                        <option value="<?php echo htmlspecialchars($cat['name']); ?>">
+                                            <?php echo htmlspecialchars($cat['name']); ?>
+                                        </option>
+                                    <?php endforeach; ?>
+                                    <option value="Custom Package">Custom Package</option>
+                                </select>
+                                <div class="rht-field-error" data-error-for="popupDestination"></div>
+                            </div>
+                            <div class="col-5">
+                                <label class="rht-popup-label" for="popupTravellers">Travellers *</label>
+                                <input type="number" class="form-control rht-input" id="popupTravellers" min="1" max="50" value="2" placeholder="2" required>
+                                <div class="rht-field-error" data-error-for="popupTravellers"></div>
+                            </div>
+                            <div class="col-12">
+                                <label class="rht-popup-label" for="popupMessage">Message</label>
+                                <textarea class="form-control rht-input" id="popupMessage" rows="2" maxlength="500" placeholder="Travel dates, hotel preference, or special request..."></textarea>
+                                <div class="rht-field-error" data-error-for="popupMessage"></div>
+                            </div>
+                            <div class="col-12 mt-2">
+                                <button type="submit" class="primary-btn1 w-100 justify-content-center rht-popup-submit">
+                                    <span><i class="bi bi-whatsapp" aria-hidden="true"></i> Send Enquiry on WhatsApp</span>
+                                    <span><i class="bi bi-whatsapp" aria-hidden="true"></i> Send Enquiry on WhatsApp</span>
+                                </button>
+                            </div>
+                        </div>
+                        <div id="rhtPopupSuccess" class="alert alert-success mt-3 mb-0 d-none" role="alert">
+                            Opening WhatsApp with your trip enquiry...
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+    <?php endif; ?>
+
     <!--  Main jQuery  -->
     <script src="assets/js/jquery-3.7.1.min.js"></script>
     <!-- Bootstrap JS -->
@@ -80,6 +157,140 @@
     <script src="assets/js/jquery.nice-select.min.js"></script>
     <!-- Custom JS -->
     <script src="assets/js/custom.js"></script>
+    <script>
+    (function() {
+        const modalEl = document.getElementById('rhtWelcomeEnquiryModal');
+        const form = document.getElementById('rhtWelcomeEnquiryForm');
+        if (!modalEl || !form) return;
+
+        window.addEventListener('load', function() {
+            if (window.bootstrap && window.bootstrap.Modal) {
+                setTimeout(function() {
+                    window.bootstrap.Modal.getOrCreateInstance(modalEl).show();
+                }, 450);
+            }
+        });
+
+        const elName = document.getElementById('popupName');
+        const elEmail = document.getElementById('popupEmail');
+        const elPhone = document.getElementById('popupPhone');
+        const elDest = document.getElementById('popupDestination');
+        const elTravellers = document.getElementById('popupTravellers');
+        const elMsg = document.getElementById('popupMessage');
+        const successBox = document.getElementById('rhtPopupSuccess');
+
+        function setError(el, msg) {
+            const errEl = form.querySelector('[data-error-for="' + el.id + '"]');
+            const targetEl = (el === elDest && el.nextElementSibling && el.nextElementSibling.classList.contains('nice-select'))
+                ? el.nextElementSibling
+                : el;
+
+            if (msg) {
+                el.classList.add('is-invalid');
+                if (targetEl !== el) targetEl.classList.add('is-invalid');
+                if (errEl) errEl.textContent = msg;
+            } else {
+                el.classList.remove('is-invalid');
+                if (targetEl !== el) targetEl.classList.remove('is-invalid');
+                if (errEl) errEl.textContent = '';
+            }
+        }
+
+        function validatePopup() {
+            let firstInvalid = null;
+            const nameVal = elName.value.trim();
+            const emailVal = elEmail.value.trim();
+            const phoneDigits = elPhone.value.replace(/[\s\-()+]/g, '');
+            const destVal = elDest.value.trim();
+            const TravellersVal = parseInt(elTravellers.value, 10);
+            const msgVal = elMsg.value.trim();
+
+            if (!/^[a-zA-Z\s.'-]{2,80}$/.test(nameVal)) {
+                setError(elName, 'Please enter a valid full name (min 2 letters).');
+                firstInvalid = firstInvalid || elName;
+            } else {
+                setError(elName, '');
+            }
+
+            if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(emailVal)) {
+                setError(elEmail, 'Please enter a valid email address.');
+                firstInvalid = firstInvalid || elEmail;
+            } else {
+                setError(elEmail, '');
+            }
+
+            if (!/^\d{10,15}$/.test(phoneDigits) || /^(\d)\1+$/.test(phoneDigits)) {
+                setError(elPhone, 'Enter a valid 10-15 digit phone number.');
+                firstInvalid = firstInvalid || elPhone;
+            } else {
+                setError(elPhone, '');
+            }
+
+            if (!destVal) {
+                setError(elDest, 'Please select a destination.');
+                firstInvalid = firstInvalid || elDest;
+            } else {
+                setError(elDest, '');
+            }
+
+            if (isNaN(TravellersVal) || TravellersVal < 1 || TravellersVal > 50) {
+                setError(elTravellers, 'Enter 1 to 50 Travellers.');
+                firstInvalid = firstInvalid || elTravellers;
+            } else {
+                setError(elTravellers, '');
+            }
+
+            if (msgVal.length > 0 && msgVal.length < 5) {
+                setError(elMsg, 'Message must be at least 5 characters if provided.');
+                firstInvalid = firstInvalid || elMsg;
+            } else {
+                setError(elMsg, '');
+            }
+
+            return firstInvalid;
+        }
+
+        [elName, elEmail, elPhone, elDest, elTravellers, elMsg].forEach(function(el) {
+            el.addEventListener('input', function() { setError(el, ''); });
+            el.addEventListener('change', function() { setError(el, ''); });
+        });
+
+        if (window.jQuery) {
+            window.jQuery(elDest).on('change', function() { setError(elDest, ''); });
+        }
+
+        form.addEventListener('submit', function(e) {
+            e.preventDefault();
+            if (successBox) successBox.classList.add('d-none');
+
+            const firstInvalid = validatePopup();
+            if (firstInvalid) {
+                firstInvalid.focus();
+                return;
+            }
+
+            const lines = [
+                'Hello Retro Holiday Trip, I would like to enquire about a trip:',
+                '',
+                'Name: ' + elName.value.trim(),
+                'Email: ' + elEmail.value.trim(),
+                'Phone: ' + elPhone.value.trim(),
+                'Destination: ' + elDest.value.trim(),
+                'No. of Travellers: ' + elTravellers.value.trim()
+            ];
+            if (elMsg.value.trim()) {
+                lines.push('Message: ' + elMsg.value.trim());
+            }
+
+            const whatsappUrl = 'https://wa.me/917665333000?text=' + encodeURIComponent(lines.join('\n'));
+            window.open(whatsappUrl, '_blank', 'noopener,noreferrer');
+
+            if (successBox) {
+                successBox.classList.remove('d-none');
+            }
+        });
+    })();
+    </script>
 </body>
 
 </html>

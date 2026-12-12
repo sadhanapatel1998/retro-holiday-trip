@@ -39,7 +39,7 @@ $isContactActive = ($currentPage === 'contact.php');
                             <a href="https://youtube.com/@retroholidaytriptour?si=iIXpjFqeWWsIwude" class="social-icon youtube" aria-label="YouTube" target="_blank">
                                 <i class="fa-brands fa-youtube" aria-hidden="true"></i>
                             </a>
-                            <a href="javascript:void(0)" class="social-icon twitter" aria-label="Twitter">
+                            <a href="https://x.com/retro_holiday" class="social-icon twitter" aria-label="Twitter" target="_blank">
                                 <i class="fa-brands fa-x-twitter" aria-hidden="true"></i>
                             </a>
                         </div>
