@@ -317,7 +317,7 @@ $seo = [
         <div class="rht-cab-spotlight-wrap wow animate fadeInUp" data-wow-delay="150ms" data-wow-duration="1200ms">
             <div class="row align-items-center gy-5">
                 <!-- Asymmetric Overlapping Cab Photo Collage -->
-                <div class="col-lg-6">
+                <div class="col-lg-5">
                     <div class="rht-cab-collage">
                         <div class="rht-cab-main-photo">
                             <img src="assets/img/home1/retro-cab-suv.png"
@@ -329,7 +329,7 @@ $seo = [
                 </div>
 
                 <!-- Editorial Content & Fleet Strip -->
-                <div class="col-lg-6">
+                <div class="col-lg-7">
                     <div class="rht-cab-spotlight-content">
                         <span class="rht-cab-eyebrow">
                             <i class="fa-solid fa-taxi" aria-hidden="true"></i> Official Cab Partner &bull; www.retro.cab
@@ -347,6 +347,10 @@ $seo = [
                             <a href="cab-booking.php" class="rht-cab-btn-outline">
                                 <span>Explore Cab Services</span>
                                 <i class="bi bi-arrow-right" aria-hidden="true"></i>
+                            </a>
+                            <a href="https://wa.me/917742333000?text=Hi%2C%20I%20would%20like%20to%20book%20a%20cab%20with%20Retro%20Cab." target="_blank" rel="noopener noreferrer" class="rht-cab-btn-whatsapp" aria-label="Chat on WhatsApp +91 77423 33000">
+                                <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+                                <span>WhatsApp Now</span>
                             </a>
                         </div>
                     </div>

@@ -54,7 +54,7 @@ $seo = [
         <!-- Enhanced Visual Hero Partner Banner -->
         <div class="rht-cab-hero mb-60 wow animate fadeInDown" data-wow-delay="150ms" data-wow-duration="1200ms">
             <div class="row align-items-center gy-5">
-                <div class="col-lg-6">
+                <div class="col-xxl-6 col-xl-7">
                     <span class="rht-cab-eyebrow"><i class="fa-solid fa-taxi" aria-hidden="true"></i> Official Cab Partner &bull; www.retro.cab</span>
                     <h2>Looking Only for a Cab or Taxi? Book Direct on <span class="rht-cab-highlight">Retro Cab</span></h2>
                     <p>
@@ -72,13 +72,13 @@ $seo = [
                             <span>Book Cab on www.retro.cab</span>
                             <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
                         </a>
-                        <a href="tel:+917665333000" class="rht-cab-btn-outline">
+                        <a href="tel:+917742333000" class="rht-cab-btn-outline">
                             <i class="bi bi-telephone-fill" aria-hidden="true"></i>
-                            <span>+91 76653 33000</span>
+                            <span>+91 77423 33000</span>
                         </a>
                     </div>
                 </div>
-                <div class="col-lg-6">
+                <div class="col-xxl-6 col-xl-5">
                     <div class="rht-cab-collage">
                         <div class="rht-cab-floating-badge">
                             <span class="pulse-dot" aria-hidden="true"></span>

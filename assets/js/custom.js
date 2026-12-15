@@ -755,11 +755,11 @@
     },
     breakpoints: {
       280: {
-        slidesPerView: 1,
+        slidesPerView: 2,
         spaceBetween: 15,
       },
       350: {
-        slidesPerView: 2,
+        slidesPerView: 3,
         spaceBetween: 10,
       },
       576: {
