@@ -31,16 +31,20 @@ $isContactActive = ($currentPage === 'contact.php');
                     <div class="topbar-social">
                         <span class="follow-label">Follow Us:</span>
                         <div class="social-icons">
-                            <a href="https://www.facebook.com/share/1K3A4iDAS1/" class="social-icon facebook" aria-label="Facebook" target="_blank">
+                            <a href="https://www.facebook.com/share/1K3A4iDAS1/" class="social-icon facebook"
+                                aria-label="Facebook" target="_blank">
                                 <i class="fa-brands fa-facebook-f" aria-hidden="true"></i>
                             </a>
-                            <a href="https://www.instagram.com/retro_holiday_trip?jplx=MXc0a3ozNjI0aGZ6MA==" class="social-icon instagram" aria-label="Instagram" target="_blank">
+                            <a href="https://www.instagram.com/retro_holiday_trip?jplx=MXc0a3ozNjI0aGZ6MA=="
+                                class="social-icon instagram" aria-label="Instagram" target="_blank">
                                 <i class="fa-brands fa-instagram" aria-hidden="true"></i>
                             </a>
-                            <a href="https://youtube.com/@retroholidaytriptour?si=iIXpjFqeWWsIwude" class="social-icon youtube" aria-label="YouTube" target="_blank">
+                            <a href="https://youtube.com/@retroholidaytriptour?si=iIXpjFqeWWsIwude"
+                                class="social-icon youtube" aria-label="YouTube" target="_blank">
                                 <i class="fa-brands fa-youtube" aria-hidden="true"></i>
                             </a>
-                            <a href="https://x.com/retro_holiday" class="social-icon twitter" aria-label="Twitter" target="_blank">
+                            <a href="https://x.com/retro_holiday" class="social-icon twitter" aria-label="Twitter"
+                                target="_blank">
                                 <i class="fa-brands fa-x-twitter" aria-hidden="true"></i>
                             </a>
                         </div>
@@ -57,7 +61,7 @@ $isContactActive = ($currentPage === 'contact.php');
             <div class="main-menu">
                 <div class="mobile-logo-area d-lg-none d-flex align-items-center justify-content-between">
                     <a href="index.php" class="mobile-logo-wrap">
-                       <img src="assets/img/logo/retro-logo.webp" alt="Retro Holiday Trip">
+                        <img src="assets/img/logo/retro-logo.webp" alt="Retro Holiday Trip">
                     </a>
                     <div class="menu-close-btn">
                         <i class="bi bi-x"></i>
@@ -66,10 +70,11 @@ $isContactActive = ($currentPage === 'contact.php');
                 <ul class="menu-list">
                     <li class="<?php echo $isHomeActive ? 'active' : ''; ?>">
                         <a href="index.php" class="drop-down">
-                           Home
+                            Home
                         </a>
                     </li>
-                    <li class="menu-item-has-children position-inherit<?php echo $isDestinationActive ? ' active' : ''; ?>">
+                    <li
+                        class="menu-item-has-children position-inherit<?php echo $isDestinationActive ? ' active' : ''; ?>">
                         <a href="tours.php" class="drop-down">
                             Destination
                             <i class="bi bi-caret-down-fill"></i>
@@ -80,7 +85,8 @@ $isContactActive = ($currentPage === 'contact.php');
                                 <div class="menu-destination-area show">
                                     <div class="mega-dest-header">
                                         <h3>Popular Destinations</h3>
-                                        <a href="tours.php" class="mega-view-all">View All Packages <i class="bi bi-arrow-right"></i></a>
+                                        <a href="tours.php" class="mega-view-all">View All Packages <i
+                                                class="bi bi-arrow-right"></i></a>
                                     </div>
                                     <ul class="destination-list">
                                         <li class="single-destination">
@@ -95,11 +101,13 @@ $isContactActive = ($currentPage === 'contact.php');
                                         </li>
                                         <li class="single-destination">
                                             <a href="tours.php?destination=andaman-nicobar" class="destination-img">
-                                                <img src="assets/img/themes/beach-escapes.jpg" alt="Andaman &amp; Nicobar">
+                                                <img src="assets/img/themes/beach-escapes.jpg"
+                                                    alt="Andaman &amp; Nicobar">
                                             </a>
                                             <div class="destination-content">
                                                 <h4>
-                                                    <a href="tours.php?destination=andaman-nicobar">Andaman &amp; Nicobar</a>
+                                                    <a href="tours.php?destination=andaman-nicobar">Andaman &amp;
+                                                        Nicobar</a>
                                                 </h4>
                                             </div>
                                         </li>
@@ -115,7 +123,8 @@ $isContactActive = ($currentPage === 'contact.php');
                                         </li>
                                         <li class="single-destination">
                                             <a href="tours.php?destination=madhya-pradesh" class="destination-img">
-                                                <img src="assets/img/destination/madhya-pradesh.jpg" alt="Madhya Pradesh">
+                                                <img src="assets/img/destination/madhya-pradesh.jpg"
+                                                    alt="Madhya Pradesh">
                                             </a>
                                             <div class="destination-content">
                                                 <h4>
@@ -135,11 +144,13 @@ $isContactActive = ($currentPage === 'contact.php');
                                         </li>
                                         <li class="single-destination">
                                             <a href="tours.php?destination=himachal-pradesh" class="destination-img">
-                                                <img src="assets/img/destination/himachal-pradesh.jpg" alt="Himachal Pradesh">
+                                                <img src="assets/img/destination/himachal-pradesh.jpg"
+                                                    alt="Himachal Pradesh">
                                             </a>
                                             <div class="destination-content">
                                                 <h4>
-                                                    <a href="tours.php?destination=himachal-pradesh">Himachal Pradesh</a>
+                                                    <a href="tours.php?destination=himachal-pradesh">Himachal
+                                                        Pradesh</a>
                                                 </h4>
                                             </div>
                                         </li>
@@ -231,7 +242,8 @@ $isContactActive = ($currentPage === 'contact.php');
                         </div>
                     </li>
                     <li class="<?php echo $isAboutActive ? 'active' : ''; ?>"><a href="about.php">About Us</a></li>
-                    <li class="<?php echo $isCabActive ? 'active' : ''; ?>"><a href="cab-booking.php">Cab Booking</a></li>
+                    <li class="<?php echo $isCabActive ? 'active' : ''; ?>"><a href="cab-booking.php">Cab Booking</a>
+                    </li>
                     <li class="<?php echo $isContactActive ? 'active' : ''; ?>"><a href="contact.php">Contact</a></li>
                 </ul>
                 <div class="btn-grp d-lg-none d-flex">
@@ -250,12 +262,12 @@ $isContactActive = ($currentPage === 'contact.php');
                         </span>
                     </a>
                     <a href="tel:+917665333000" class="contact-btn">
-                        <svg width="16" height="16" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"
-                            fill="currentColor">
+                        <svg width="18" height="18" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                             <path
                                 d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.2 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.96.35 1.9.69 2.8a2 2 0 0 1-.45 2.11L8.08 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.84.57 2.8.69A2 2 0 0 1 22 16.92Z" />
                         </svg>
-                        +91 76653 33000
+                        Call Now
                     </a>
                 </div>
                 <div class="mobile-contact-info d-lg-none">
@@ -286,15 +298,25 @@ $isContactActive = ($currentPage === 'contact.php');
                         <span>Whatsapp Now</span>
                     </span>
                 </a>
-                    <a href="tel:+917665333000" class="contact-btn">
-                        <svg width="16" height="16" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"
-                            fill="currentColor">
-                            <path
-                                d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.2 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.96.35 1.9.69 2.8a2 2 0 0 1-.45 2.11L8.08 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.84.57 2.8.69A2 2 0 0 1 22 16.92Z" />
-                        </svg>
-                        +91 76653 33000
-                    </a>
+                <button type="button" class="rht-pay-btn" data-bs-toggle="modal" data-bs-target="#rhtPayNowModal">
+                    <span class="rht-pay-btn__sweep" aria-hidden="true"></span>
+                    <i class="bi bi-qr-code-scan" aria-hidden="true"></i>
+                    <span>Pay Now</span>
+                </button>
+                <a href="tel:+917665333000" class="contact-btn">
+                    <svg width="18" height="18" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path
+                            d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.2 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.96.35 1.9.69 2.8a2 2 0 0 1-.45 2.11L8.08 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.84.57 2.8.69A2 2 0 0 1 22 16.92Z" />
+                    </svg>
+                    Call Now
+                </a>
             </div>
+            <button type="button" class="rht-pay-btn rht-pay-btn--mobile d-lg-none" data-bs-toggle="modal" data-bs-target="#rhtPayNowModal">
+                <span class="rht-pay-btn__sweep" aria-hidden="true"></span>
+                <i class="bi bi-qr-code-scan" aria-hidden="true"></i>
+                <span>Pay Now</span>
+            </button>
             <div class="sidebar-button mobile-menu-btn">
                 <svg width="20" height="18" viewbox="0 0 20 18" xmlns="http://www.w3.org/2000/svg">
                     <path

@@ -12,6 +12,7 @@ $urls = [
     ['loc' => rhtAbsoluteUrl('cab-booking.php'), 'priority' => '0.85', 'changefreq' => 'monthly'],
     ['loc' => rhtAbsoluteUrl('blogs.php'), 'priority' => '0.8', 'changefreq' => 'weekly'],
     ['loc' => rhtAbsoluteUrl('contact.php'), 'priority' => '0.8', 'changefreq' => 'monthly'],
+    ['loc' => rhtAbsoluteUrl('refund-policy.php'), 'priority' => '0.6', 'changefreq' => 'yearly'],
 ];
 
 foreach ($destinationCategories as $slug => $cat) {

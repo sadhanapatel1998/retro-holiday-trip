@@ -97,7 +97,7 @@
                             <li><a href="https://www.retro.cab" target="_blank" rel="noopener noreferrer">Retro Cab (retro.cab)</a></li>
                             <li><a href="blogs.php">Travel Blog</a></li>
                             <li><a href="contact.php">Contact Us</a></li>
-                            <li><a href="sitemap.xml">Sitemap</a></li>
+                            <li><a href="refund-policy.php">Refund Policy</a></li>
                         </ul>
                     </div>
                 </div>
@@ -139,7 +139,7 @@
 
         <div class="copyright-area text-center">
             <span>
-                &copy; 2026 <strong>Retro Holiday Trip</strong>. All Rights Reserved.
+                &copy; 2026 Retro Holiday Trip. All Rights Reserved.
                 | Developed by <a href="https://hoverbusinessservices.com/" target="_blank" class="text-primary"
                     rel="noopener noreferrer">Hover Business Services LLP</a>
             </span>
@@ -147,6 +147,9 @@
                 All travel services are provided in accordance with applicable travel regulations, airline policies,
                 and local tourism standards, ensuring transparency and reliability throughout your journey.
             </p>
+            <!-- <div class="nec-link">
+                <a fref="refund-policy.php">Refund Policy</a>
+            </div> -->
         </div>
     </div>
 </footer>

@@ -76,14 +76,16 @@ $isHomePage = in_array(basename($_SERVER['SCRIPT_NAME'] ?? 'index.php'), ['index
 
     <?php if ($isHomePage): ?>
     <!-- Welcome Enquiry Popup Modal (Homepage Only) -->
-    <div class="modal fade rht-popup-modal" id="rhtWelcomeEnquiryModal" tabindex="-1" aria-labelledby="rhtPopupTitle" aria-hidden="true">
+    <div class="modal fade rht-popup-modal" id="rhtWelcomeEnquiryModal" tabindex="-1" aria-labelledby="rhtPopupTitle"
+        aria-hidden="true">
         <div class="modal-dialog modal-dialog-centered">
             <div class="modal-content rht-popup-card">
                 <button type="button" class="rht-popup-close" data-bs-dismiss="modal" aria-label="Close popup">
                     <i class="bi bi-x-lg" aria-hidden="true"></i>
                 </button>
                 <div class="rht-popup-top-header">
-                    <span class="rht-popup-badge"><i class="bi bi-stars" aria-hidden="true"></i> Plan Your Dream Trip</span>
+                    <span class="rht-popup-badge"><i class="bi bi-stars" aria-hidden="true"></i> Plan Your Dream
+                        Trip</span>
                     <h3 id="rhtPopupTitle">Get a Custom Holiday Quote</h3>
                     <p>Share your details below for an instant WhatsApp quote</p>
                 </div>
@@ -92,17 +94,20 @@ $isHomePage = in_array(basename($_SERVER['SCRIPT_NAME'] ?? 'index.php'), ['index
                         <div class="row g-2">
                             <div class="col-12">
                                 <label class="rht-popup-label" for="popupName">Full Name *</label>
-                                <input type="text" class="form-control rht-input" id="popupName" placeholder="Enter your full name" maxlength="80" required>
+                                <input type="text" class="form-control rht-input" id="popupName"
+                                    placeholder="Enter your full name" maxlength="80" required>
                                 <div class="rht-field-error" data-error-for="popupName"></div>
                             </div>
                             <div class="col-6">
                                 <label class="rht-popup-label" for="popupEmail">Email *</label>
-                                <input type="email" class="form-control rht-input" id="popupEmail" placeholder="you@example.com" required>
+                                <input type="email" class="form-control rht-input" id="popupEmail"
+                                    placeholder="you@example.com" required>
                                 <div class="rht-field-error" data-error-for="popupEmail"></div>
                             </div>
                             <div class="col-6">
                                 <label class="rht-popup-label" for="popupPhone">Phone / WhatsApp *</label>
-                                <input type="tel" class="form-control rht-input" id="popupPhone" placeholder="+91 7665333000" maxlength="20" required>
+                                <input type="tel" class="form-control rht-input" id="popupPhone"
+                                    placeholder="+91 7665333000" maxlength="20" required>
                                 <div class="rht-field-error" data-error-for="popupPhone"></div>
                             </div>
                             <div class="col-7">
@@ -110,9 +115,9 @@ $isHomePage = in_array(basename($_SERVER['SCRIPT_NAME'] ?? 'index.php'), ['index
                                 <select class="rht-input" id="popupDestination" required>
                                     <option value="">Select destination</option>
                                     <?php foreach ($destinationCategories as $cat): ?>
-                                        <option value="<?php echo htmlspecialchars($cat['name']); ?>">
-                                            <?php echo htmlspecialchars($cat['name']); ?>
-                                        </option>
+                                    <option value="<?php echo htmlspecialchars($cat['name']); ?>">
+                                        <?php echo htmlspecialchars($cat['name']); ?>
+                                    </option>
                                     <?php endforeach; ?>
                                     <option value="Custom Package">Custom Package</option>
                                 </select>
@@ -120,18 +125,23 @@ $isHomePage = in_array(basename($_SERVER['SCRIPT_NAME'] ?? 'index.php'), ['index
                             </div>
                             <div class="col-5">
                                 <label class="rht-popup-label" for="popupTravellers">Travellers *</label>
-                                <input type="number" class="form-control rht-input" id="popupTravellers" min="1" max="50" value="2" placeholder="2" required>
+                                <input type="number" class="form-control rht-input" id="popupTravellers" min="1"
+                                    max="50" value="2" placeholder="2" required>
                                 <div class="rht-field-error" data-error-for="popupTravellers"></div>
                             </div>
                             <div class="col-12">
                                 <label class="rht-popup-label" for="popupMessage">Message</label>
-                                <textarea class="form-control rht-input" id="popupMessage" rows="2" maxlength="500" placeholder="Travel dates, hotel preference, or special request..."></textarea>
+                                <textarea class="form-control rht-input" id="popupMessage" rows="2" maxlength="500"
+                                    placeholder="Travel dates, hotel preference, or special request..."></textarea>
                                 <div class="rht-field-error" data-error-for="popupMessage"></div>
                             </div>
                             <div class="col-12 mt-2">
-                                <button type="submit" class="primary-btn1 w-100 justify-content-center rht-popup-submit">
-                                    <span><i class="bi bi-whatsapp" aria-hidden="true"></i> Send Enquiry on WhatsApp</span>
-                                    <span><i class="bi bi-whatsapp" aria-hidden="true"></i> Send Enquiry on WhatsApp</span>
+                                <button type="submit"
+                                    class="primary-btn1 w-100 justify-content-center rht-popup-submit">
+                                    <span><i class="bi bi-whatsapp" aria-hidden="true"></i> Send Enquiry on
+                                        WhatsApp</span>
+                                    <span><i class="bi bi-whatsapp" aria-hidden="true"></i> Send Enquiry on
+                                        WhatsApp</span>
                                 </button>
                             </div>
                         </div>
@@ -144,6 +154,43 @@ $isHomePage = in_array(basename($_SERVER['SCRIPT_NAME'] ?? 'index.php'), ['index
         </div>
     </div>
     <?php endif; ?>
+
+    <!-- Pay Now QR Code Modal -->
+    <div class="modal fade rht-pay-modal" id="rhtPayNowModal" tabindex="-1" aria-labelledby="rhtPayNowTitle"
+        aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content rht-pay-card">
+                <div class="rht-pay-header">
+                    <button type="button" class="rht-pay-close" data-bs-dismiss="modal"
+                        aria-label="Close payment popup">
+                        <i class="bi bi-x-lg" aria-hidden="true"></i>
+                    </button>
+                    <span class="rht-popup-badge"><i class="bi bi-shield-check" aria-hidden="true"></i> Instant UPI / QR
+                        Payment</span>
+                    <h3 id="rhtPayNowTitle">Scan &amp; Pay Securely</h3>
+                    <p>Scan with Google Pay, PhonePe, Paytm, or any UPI app</p>
+                </div>
+                <div class="rht-pay-body">
+                    <div class="rht-pay-advance-pill">
+                        <i class="bi bi-info-circle-fill" aria-hidden="true"></i>
+                        <span>Advance Payment: <strong>10%</strong> to confirm your booking</span>
+                    </div>
+                    <div class="rht-pay-qr-frame">
+                        <img src="assets/img/pay/qr.jpg" alt="Retro Holiday Trip UPI Payment QR Code">
+                    </div>
+                    <p class="rht-pay-note">
+                        After completing your payment, please share the screenshot on WhatsApp for quick booking
+                        confirmation.
+                    </p>
+                    <a href="https://wa.me/917665333000?text=Hi%2C%20I%20have%20completed%20my%20payment%20via%20QR%20and%20am%20sharing%20the%20screenshot."
+                        target="_blank" rel="noopener noreferrer" class="rht-pay-wa-btn">
+                        <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+                        <span>Share Screenshot on WhatsApp</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
 
     <!--  Main jQuery  -->
     <script src="assets/js/jquery-3.7.1.min.js"></script>
@@ -181,9 +228,10 @@ $isHomePage = in_array(basename($_SERVER['SCRIPT_NAME'] ?? 'index.php'), ['index
 
         function setError(el, msg) {
             const errEl = form.querySelector('[data-error-for="' + el.id + '"]');
-            const targetEl = (el === elDest && el.nextElementSibling && el.nextElementSibling.classList.contains('nice-select'))
-                ? el.nextElementSibling
-                : el;
+            const targetEl = (el === elDest && el.nextElementSibling && el.nextElementSibling.classList.contains(
+                    'nice-select')) ?
+                el.nextElementSibling :
+                el;
 
             if (msg) {
                 el.classList.add('is-invalid');
@@ -251,12 +299,18 @@ $isHomePage = in_array(basename($_SERVER['SCRIPT_NAME'] ?? 'index.php'), ['index
         }
 
         [elName, elEmail, elPhone, elDest, elTravellers, elMsg].forEach(function(el) {
-            el.addEventListener('input', function() { setError(el, ''); });
-            el.addEventListener('change', function() { setError(el, ''); });
+            el.addEventListener('input', function() {
+                setError(el, '');
+            });
+            el.addEventListener('change', function() {
+                setError(el, '');
+            });
         });
 
         if (window.jQuery) {
-            window.jQuery(elDest).on('change', function() { setError(elDest, ''); });
+            window.jQuery(elDest).on('change', function() {
+                setError(elDest, '');
+            });
         }
 
         form.addEventListener('submit', function(e) {

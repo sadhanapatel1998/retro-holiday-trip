@@ -93,8 +93,6 @@ $seo = [
                                 onerror="this.onerror=null;this.src='assets/img/home1/retro-cab-suv.png';"
                                 alt="Retro Cab SUV &amp; Innova Crysta Outstation Taxi">
                         </div>
-
-
                     </div>
                 </div>
             </div>
