@@ -68,7 +68,7 @@ $isHomePage = in_array(basename($_SERVER['SCRIPT_NAME'] ?? 'index.php'), ['index
 
         <a href="tel:+917665333000" class="floating-contact__link floating-contact__link--call"
             aria-label="Call Mahadev Travel Services">
-            <i class="bi bi-telephone-fill" aria-hidden="true"></i>
+            <i class="bi bi-telephone" aria-hidden="true"></i>
         </a>
     </div>
 

@@ -18,7 +18,7 @@ $isContactActive = ($currentPage === 'contact.php');
                             <span>Jaipur, Rajasthan</span>
                         </li>
                         <li class="topbar-contact-item">
-                            <i class="bi bi-telephone-fill" aria-hidden="true"></i>
+                            <i class="bi bi-telephone" aria-hidden="true"></i>
                             <a href="tel:+917665333000">+91 7665333000</a>
                         </li>
                         <li class="topbar-contact-item">

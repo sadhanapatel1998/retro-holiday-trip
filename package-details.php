@@ -314,7 +314,7 @@ $seo = [
                                 <i class="bi bi-whatsapp"></i> Chat on WhatsApp
                             </a>
                             <a href="tel:+917665333000" class="rht-call-btn">
-                                <i class="bi bi-telephone-fill"></i> +91 76653 33000
+                                <i class="bi bi-telephone"></i> +91 76653 33000
                             </a>
                         </div>
                     </div>
