@@ -8,6 +8,15 @@ $isContactActive = ($currentPage === 'contact.php');
 ?>
 <!-- header Section Start-->
 <header class="header-area style-1">
+    <div class="rht-mobile-top-slogan d-lg-none" aria-label="Retro Holiday Trip Slogan">
+        <div class="container">
+            <div class="rht-slogan-inner">
+                <span class="rht-slogan-tagline">Explore More, Worry Less</span>
+                <span class="rht-slogan-sep" aria-hidden="true">&bull;</span>
+                <span class="rht-incredible-3d" data-text="Incredible India">Incredible India</span>
+            </div>
+        </div>
+    </div>
     <div class="topbar-area">
         <div class="container position-relative">
             <div class="topbar-content">
