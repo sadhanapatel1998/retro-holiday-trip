@@ -6748,8 +6748,8 @@ header.style-1 .mobile-logo-area .menu-close-btn:hover i {
 
 @media (max-width: 576px) {
   .home1-banner-section .banner-video-area {
-    min-height: 300px;
-    height: 300px;
+        min-height: 350px;
+        height: 350px;
     border-radius: 10px;
   }
 }
@@ -6885,7 +6885,7 @@ header.style-1 .mobile-logo-area .menu-close-btn:hover i {
 
 @media (max-width: 576px) {
   .home1-banner-section .banner-content-wrap {
-    padding: 70px 0 0;
+    padding: 15px 0 0;
   }
 }
 
@@ -47778,4 +47778,21 @@ header.style-1 .mobile-logo-area .menu-close-btn:hover i {
     line-height: 1.45;
     padding: 6px 10px;
   }
+}
+
+
+@media (max-width: 767.98px) {
+    .home1-banner-section .banner-content-wrap .banner-content {
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+               height: 330px;
+        text-align: center;
+        padding: 20px 0;
+    }
+
+    .home1-banner-section .banner-content-wrap .banner-content h1,
+    .home1-banner-section .banner-content-wrap .banner-content p {
+        margin: 0;
+    }
 }
